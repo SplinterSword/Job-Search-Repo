@@ -1,0 +1,61 @@
+projects:
+  - id: octogen
+    name: Octogen
+    path: octogen/
+    categories:
+      - fullstack
+      - developer-tools
+      - ai
+    technologies:
+      - Next.js
+      - TypeScript
+      - tRPC
+      - Prisma
+      - pgvector
+      - Gemini
+      - Groq
+      - Stripe
+      - AssemblyAI
+
+  - id: gitmarks
+    name: GitMarks
+    path: gitmarks/
+    categories:
+      - developer-tools
+      - backend
+    technologies:
+      - Go
+      - Lua
+      - Neovim
+      - MongoDB
+      - Docker
+
+  - id: passwuts
+    name: Passwuts
+    path: passwuts/
+    categories:
+      - fullstack
+      - security
+      - browser-extension
+    technologies:
+      - Next.js
+      - TypeScript
+      - Web Crypto API
+      - Firebase
+      - Vite
+      - Manifest V3
+
+  - id: eyenet
+    name: EyeNet
+    path: eyenet/
+    categories:
+      - ai
+      - computer-vision
+      - real-time
+    technologies:
+      - Python
+      - OpenCV
+      - YOLOv8
+      - Flask
+      - SQLite
+      - Server-Sent Events

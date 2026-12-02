@@ -1,0 +1,70 @@
+experiences:
+  - id: cognitive-sprints
+    name: Cognitive Sprints
+    role: Full Stack Engineer
+    path: cognitive sprints/
+    period: May 2026 - Present
+    location: Remote, US
+    categories:
+      - fullstack
+      - ai
+      - platform
+      - security
+    technologies:
+      - React
+      - TypeScript
+      - Node.js
+      - Express
+      - Microsoft Azure
+      - OAuth
+
+  - id: medicoed
+    name: Medicoed
+    role: Full Stack Engineer
+    path: medicoed/
+    period: Feb 2026 - Present
+    location: Remote, US
+    categories:
+      - fullstack
+      - ai
+      - devops
+      - mobile
+      - real-time
+    technologies:
+      - React
+      - Next.js
+      - Docker
+      - Google Cloud Platform
+      - GitHub Actions
+      - Capacitor
+      - LiveKit
+      - PayU
+
+  - id: afterquery
+    name: AfterQuery
+    role: Software Engineer
+    path: afterquery/
+    period: Aug 2025 - Jan 2026
+    location: Remote, US
+    categories:
+      - ai
+      - data
+      - automation
+      - testing
+    technologies:
+      - Shell Scripting
+      - Python
+
+  - id: outlier
+    name: Outlier
+    role: Data Annotator
+    path: outlier/
+    period: Jun 2025 - Jan 2026
+    location: Remote, US
+    categories:
+      - ai
+      - data-annotation
+      - qa
+    technologies:
+      - Data Annotation
+      - Quality Assurance
