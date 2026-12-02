@@ -1,0 +1,56 @@
+id: outlier
+
+company:
+  name: Outlier
+  website: null
+  location:
+    city: null
+    country: United States
+
+position:
+  title: Data Annotator
+  employment_type: part-time
+  work_mode: remote
+
+duration:
+  start_date: 2025-06
+  end_date: 2026-01
+  currently_working: false
+
+description: >
+  Generated 30+ unique, challenging question-and-answer pairs every week to strengthen the
+  reasoning and problem-solving capabilities of leading AI models. Annotated and reviewed 10+
+  complex software engineering problems and performed 20+ quality checks to maintain annotation
+  accuracy, data integrity, and high coverage.
+
+technologies:
+  languages: []
+  frontend: []
+  backend: []
+  databases: []
+  infrastructure: []
+
+responsibilities_file: responsibilities.md
+achievements_file: achievements.md
+
+links:
+  company: null
+  work_samples: []
+
+metadata:
+  categories:
+    - ai
+    - data-annotation
+    - qa
+  relevance:
+    - ai-engineering
+    - data-quality
+
+verification:
+  status: user_confirmed
+  sources: []
+
+tags:
+  - ai
+  - data-annotation
+  - qa

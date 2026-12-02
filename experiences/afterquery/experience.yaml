@@ -1,0 +1,60 @@
+id: afterquery
+
+company:
+  name: AfterQuery
+  website: null
+  location:
+    city: null
+    country: United States
+
+position:
+  title: Software Engineer
+  employment_type: part-time
+  work_mode: remote
+
+duration:
+  start_date: 2025-08
+  end_date: 2026-01
+  currently_working: false
+
+description: >
+  Built automated shell-scripting pipelines to test LLMs and surface performance insights
+  at AfterQuery, a YC-backed startup supplying training data for leading AI models. Designed
+  real-world tasks that LLMs fail on and authored their solutions, covering difficulties from
+  data structures and algorithms to web scraping and race-condition fixes.
+
+technologies:
+  languages:
+    - Shell Scripting
+    - Python
+  frontend: []
+  backend: []
+  databases: []
+  infrastructure: []
+
+responsibilities_file: responsibilities.md
+achievements_file: achievements.md
+
+links:
+  company: null
+  work_samples: []
+
+metadata:
+  categories:
+    - ai
+    - data
+    - automation
+    - testing
+  relevance:
+    - ai-engineering
+    - software-development
+
+verification:
+  status: user_confirmed
+  sources: []
+
+tags:
+  - ai
+  - data
+  - automation
+  - llm-testing
