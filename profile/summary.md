@@ -1,0 +1,3 @@
+I got into programming because I loved games and computers as a kid — so when school let me pick subjects, I chose computer science. In my final year, my best friend and I built a visual novel game for our class project. It was so much fun that I started wondering what else I could make, and that's when I fell in love with coding.
+
+Now I build full-stack and AI systems: I architected ElevIQ from a blank repo and led it to a three-engineer team, and at Medicoed I own three products — including a 35+ screen clinical simulation scored with LLMs and RAG over 100+ page medical PDFs. Still chasing the same feeling of making something people actually use.

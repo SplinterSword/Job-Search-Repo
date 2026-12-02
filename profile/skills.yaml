@@ -1,0 +1,71 @@
+technical:
+  languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Go
+    - Lua
+    - Shell Scripting
+  frameworks_and_libraries:
+    - React
+    - Next.js
+    - Node.js
+    - Express
+    - FastAPI
+    - Flask
+    - tRPC
+    - Prisma
+    - Streamlit
+    - GSAP
+    - Capacitor (Android and iOS)
+  databases:
+    - MongoDB
+    - PostgreSQL
+    - pgvector
+    - SQLite
+    - Firebase
+  cloud_and_devops:
+    - Docker
+    - Google Cloud Platform (GCP)
+    - Microsoft Azure
+    - Vercel
+    - Git
+    - GitHub Actions CI/CD (Continuous Integration and Continuous Deployment)
+  ai_and_machine_learning:
+    - Retrieval-Augmented Generation (RAG)
+    - Large Language Model (LLM) Integration (Gemini, Groq)
+    - AI Agents and Tool Calling
+    - Google Agent Development Kit
+    - Vector Embeddings and Semantic Search
+    - XGBoost
+    - Computer Vision (OpenCV, YOLOv8)
+  backend_and_architecture:
+    - REST APIs
+    - WebSockets
+    - Server-Sent Events
+    - LiveKit
+    - OAuth and Session-Based Authentication
+    - Multi-Tenant Systems
+    - Role-Based Access Control
+    - SMTP
+    - Payment Gateway Integration (Stripe, PayU)
+  other:
+    - Chrome/Firefox Extensions (Manifest V3)
+    - Neovim Plugin Development
+    - Web Crypto API
+    - Data Structures and Algorithms (DSA)
+non_technical:
+  leadership:
+    - Team leadership
+    - PR review and branch protection
+    - Onboarding documentation
+  communication:
+    - Public speaking
+    - Technical presentations
+    - Technical advocacy
+    - Simplifying complex topics for non-technical audiences
+  collaboration:
+    - Cross-team collaboration
+    - Consensus building
+    - Investor and client demos
+    - Open-source contribution
