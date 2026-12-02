@@ -1,0 +1,84 @@
+id: medicoed
+
+company:
+  name: Medicoed
+  website: null
+  location:
+    city: null
+    country: United States
+
+position:
+  title: Full Stack Engineer
+  employment_type: full-time
+  work_mode: remote
+
+duration:
+  start_date: 2026-02
+  end_date: null
+  currently_working: true
+
+description: >
+  Own three products at Medicoed: a 35+ screen outpatient clinical simulation scored with
+  LLM and semantic evaluation, a RAG pipeline over 100+ page medical PDFs for DBMCI, and
+  Prasha's enrollment, chat, and LiveKit video platform. Work spans full-stack delivery,
+  DevOps (4 services on GCP with GitHub Actions CI/CD), and mobile via Capacitor.
+
+technologies:
+  languages:
+    - TypeScript
+    - JavaScript
+    - Python
+  frontend:
+    - React
+    - Next.js
+    - Tailwind CSS
+    - Capacitor
+  backend:
+    - Node.js
+    - Express
+    - FastAPI
+    - LiveKit
+  databases:
+    - MongoDB
+    - PostgreSQL
+    - pgvector
+  infrastructure:
+    - Docker
+    - Google Cloud Platform (GCP)
+    - GitHub Actions CI/CD
+    - Vercel
+
+responsibilities_file: responsibilities.md
+achievements_file: achievements.md
+
+links:
+  company: null
+  work_samples: []
+
+metadata:
+  categories:
+    - frontend
+    - backend
+    - fullstack
+    - ai
+    - devops
+    - mobile
+    - real-time
+  relevance:
+    - software-development
+    - web-development
+    - ai-engineering
+    - devops
+
+verification:
+  status: user_confirmed
+  sources: []
+
+tags:
+  - fullstack
+  - web-development
+  - software-engineering
+  - ai
+  - healthcare
+  - devops
+  - mobile

@@ -1,0 +1,73 @@
+id: cognitive-sprints
+
+company:
+  name: Cognitive Sprints
+  website: null
+  location:
+    city: null
+    country: United States
+
+position:
+  title: Full Stack Engineer
+  employment_type: full-time
+  work_mode: remote
+
+duration:
+  start_date: 2026-05
+  end_date: null
+  currently_working: true
+
+description: >
+  Architected ElevIQ from scratch, owning the full stack (React, TypeScript, Node.js, Express)
+  and leading the team as it grew from one to three engineers. Built session-based OAuth auth,
+  a 10+ screen participant portal and admin console, a multi-tenant model with scoped roles,
+  and an AI agent with tool-calling access to live org data.
+
+technologies:
+  languages:
+    - TypeScript
+    - JavaScript
+  frontend:
+    - React
+    - Next.js
+    - Tailwind CSS
+  backend:
+    - Node.js
+    - Express
+    - OAuth
+  databases:
+    - MongoDB
+    - PostgreSQL
+  infrastructure:
+    - Docker
+    - Microsoft Azure
+
+responsibilities_file: responsibilities.md
+achievements_file: achievements.md
+
+links:
+  company: null
+  work_samples: []
+
+metadata:
+  categories:
+    - frontend
+    - backend
+    - fullstack
+    - ai
+    - security
+  relevance:
+    - software-development
+    - web-development
+    - ai-engineering
+
+verification:
+  status: user_confirmed
+  sources: []
+
+tags:
+  - fullstack
+  - web-development
+  - software-engineering
+  - ai
+  - multi-tenant
