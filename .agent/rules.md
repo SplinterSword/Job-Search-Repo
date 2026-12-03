@@ -15,6 +15,7 @@ A fact is not "recorded" until all dependent files agree with it. When informati
 | New/changed project | `projects/<id>/`, `projects/index.yaml`, `profile/skills.yaml` if new tech, generated resumes |
 | New achievement/certification/open-source item | Its collection `index.yaml`, related `profile/summary.md` or skills if relevant, generated resumes |
 | A metric or result in a raw log | `responsibilities.md`, `achievements.md`, index metadata, summary, generated resume bullets |
+| Any fact shown on the public site | `portfolio/src/data/portfolio.ts` (see `portfolio/.agent/rules.md` P1/P2) |
 
 Never leave a stale copy behind. Use `grep` across the repo to find duplicates before finishing.
 
@@ -153,3 +154,15 @@ Ask the user when:
 - A credential, payment, or account is involved.
 
 Ask one focused question with concrete options. Do not ask a long list of hypotheticals.
+
+## R16 — New information and the portfolio website
+
+When new information is added anywhere in the career record:
+
+1. Read `portfolio/.agent/AGENT.md`, `portfolio/.agent/rules.md` and `portfolio/.agent/skills.md` before touching the website.
+2. Update `portfolio/src/data/portfolio.ts` only for facts that genuinely belong on the public site.
+3. Follow YAGNI: do **not** add new pages, routes, sections, dependencies, libraries, images or navigation items "just in case". Only the smallest change that keeps the site accurate.
+4. Copy experience achievement bullets verbatim from root `experiences/*/achievements.md`; never rewrite them for the site.
+5. Verify with `bun run build` and, if visually relevant, a local Playwright check.
+
+Root career files stay the source of truth; the portfolio is a presentation of them, not an independent record.

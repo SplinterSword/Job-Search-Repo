@@ -132,3 +132,13 @@ End substantive work with a short summary:
 - **Changed:** file paths
 - **Verified:** commands/checks that passed
 - **Needs you:** approvals, credentials, or decisions (e.g. "confirm before I submit application X")
+
+## 9. Portfolio subproject
+
+The `portfolio/` folder is a Vite/React website that presents this repository's career data. It has its own operating docs:
+
+- `portfolio/.agent/AGENT.md` — portfolio-specific identity, authority, toolchain and tone
+- `portfolio/.agent/rules.md` — portfolio rules, including the YAGNI-driven new-information rule
+- `portfolio/.agent/skills.md` — full portfolio file map, data schema, routes and commands
+
+When working on anything inside `portfolio/`, read those three files. Root career files remain the source of truth for facts; `portfolio/src/data/portfolio.ts` is the only place site content is defined. Do not add pages, routes, dependencies or sections unless explicitly asked.

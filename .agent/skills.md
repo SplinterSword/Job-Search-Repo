@@ -50,6 +50,8 @@ The link to a portfolio site was intentionally removed from `profile/identity.ya
 ├── opensource/           # index + 1 entry folder (Layer5)
 ├── base-resumes/         # source DOCX/PDF resumes (read-only references)
 ├── resumes/template/     # one-page resume templates
+├── portfolio/            # Vite/React portfolio website
+│   └── .agent/           # portfolio-specific AGENT.md, rules.md, skills.md
 ├── .secrets/             # IGNORED — FIRECRAWL_API_KEY only
 └── .playwright-mcp/      # IGNORED — browser snapshot artifacts
 ```
@@ -146,6 +148,20 @@ Treat these as sources; do not overwrite them when generating new resumes.
 |---|---|
 | `base.typ` | One-page Typst template. `#let` variables at top (name, contacts, skills, experiences, projects, education), US Letter, 0.45in margins, 9pt text, four sections. Compile with `~/.typst/bin/typst compile`. |
 | `base.docx` | Editable Word skeleton derived from `Sparsh_Jain_Resume_Octogen.docx`, 36 placeholder paragraphs, same page setup and styles. |
+
+### `portfolio/` — public website
+
+Vite + React + TypeScript + Tailwind v4 site modeled on the Orafolio template and populated from this repo's career data. Its complete reference is `portfolio/.agent/skills.md`; read `portfolio/.agent/AGENT.md` and `portfolio/.agent/rules.md` before editing it.
+
+| File / folder | Purpose |
+|---|---|
+| `portfolio/.agent/` | Portfolio-specific AGENT.md, rules.md and skills.md. |
+| `portfolio/src/data/portfolio.ts` | Single source of website content, generated from root `profile/`, `experiences/`, `projects/`. |
+| `portfolio/src/pages/` | Home, About, Experience, Work, Contact pages with `react-router-dom`. |
+| `portfolio/src/components/` | Navbar, Footer, SectionHeading, ProjectCard, ExperienceCard. |
+| `portfolio/public/images/` | Local poster frames extracted from project demo videos. |
+| `portfolio/reference/` | Firecrawl snapshots of the Orafolio template (design reference only). |
+| `portfolio/bun.lock`, `package.json` | Bun-managed dependencies and scripts — use Bun, not npm. |
 
 ## 5. Data model and schemas
 
