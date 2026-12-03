@@ -1,0 +1,37 @@
+id: model-united-nations
+title: Model United Nations - General Assembly
+event: Model United Nations - General Assembly
+role: Delegate
+representation: Japan
+topic: Blockchain Technology
+date: null
+description: >
+  Represented Japan as a delegate in the General Assembly on the topic of blockchain technology.
+  Delivered speeches and led debates on blockchain adoption, simplifying complex technical topics
+  for non-technical audiences. Collaborated with 40+ international delegates to draft and negotiate
+  a resolution, developing public speaking and technical advocacy skills relevant to cross-team
+  collaboration in software engineering.
+
+links:
+  company: null
+  work_samples: []
+
+categories:
+  - leadership
+  - public-speaking
+  - policy
+
+technologies: []
+
+documentation:
+  readme: README.md
+  highlights: highlights.md
+
+verification:
+  status: user_confirmed
+  sources: []
+
+tags:
+  - debate
+  - public-speaking
+  - leadership

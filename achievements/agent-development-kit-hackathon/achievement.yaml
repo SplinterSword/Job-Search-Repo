@@ -1,0 +1,47 @@
+id: agent-development-kit-hackathon
+title: Agent Development Kit Hackathon with Google Cloud
+event: Agent Development Kit Hackathon with Google Cloud
+role: Participant
+project: EduAssistant
+date: null
+description: >
+  Built EduAssistant, an AI education platform on Next.js, TypeScript, and FastAPI, used by 3+
+  users for summarization, quiz generation, and reference material. Harnessed the Google Agent
+  Development Kit to develop 4+ modular AI agents, and used multi-stage Dockerization to reduce
+  container image size by 50% with CI/CD pipelines for production updates.
+
+links:
+  company: null
+  work_samples: []
+
+categories:
+  - ai
+  - education
+  - fullstack
+
+technologies:
+  languages:
+    - TypeScript
+    - Python
+  frontend:
+    - Next.js
+  backend:
+    - FastAPI
+  ai:
+    - Google Agent Development Kit
+  infrastructure:
+    - Docker
+    - GitHub Actions CI/CD
+
+documentation:
+  readme: README.md
+  highlights: highlights.md
+
+verification:
+  status: user_confirmed
+  sources: []
+
+tags:
+  - hackathon
+  - ai-agents
+  - education

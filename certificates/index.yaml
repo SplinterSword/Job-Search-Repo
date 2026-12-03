@@ -1,0 +1,14 @@
+certificates:
+  - id: deeplearning-ai-machine-learning
+    name: Machine Learning Certification
+    issuer: DeepLearning.AI
+    platform: Coursera
+    path: deeplearning-ai-machine-learning/
+    categories:
+      - ai
+      - machine-learning
+    technologies:
+      - Python
+      - NumPy
+      - scikit-learn
+      - TensorFlow

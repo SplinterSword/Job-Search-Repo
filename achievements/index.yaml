@@ -1,0 +1,38 @@
+achievements:
+  - id: agent-development-kit-hackathon
+    name: Agent Development Kit Hackathon with Google Cloud
+    path: agent-development-kit-hackathon/
+    type: hackathon
+    categories:
+      - ai
+      - education
+      - fullstack
+    technologies:
+      - Next.js
+      - TypeScript
+      - FastAPI
+      - Google ADK
+      - Docker
+
+  - id: vidyut-25-technical-presenter
+    name: Technical Presenter, Vidyut 25
+    path: vidyut-25-technical-presenter/
+    type: presentation
+    categories:
+      - ai
+      - machine-learning
+      - electronics
+    technologies:
+      - Python
+      - XGBoost
+      - Streamlit
+
+  - id: model-united-nations
+    name: Model United Nations - General Assembly
+    path: model-united-nations/
+    type: debate
+    categories:
+      - leadership
+      - public-speaking
+      - policy
+    technologies: []

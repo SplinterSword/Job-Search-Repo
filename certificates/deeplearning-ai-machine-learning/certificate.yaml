@@ -1,0 +1,64 @@
+id: deeplearning-ai-machine-learning
+name: Machine Learning Certification
+issuer: DeepLearning.AI
+platform: Coursera
+holder: Sparsh Jain
+
+verification:
+  status: verified
+  note: Coursera certifies successful completion; account verified.
+
+courses:
+  - id: supervised-machine-learning
+    title: "Supervised Machine Learning: Regression and Classification"
+    completed_at: "2025-02-22"
+    duration_hours: 25
+    url: https://coursera.org/share/1aee8e059d02cb887ed49ac904d44741
+    description: >
+      Linear and logistic regression, gradient descent, and regularization to build and evaluate
+      predictive models.
+    skills:
+      - Linear Regression
+      - Logistic Regression
+      - Gradient Descent
+      - Regularization
+      - Predictive Modeling
+
+  - id: advanced-learning-algorithms
+    title: Advanced Learning Algorithms
+    completed_at: "2025-04-25"
+    duration_hours: 34
+    url: https://coursera.org/share/93ea65d2a7332780f882abacbe8ca6bb
+    description: >
+      Neural networks, decision trees and tree ensembles, and practical advice for evaluating and
+      improving machine learning systems.
+    skills:
+      - Neural Networks
+      - TensorFlow
+      - Decision Trees
+      - Random Forests
+      - Boosted Trees
+      - Model Evaluation
+
+  - id: unsupervised-learning
+    title: "Unsupervised Learning, Recommenders, Reinforcement Learning"
+    completed_at: "2025-06-09"
+    duration_hours: 27
+    url: https://coursera.org/share/cda0481bda27d5f4f774608653ab9b72
+    description: >
+      Clustering, anomaly detection, recommender systems, and reinforcement learning.
+    skills:
+      - Clustering
+      - Anomaly Detection
+      - Recommender Systems
+      - Collaborative Filtering
+      - Reinforcement Learning
+
+documentation:
+  readme: README.md
+  achievements: achievements.md
+
+tags:
+  - machine-learning
+  - deeplearning-ai
+  - coursera

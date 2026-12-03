@@ -1,0 +1,42 @@
+id: vidyut-25-technical-presenter
+title: Technical Presenter, Vidyut 25
+event: Vidyut 25
+role: Technical Presenter
+topic: Noise Margin Detection using Machine Learning
+date: "2025"
+description: >
+  Built and presented a noise margin prediction tool using XGBoost, achieving 95% accuracy in
+  classifying circuit noise levels across three categories (low, medium, high). Developed a
+  Streamlit web interface with real-time tuning of circuit parameters that returns predicted
+  noise levels with recommendations, removing manual noise analysis time by 100%. Delivered talks
+  simplifying circuit noise and machine learning concepts for technical and non-technical audiences.
+
+links:
+  live: https://noisemargindetectorsplintersword.streamlit.app/
+  github: https://github.com/SplinterSword/Noise_Margin_Detector
+
+categories:
+  - ai
+  - machine-learning
+  - electronics
+
+technologies:
+  languages:
+    - Python
+  frontend:
+    - Streamlit
+  ai:
+    - XGBoost
+
+documentation:
+  readme: README.md
+  highlights: highlights.md
+
+verification:
+  status: user_confirmed
+  sources: []
+
+tags:
+  - presentation
+  - machine-learning
+  - hardware
