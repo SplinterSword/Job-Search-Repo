@@ -1,0 +1,52 @@
+id: rag-search-engine
+name: RAG Search Engine
+description: >
+  Movie search engine combining lexical BM25 retrieval over an inverted index with dense semantic
+  retrieval over chunk embeddings, fused through weighted scoring or Reciprocal Rank Fusion (RRF).
+  Adds optional Gemini query enhancement, Gemini and cross-encoder reranking, CLIP multimodal image
+  queries, LLM-as-judge evaluation, and RAG workflows for question answering, summarization, and
+  citations. Implemented as runnable CLIs over shared retrieval libraries with cached indexes.
+
+links:
+  github: https://github.com/SplinterSword/RAG-Search-Engine
+  demo_video: https://youtu.be/HEx0A5R-_Tc
+
+categories:
+  - ai
+  - search
+  - rag
+  - backend
+
+technologies:
+  languages:
+    - Python
+  search:
+    - BM25
+    - Inverted Index
+    - Reciprocal Rank Fusion (RRF)
+    - Cosine Similarity
+  ai:
+    - Gemini
+    - Sentence Embeddings
+    - CLIP
+    - Cross-Encoder (ms-marco-TinyBERT-L2-v2)
+  evaluation:
+    - LLM-as-a-Judge
+    - Precision/Recall/F1@k
+  other:
+    - Retrieval-Augmented Generation
+
+documentation:
+  readme: README.md
+  diagram: architecture.drawio
+
+verification:
+  status: user_confirmed
+  sources:
+    - https://github.com/SplinterSword/RAG-Search-Engine
+
+tags:
+  - rag
+  - hybrid-search
+  - python
+  - gemini

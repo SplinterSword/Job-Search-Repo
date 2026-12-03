@@ -1,0 +1,47 @@
+id: eyenet
+name: EyeNet
+description: >
+  Real-time campus incident detection system with a multi-threaded pipeline isolating capture,
+  CV inference, persistence, and alerting. Runs YOLOv8 hazard detection and face-recognition-based
+  unknown visitor alerts per frame, with ByteTrack object tracking, temporal persistence filters,
+  and per-severity cooldowns to reduce false positives. Streams live MJPEG video and Server-Sent
+  Events alerts to a Flask dashboard backed by SQLite in WAL mode.
+
+links:
+  github: https://github.com/SplinterSword/EyeNet
+  demo_video: https://youtu.be/iarosznhHE8
+
+categories:
+  - ai
+  - computer-vision
+  - real-time
+  - backend
+
+technologies:
+  languages:
+    - Python
+  frontend:
+    - Flask dashboard
+  backend:
+    - Flask
+    - Server-Sent Events
+  databases:
+    - SQLite
+  ai:
+    - OpenCV
+    - YOLOv8
+    - ByteTrack
+
+documentation:
+  readme: README.md
+  technical: Technical_Documentation.md
+
+verification:
+  status: user_confirmed
+  sources:
+    - https://github.com/SplinterSword/EyeNet
+
+tags:
+  - computer-vision
+  - real-time
+  - surveillance

@@ -1,0 +1,50 @@
+id: passwuts
+name: Passwuts
+description: >
+  Zero-knowledge password manager with client-side AES-GCM encryption and PBKDF2 key derivation
+  (100k iterations, SHA-256). The server stores only ciphertext and IV, never plaintext passwords
+  or encryption keys. Built as a pnpm monorepo sharing a @pm/crypto package across a Next.js web
+  app and a Chrome/Firefox browser extension (Manifest V3) with httpOnly session-cookie auth.
+
+links:
+  github: https://github.com/SplinterSword/Passwuts
+  live_demo: https://passwuts-web.vercel.app/accounts
+  demo_video: https://youtu.be/G1m7K7ZG1M0
+
+categories:
+  - fullstack
+  - security
+  - browser-extension
+
+technologies:
+  languages:
+    - TypeScript
+  frontend:
+    - Next.js
+    - Vite
+    - Manifest V3
+  backend:
+    - Firebase Admin SDK
+  security:
+    - Web Crypto API
+    - AES-GCM
+    - PBKDF2
+  databases:
+    - Firebase
+
+documentation:
+  readme: README.md
+  technical: Technical_Documentation.md
+  diagrams:
+    - architecture-overview.drawio
+    - architecture-detailed.drawio
+
+verification:
+  status: user_confirmed
+  sources:
+    - https://github.com/SplinterSword/Passwuts
+
+tags:
+  - security
+  - zero-knowledge
+  - browser-extension

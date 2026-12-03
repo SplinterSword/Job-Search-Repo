@@ -1,0 +1,52 @@
+id: octogen
+name: Octogen
+description: >
+  AI-powered GitHub repo Q&A platform with a RAG pipeline using 768-dim vector embeddings
+  stored in pgvector. Implements tiered model routing by token count (Llama 8B, then GPT-120B,
+  then Gemini Flash) to minimize cost and latency, with Stripe credits, team collaboration,
+  and meeting transcription via AssemblyAI.
+
+links:
+  github: https://github.com/SplinterSword/octogen
+  live_demo: https://octogen-rouge.vercel.app/create
+  demo_video: https://youtu.be/i9nKra_EvrE
+
+categories:
+  - fullstack
+  - developer-tools
+  - ai
+
+technologies:
+  languages:
+    - TypeScript
+  frontend:
+    - Next.js
+  backend:
+    - tRPC
+    - Prisma
+  databases:
+    - pgvector
+  ai:
+    - Gemini
+    - Groq
+    - Llama 8B
+    - GPT-120B
+  integrations:
+    - Stripe
+    - AssemblyAI
+  infrastructure:
+    - Vercel
+
+documentation:
+  readme: README.md
+  technical: Technical_Documentation.md
+
+verification:
+  status: user_confirmed
+  sources:
+    - https://github.com/SplinterSword/octogen
+
+tags:
+  - rag
+  - developer-tools
+  - ai-agents

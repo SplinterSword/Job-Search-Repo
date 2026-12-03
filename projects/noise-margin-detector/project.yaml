@@ -1,0 +1,38 @@
+id: noise-margin-detector
+name: Noise Margin Detector
+description: >
+  Noise margin prediction tool built with XGBoost, achieving 95% accuracy in classifying circuit
+  noise levels across three categories (low, medium, high). Includes a Streamlit web interface with
+  real-time tuning of circuit parameters (supply voltage, threshold voltage, temperature, load
+  capacitance) that returns the predicted noise level with noise-reduction recommendations.
+  Presented as a technical talk at Vidyut 25.
+
+links:
+  github: https://github.com/SplinterSword/Noise_Margin_Detector
+  live_demo: https://noisemargindetectorsplintersword.streamlit.app/
+
+categories:
+  - ai
+  - machine-learning
+  - hardware
+
+technologies:
+  languages:
+    - Python
+  frontend:
+    - Streamlit
+  ai:
+    - XGBoost
+
+documentation:
+  readme: README.md
+
+verification:
+  status: user_confirmed
+  sources:
+    - https://github.com/SplinterSword/Noise_Margin_Detector
+
+tags:
+  - machine-learning
+  - xgboost
+  - electronics

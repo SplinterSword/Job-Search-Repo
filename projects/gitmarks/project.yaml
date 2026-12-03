@@ -1,0 +1,39 @@
+id: gitmarks
+name: GitMarks
+description: >
+  Neovim plugin with a Go + MongoDB backend that pins files to keys 1-9 and syncs them across
+  every clone of a repo. Marks are keyed by the normalized git origin URL with relative paths,
+  so teammates inherit the same navigation map on a fresh clone. Ships as a ~22MB multi-stage
+  distroless Docker image running as non-root.
+
+links:
+  github: https://github.com/SplinterSword/gitmarks
+  demo_video: https://youtu.be/_5GOnO6ZNrY
+
+categories:
+  - developer-tools
+  - backend
+
+technologies:
+  languages:
+    - Go
+    - Lua
+  editor:
+    - Neovim
+  databases:
+    - MongoDB
+  infrastructure:
+    - Docker
+
+documentation:
+  readme: README.md
+
+verification:
+  status: user_confirmed
+  sources:
+    - https://github.com/SplinterSword/gitmarks
+
+tags:
+  - developer-tools
+  - neovim
+  - go

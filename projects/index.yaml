@@ -59,3 +59,30 @@ projects:
       - Flask
       - SQLite
       - Server-Sent Events
+
+  - id: noise-margin-detector
+    name: Noise Margin Detector
+    path: noise-margin-detector/
+    categories:
+      - ai
+      - machine-learning
+      - hardware
+    technologies:
+      - Python
+      - XGBoost
+      - Streamlit
+
+  - id: rag-search-engine
+    name: RAG Search Engine
+    path: rag-search-engine/
+    categories:
+      - ai
+      - search
+      - rag
+      - backend
+    technologies:
+      - Python
+      - BM25
+      - Gemini
+      - CLIP
+      - Cross-Encoder
