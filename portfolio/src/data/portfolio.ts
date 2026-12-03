@@ -143,11 +143,10 @@ export const services: Service[] = [
 ];
 
 export const highlights: string[] = [
-  "Architected ElevIQ from a blank repository by selecting the React/TypeScript and Node.js/Express stack and designing a scalable folder structure, resulting in a three-engineer team that could onboard quickly from the docs and AI-agent rules.",
-  "Shipped the 10+ screen participant portal in a day and the full platform solo by reusing components and building cohorts, memberships, roles, dashboards, and reports end to end, resulting in delivery ahead of the hard deadline.",
-  "Built the OPD clinical simulation by implementing the full flow from history taking through handover, resulting in a 35+ screen product with metadata-tagged actions ready for scoring.",
-  "Designed DBMCI's revision engine by parsing 100+ page PDFs into markdown and applying semantic chunking with typed metadata, resulting in source-cited, hallucination-free retrieval.",
-  "Containerized and deployed both products by writing optimized 24MB Dockerfiles and least-privilege GCP CI/CD pipelines, resulting in cleanly separated test and production environments.",
+  "Shipped a 10+ screen participant portal and admin console ahead of a 1-week deadline, demoing live to investors and clients; led a team of 2 engineers via PR review and branch protection, later delegating report-rendering and responsive-UI work.",
+  "Independently delivered the platform's entire backend and remaining product surface (cohorts, memberships, roles, live dashboards, reports) from scratch to meet a hard deadline - architected, implemented, and tested solo in a week.",
+  "Built a 35+ screen outpatient department (OPD) clinical simulation (history taking, examination, labs, diagnosis, prescription, and handover) with a scoring engine using semantic similarity and Large Language Model (LLM) evaluation over keyword heuristics.",
+  "Designed a Retrieval-Augmented Generation (RAG) pipeline for DBMCI (India's largest NEET prep platform) - parsed 100+ page medical PDFs to markdown, applied semantic chunking, and stored typed, metadata-rich chunks for hallucination-free retrieval.",
 ];
 
 export const experiences: Experience[] = [
@@ -176,11 +175,13 @@ export const experiences: Experience[] = [
       "Microsoft Azure",
     ],
     achievements: [
-      "Architected ElevIQ from a blank repository by selecting the React/TypeScript and Node.js/Express stack and designing a scalable folder structure, resulting in a three-engineer team that could onboard quickly from the docs and AI-agent rules.",
-      "Shipped the 10+ screen participant portal in a day and the full platform solo by reusing components and building cohorts, memberships, roles, dashboards, and reports end to end, resulting in delivery ahead of the hard deadline.",
-      "Demoed the completed portal and console to investors and clients by walking through live participant and admin flows, resulting in an enthusiastic response and a public launch on 19/08/26.",
-      "Replaced a proposed web-scraping approach by integrating official CIP CSV datasets, fuzzy matching, and the O*NET API during the approval wait, resulting in automatic role and capability assignment with only minor fixes needed once the key arrived.",
-      "Built an AI chat agent by wiring tool-calling access to live organization data and a knowledge base, resulting in real-time answers about participants, cohorts, and roles alongside AI-generated alignment pathways.",
+      "Architected ElevIQ from scratch - selected the full stack (React, TypeScript, Node.js, Express), structured a scalable folder layout, and authored onboarding documentation as the team grew from 1 to 3 engineers.",
+      "Designed and implemented session-based HTTPS cookie authentication with OAuth - produced an architectural diagram, iterated through a supervisor review cycle, and delivered a fully typed, scalable implementation.",
+      "Shipped a 10+ screen participant portal and admin console ahead of a 1-week deadline, demoing live to investors and clients; led a team of 2 engineers via PR review and branch protection, later delegating report-rendering and responsive-UI work.",
+      "Engineered a multi-tenant organization model with scoped roles, SMTP-based admin invite/delete workflows, and a security middleware layer blocking privilege escalation via direct API calls; owned deployment migration to Microsoft Azure.",
+      "Replaced a suggested web-scraping approach with a CIP/O*NET data pipeline - integrated official CIP datasets with fuzzy-matched O*NET codes to auto-assign roles and capability signals for new CTT programs, pre-building the integration ahead of API approval so only minor fixes remained once the key arrived.",
+      "Independently delivered the platform's entire backend and remaining product surface (cohorts, memberships, roles, live dashboards, reports) from scratch to meet a hard deadline - architected, implemented, and tested solo in a week.",
+      "Developed an AI agent chatbot with tool-calling access to live org data (cohort membership, role filters, knowledge-base search) for real-time participant and admin queries.",
     ],
   },
   {
@@ -214,11 +215,14 @@ export const experiences: Experience[] = [
       "Vercel",
     ],
     achievements: [
-      "Took end-to-end ownership across three products by carrying Medicoed, Prasha, and DBMCI's revision engine from frontend through backend and deployment, resulting in continuous production releases on web and mobile.",
-      "Rebuilt the Prasha research room by deleting the broken chat backend and reimplementing chat and file sharing, resulting in working real-time messaging, uploads, file search/download, and a friendlier UI.",
-      "Delivered research-room video by re-architecting conferencing on LiveKit's SFU model, resulting in stable screen sharing and video for 10+ concurrent participants.",
-      "Built the OPD clinical simulation by implementing the full flow from history taking through handover, resulting in a 35+ screen product with metadata-tagged actions ready for scoring.",
-      "Designed DBMCI's revision engine by parsing 100+ page PDFs into markdown and applying semantic chunking with typed metadata, resulting in source-cited, hallucination-free retrieval.",
+      "Built a 35+ screen outpatient department (OPD) clinical simulation (history taking, examination, labs, diagnosis, prescription, and handover) with a scoring engine using semantic similarity and Large Language Model (LLM) evaluation over keyword heuristics.",
+      "Diagnosed AI-generated clinical cases converging on common diagnoses; without a training database, devised a randomized diagnosis-sampling strategy to steer generation toward varied, realistic cases.",
+      "Designed a Retrieval-Augmented Generation (RAG) pipeline for DBMCI (India's largest NEET prep platform) - parsed 100+ page medical PDFs to markdown, applied semantic chunking, and stored typed, metadata-rich chunks for hallucination-free retrieval.",
+      "Developed an end-to-end AI chat feature with persistent sessions, tool calling, LLM reranking, and source-cited RAG retrieval; hardened document ingestion with content-hash deduplication and DOM/markdown parsing safeguards.",
+      "Engineered a multi-step course enrollment pipeline for Prasha (application, admin verification, and professor acceptance) with automatic certificate generation supporting per-institution branding.",
+      "Rebuilt the Prasha research chat room UI from scratch - real-time messaging, file transfer - then re-architected video conferencing on LiveKit's Selective Forwarding Unit (SFU) model for 10+ concurrent participants without peer-to-peer mesh overhead.",
+      "Integrated PayU payment gateway (migrated from Stripe) and added an encrypted coupon system with plan expiries, API/frontend gating, and an admin panel for influencer-attributed coupon codes; resolved spam-flagged one-time password (OTP) emails via a DomainKeys Identified Mail (DKIM) fix.",
+      "Dockerized and deployed 4 services to Google Cloud Platform (GCP) with GitHub Actions CI/CD pipelines for both Medicoed and Prasha; ported both apps to Android and iOS via Capacitor.",
     ],
   },
   {
