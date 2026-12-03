@@ -1,0 +1,100 @@
+id: layer5
+organization: Layer5 Organization
+role: Open Source Contributor
+description: >
+  Contributed four merged pull requests across the Layer5 website and Sistent design system,
+  spanning theme-aware UI components, component documentation, scroll animation fixes, and a
+  production-only rendering bug.
+
+links:
+  organization: https://github.com/layer5io
+  repositories:
+    - https://github.com/layer5io/sistent
+    - https://github.com/layer5io/layer5
+
+contributions:
+  - id: sistent-theme-aware-tooltip
+    title: Modified the Box Shadow of Tooltip Component for Darkmode
+    repository: layer5io/sistent
+    pr_number: 1181
+    url: https://github.com/layer5io/sistent/pull/1181
+    merged_at: 2025-12-02
+    categories:
+      - frontend
+      - ui-components
+    technologies:
+      - React
+      - Sistent
+      - CSS
+    description: >
+      Made Sistent tooltip components theme-aware by adding a tooltip modifier that adjusts the
+      shadow to the active light or dark mode, applied to the shared CustomTooltip used across
+      the Layer5 website.
+
+  - id: sistent-collapse-docs
+    title: Collapse docs
+    repository: layer5io/layer5
+    pr_number: 7002
+    url: https://github.com/layer5io/layer5/pull/7002
+    merged_at: 2025-11-02
+    categories:
+      - documentation
+      - ui-components
+    technologies:
+      - Sistent
+      - Markdown
+    description: >
+      Added a documentation page for the Sistent Collapse component with screenshots for review,
+      working through reviewer feedback on styling, heading structure, and anchor links to match
+      the other component pages.
+
+  - id: layer5-gsap-scroll-animation
+    title: Added Fixes to useGsapTimeline.js to make animations smooth
+    repository: layer5io/layer5
+    pr_number: 6762
+    url: https://github.com/layer5io/layer5/pull/6762
+    merged_at: 2025-08-30
+    categories:
+      - frontend
+      - animation
+    technologies:
+      - React
+      - GSAP
+      - ScrollTrigger
+    description: >
+      Fixed scroll-based animations on the Layer5 site by tuning the GSAP timeline hook's
+      ScrollTrigger scrub smoothing and toggle actions, so animations play smoothly on scroll.
+
+  - id: layer5-reviews-production-fix
+    title: Added Fix for Reviews and Social Proof not showing in production
+    repository: layer5io/layer5
+    pr_number: 7107
+    url: https://github.com/layer5io/layer5/pull/7107
+    merged_at: 2025-11-06
+    categories:
+      - frontend
+      - bug-fixes
+    technologies:
+      - React
+      - react-slick
+    description: >
+      Rectified a production-only UI bug where the reviews/social proof section failed to render,
+      traced to the react-slick slider being hidden in production builds, and forced it to display.
+
+documentation:
+  readme: README.md
+  achievements: achievements.md
+
+verification:
+  status: github_merged
+  sources:
+    - https://github.com/layer5io/sistent/pull/1181
+    - https://github.com/layer5io/layer5/pull/7002
+    - https://github.com/layer5io/layer5/pull/6762
+    - https://github.com/layer5io/layer5/pull/7107
+
+tags:
+  - open-source
+  - frontend
+  - design-system
+  - documentation

@@ -1,0 +1,16 @@
+opensource:
+  - id: layer5
+    name: Layer5 Organization
+    path: layer5/
+    role: Open Source Contributor
+    categories:
+      - frontend
+      - ui-components
+      - documentation
+      - animation
+      - bug-fixes
+    technologies:
+      - React
+      - Sistent
+      - GSAP
+      - react-slick
