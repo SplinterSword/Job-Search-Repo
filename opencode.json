@@ -1,4 +1,9 @@
 {
+  "instructions": [
+    ".agent/AGENT.md",
+    ".agent/rules.md",
+    ".agent/skills.md"
+  ],
   "mcp": {
     "servers": {
       "context7": {
