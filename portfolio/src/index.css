@@ -38,7 +38,7 @@ body {
   padding-bottom: 0.2rem;
 }
 
-.nav-link-active::after {
+.nav-link::after {
   content: "";
   position: absolute;
   left: 0;
@@ -46,6 +46,19 @@ body {
   bottom: -2px;
   height: 1px;
   background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms ease;
+}
+
+.nav-link-active::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-link::after {
+    transition-duration: 0.01ms;
+  }
 }
 
 .project-image {
