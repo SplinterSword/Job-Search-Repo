@@ -71,13 +71,16 @@
 #set par(leading: 0.5em, spacing: 0pt)
 
 #let section(title, body) = {
+  v(0.5em)
   text(size: 9.5pt, weight: "bold")[#upper(title)]
+  linebreak()
   line(length: 100%, stroke: 0.4pt)
+  v(0.2em)
   body
 }
 
 #align(center)[
-  #text(size: 16pt, weight: "bold")[#name]
+  #text(size: 16pt, weight: "bold")[#name] \
   #text(size: 8.5pt)[#phone | #email | #linkedin | #github | #youtube]
 ]
 
