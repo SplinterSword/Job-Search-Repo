@@ -7,7 +7,7 @@ type Props = {
 
 export default function ProjectCard({ project, index }: Props) {
   return (
-    <article className="group transition duration-300 hover:-translate-y-1">
+    <article className="group h-full transition duration-300 hover:-translate-y-1">
       <div className="overflow-hidden rounded-2xl bg-neutral-100 transition-shadow duration-300 group-hover:shadow-xl">
         {project.image ? (
           <img

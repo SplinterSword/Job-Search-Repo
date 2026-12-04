@@ -37,7 +37,7 @@ export default function Contact() {
           <Reveal delay={0}>
             <a
               href={`mailto:${profile.email}`}
-              className="block rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-lg"
+              className="block h-full rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-lg"
             >
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted">Email</p>
               <p className="mt-2 text-lg font-semibold">{profile.email}</p>
@@ -49,7 +49,7 @@ export default function Contact() {
                 href={link.url}
                 target="_blank"
                 rel="noreferrer"
-                className="block rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-lg"
+                className="block h-full rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-lg"
               >
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted">{link.label}</p>
                 <p className="mt-2 break-all text-lg font-semibold">{link.url}</p>

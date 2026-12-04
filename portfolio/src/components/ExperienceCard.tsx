@@ -11,7 +11,7 @@ export default function ExperienceCard({ experience, compact = false }: Props) {
 
   return (
     <article
-      className={`rounded-2xl p-7 transition duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-9 ${
+      className={`h-full rounded-2xl p-7 transition duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-9 ${
         featured ? "bg-ink text-white" : "border border-black/10 bg-white"
       }`}
     >

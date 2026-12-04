@@ -122,7 +122,7 @@ export default function Home() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {skillGroups.slice(0, 6).map((group, i) => (
             <Reveal key={group.title} delay={i * 0.06}>
-              <div className="rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+              <div className="h-full rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg">
                 <h3 className="text-xs font-bold uppercase tracking-[0.2em]">{group.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-neutral-600">{group.items.join(" · ")}</p>
               </div>

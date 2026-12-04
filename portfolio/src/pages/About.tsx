@@ -42,7 +42,7 @@ export default function About() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group, i) => (
             <Reveal key={group.title} delay={i * 0.05}>
-              <div className="rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+              <div className="h-full rounded-xl border border-black/10 p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg">
                 <h2 className="text-xs font-bold uppercase tracking-[0.2em]">{group.title}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-neutral-600">{group.items.join(" · ")}</p>
               </div>
