@@ -14,7 +14,7 @@ export default function ProjectCard({ project, index }: Props) {
             src={project.image}
             alt={project.name}
             loading="lazy"
-            className="project-image transition duration-500 group-hover:scale-[1.03]"
+            className="project-image transition duration-500 group-hover:brightness-95"
           />
         ) : (
           <div className="project-image flex items-center justify-center bg-ink px-6 text-center">

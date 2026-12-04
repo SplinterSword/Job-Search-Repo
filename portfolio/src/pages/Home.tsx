@@ -10,7 +10,7 @@ export default function Home() {
 
   return (
     <div className="mx-auto max-w-7xl space-y-24 px-6 pb-24 sm:px-10">
-      <section className="hero-card px-6 py-16 text-center text-white sm:px-12 sm:py-24">
+      <section className="hero-card px-6 pb-28 pt-16 text-center text-white sm:px-12 sm:pb-32 sm:pt-24">
         <Reveal entrance delay={0}>
           <p className="mb-8 text-[10px] font-bold uppercase tracking-[0.3em] text-white/50">
             {profile.headline} · {profile.yearsOfExperience}+ years
@@ -39,21 +39,23 @@ export default function Home() {
         </Reveal>
 
         <Reveal entrance delay={0.32}>
-          <div className="mt-16 grid gap-5 sm:grid-cols-2">
+          <div className="mt-16 grid gap-5 pb-6 sm:grid-cols-2">
             {projects.slice(0, 2).map((project) => (
-              <Link key={project.id} to="/work" className="group overflow-hidden rounded-2xl text-left">
+              <Link key={project.id} to="/work" className="group min-w-0 overflow-hidden rounded-2xl text-left">
                 {project.image ? (
                   <img
                     src={project.image}
                     alt={project.name}
-                    className="project-image rounded-2xl transition duration-500 group-hover:scale-[1.03]"
+                    className="project-image rounded-2xl transition duration-500 group-hover:brightness-95"
                   />
                 ) : (
                   <div className="project-image flex items-center justify-center rounded-2xl bg-neutral-900 text-2xl font-bold text-white">
                     {project.name}
                   </div>
                 )}
-                <p className="mt-4 text-sm font-semibold tracking-wide">{project.name}</p>
+                <p className="mt-4 inline-block shrink-0 whitespace-nowrap rounded-full bg-white/10 px-3 py-1 text-sm font-semibold text-white/90">
+                  {project.name}
+                </p>
               </Link>
             ))}
           </div>
