@@ -87,7 +87,7 @@ type Project = {
 | `/contact` | `Contact.tsx` | Big "Let's collaborate!" hero, mailto CTA, links |
 
 Components:
-- `Navbar.tsx` — fixed nav; left: Home/About/Experience, center: orange diamond, right: Works/Contact.
+- `Navbar.tsx` — fixed desktop nav (Home/About/Experience · orange diamond · Works/Contact) and a mobile hamburger menu below `md` with diamond + "Sparsh Jain" branding; closes on route change.
 - `ExperienceCard.tsx` — dark for `featured`, light otherwise; optional `compact` limits bullets to two and chips to five.
 - `ProjectCard.tsx` — image or dark name panel, metadata, tech chips, external links.
 - `SectionHeading.tsx` — small uppercase label with a hairline rule.
