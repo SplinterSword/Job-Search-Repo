@@ -7,6 +7,7 @@
 #let linkedin = "linkedin.com/in/your-handle"
 #let github = "github.com/your-handle"
 #let youtube = "youtube.com/@your-handle"
+#let portfolio = "job-search-repo-psi.vercel.app"
 
 #let skills = (
   "Languages & Frameworks: TypeScript, JavaScript, Python, React, Next.js",
@@ -81,7 +82,7 @@
 
 #align(center)[
   #text(size: 16pt, weight: "bold")[#name] \
-  #text(size: 8.5pt)[#phone | #email | #linkedin | #github | #youtube]
+  #text(size: 8.5pt)[#phone | #email | #linkedin | #github | #youtube | #portfolio]
 ]
 
 #section("Technical Skills")[

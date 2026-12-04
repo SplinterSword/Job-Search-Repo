@@ -27,9 +27,10 @@ The intended output of the repo is tailored, evidence-backed job application mat
 | LinkedIn | https://linkedin.com/in/sparsh-jain2003 |
 | GitHub | https://github.com/SplinterSword |
 | YouTube | https://youtube.com/@sparshjain3724 |
+| Portfolio | https://job-search-repo-psi.vercel.app/ |
 | Education | B.Tech, Electronics and Communication, Jaypee Institute of Information Technology, 2026, CGPA 7.74 |
 
-The link to a portfolio site was intentionally removed from `profile/identity.yaml` — do not re-add it without being asked.
+The portfolio link lives in `profile/identity.yaml` and in both resume templates. Keep all three in sync when it changes.
 
 ## 3. Directory map
 
