@@ -6,6 +6,8 @@ Complete reference for the `portfolio/` subproject. Root career data and cross-p
 
 This folder is a Vite + React + TypeScript + Tailwind portfolio website modeled visually on the Orafolio Framer template and populated with Sparsh Jain's real career data from the root repository.
 
+Approved runtime dependencies: `react`, `react-dom`, `react-router-dom`, `framer-motion`. Do not add others without an explicit request.
+
 ## 2. File map
 
 ```
@@ -30,7 +32,7 @@ portfolio/
     ├── App.tsx       # Navbar, Routes, Footer
     ├── index.css     # Tailwind v4 import + theme tokens
     ├── data/portfolio.ts
-    ├── components/   # Navbar, Footer, SectionHeading, ProjectCard, ExperienceCard
+    ├── components/   # Navbar, Footer, SectionHeading, ProjectCard, ExperienceCard, Reveal
     └── pages/        # Home, About, Experience, Work, Contact
 ```
 
@@ -89,6 +91,7 @@ Components:
 - `ExperienceCard.tsx` — dark for `featured`, light otherwise; optional `compact` limits bullets to two and chips to five.
 - `ProjectCard.tsx` — image or dark name panel, metadata, tech chips, external links.
 - `SectionHeading.tsx` — small uppercase label with a hairline rule.
+- `Reveal.tsx` — Framer Motion wrapper for first-load entrance and scroll-reveal animations; respects `useReducedMotion()`.
 - `Footer.tsx` — diamond logo, profile links, email, copyright.
 
 ## 5. Styling

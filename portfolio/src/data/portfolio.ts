@@ -321,6 +321,7 @@ export const projects: Project[] = [
       "Movie search combining BM25 and semantic retrieval with Reciprocal Rank Fusion, Gemini reranking, CLIP multimodal queries and retrieval-augmented generation.",
     categories: ["ai", "search", "rag"],
     technologies: ["Python", "BM25", "Gemini", "CLIP", "Cross-Encoder"],
+    image: "/images/rag-search-engine.jpg",
     links: [
       { label: "Demo Video", url: "https://youtu.be/HEx0A5R-_Tc" },
       { label: "GitHub", url: "https://github.com/SplinterSword/RAG-Search-Engine" },
@@ -333,6 +334,7 @@ export const projects: Project[] = [
       "XGBoost tool predicting circuit noise levels with 95% accuracy and a Streamlit interface with real-time parameter tuning. Presented at Vidyut 25.",
     categories: ["ai", "machine-learning", "hardware"],
     technologies: ["Python", "XGBoost", "Streamlit"],
+    image: "/images/noise-margin-detector.jpg",
     links: [
       { label: "Live Demo", url: "https://noisemargindetectorsplintersword.streamlit.app/" },
       { label: "GitHub", url: "https://github.com/SplinterSword/Noise_Margin_Detector" },

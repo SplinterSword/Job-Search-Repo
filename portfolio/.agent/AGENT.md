@@ -44,6 +44,7 @@ You operate **only inside `portfolio/`**. Read root files (`profile/`, `experien
 | Framework | Vite 7 + React 19 + TypeScript 5 |
 | Styling | Tailwind CSS v4 via `@tailwindcss/vite` |
 | Routing | `react-router-dom` v7 (`/`, `/about`, `/experience`, `/work`, `/contact`) |
+| Animation | `framer-motion` (explicitly approved dependency) via `src/components/Reveal.tsx` |
 | Visual check | Playwright MCP (headed Chromium), local dev server on `127.0.0.1:5173` |
 | Image prep | `ffmpeg` for extracting poster frames from GitHub demo videos |
 | Content source | Root repo `profile/`, `experiences/`, `projects/`, `achievements/` |

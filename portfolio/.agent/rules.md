@@ -13,7 +13,7 @@ When new information arrives (from the user, root repo files, or a verified exte
 1. Read this file, `portfolio/.agent/AGENT.md`, and `portfolio/.agent/skills.md`.
 2. Read the relevant root career files (`profile/`, `experiences/`, `projects/`, `achievements/`, `certificates/`, `opensource/`) to verify the fact.
 3. Update **only** the portfolio fields that legitimately present that fact — usually a string or array inside `portfolio.ts`.
-4. Do **not** add a new page, route, section, dependency, library, image, or navigation item unless explicitly requested.
+4. Do **not** add a new page, route, section, dependency, library, image, or navigation item unless explicitly requested. `framer-motion` is the one explicitly approved animation dependency.
 5. Do not speculative-build "for later". If a fact does not belong on this one-page-style portfolio, skip it.
 
 YAGNI standard: the smallest change that makes the site accurately reflect the new, relevant fact.
