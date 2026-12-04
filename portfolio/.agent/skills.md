@@ -25,7 +25,7 @@ portfolio/
 ├── vite.config.ts    # React + Tailwind v4 plugins, port 5173
 ├── public/
 │   ├── favicon.svg
-│   └── images/       # local poster frames from project demo videos
+│   └── images/       # local .jpg assets: poster frames, YouTube thumbnail, live demo screenshot
 ├── reference/        # Firecrawl snapshots of the Orafolio template
 └── src/
     ├── main.tsx      # BrowserRouter + StrictMode
@@ -113,6 +113,15 @@ Custom classes: `.hero-card`, `.nav-link`, `.nav-link-active`, `.project-image`.
 
 Design rules: white page, dark rounded cards, orange CTA/diamond, heavy tracking-tight headings, small uppercase labels, generous spacing. Do not change without a request.
 
+### Implementation notes (latest state)
+
+- **Images:** `.project-image` uses `aspect-ratio: 16 / 10` and `object-fit: contain` — full image visible, no crop. Hover uses `brightness-95`, not scale, to avoid re-cropping.
+- **Equal heights:** all card containers use `h-full` so they stretch to the tallest card in their grid row.
+- **CTA arrows:** `ArrowIcon.tsx` is an inline SVG; text glyphs are not used in buttons.
+- **Navigation:** desktop links show at `md+`; mobile uses a hamburger dropdown with `aria-expanded`/`aria-controls`, closes on route change, and animates with Framer Motion while respecting reduced motion.
+- **Animations:** `Reveal.tsx` handles entrance and scroll reveals via Framer Motion; `useReducedMotion()` plus a CSS media query disable motion.
+- **Home hero labels:** project name pills use `whitespace-nowrap`, `bg-white/10` and extra bottom padding so they never clip.
+
 ## 6. Assets
 
 | File | Origin |
@@ -121,9 +130,11 @@ Design rules: white page, dark rounded cards, orange CTA/diamond, heavy tracking
 | `public/images/passwuts.jpg` | Poster frame from Passwuts README demo video |
 | `public/images/gitmarks.jpg` | Poster frame from GitMarks README demo video |
 | `public/images/eyenet.jpg` | Poster frame from EyeNet README demo video |
+| `public/images/rag-search-engine.jpg` | YouTube `maxresdefault.jpg` thumbnail from the RAG Search Engine demo video |
+| `public/images/noise-margin-detector.jpg` | Playwright screenshot of the live Streamlit demo |
 | `public/favicon.svg` | Orange diamond mark |
 
-Projects without images (Noise Margin Detector, RAG Search Engine) render a dark text panel in `ProjectCard`.
+All six projects now have local images. `ProjectCard` falls back to a dark name panel only if a future project has no `image` field.
 
 ## 7. Commands
 
@@ -147,7 +158,8 @@ Projects without images (Noise Margin Detector, RAG Search Engine) render a dark
 
 ## 9. Known caveats
 
-- GitHub `user-attachments` URLs in project READMEs served MP4 videos, not images; poster frames were extracted with `ffmpeg` and saved as `.jpg`.
+- GitHub `user-attachments` URLs in project READMEs served MP4 videos, not images; poster frames were extracted with `ffmpeg` and saved as `.jpg`. The RAG card uses a YouTube thumbnail, and the Noise Margin card uses a screenshot of the live Streamlit demo (which can take a minute to wake from cold start).
+- Any portfolio change that affects structure, components, dependencies, assets, styling or workflows must update these three `.agent` docs in the same change (P12).
 - The site is a client-side SPA; deep links work in Vite dev/preview but a production host must rewrite unknown paths to `index.html`.
 - `reference/` snapshots are design notes from Firecrawl, not factual content about Sparsh.
 - Root `profile/identity.yaml` intentionally has no portfolio link; don't add one without being asked.

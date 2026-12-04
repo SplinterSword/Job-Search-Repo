@@ -46,7 +46,7 @@ You operate **only inside `portfolio/`**. Read root files (`profile/`, `experien
 | Routing | `react-router-dom` v7 (`/`, `/about`, `/experience`, `/work`, `/contact`) |
 | Animation | `framer-motion` (explicitly approved dependency) via `src/components/Reveal.tsx` |
 | Visual check | Playwright MCP (headed Chromium), local dev server on `127.0.0.1:5173` |
-| Image prep | `ffmpeg` for extracting poster frames from GitHub demo videos |
+| Image prep | Local `.jpg` assets: `ffmpeg` poster frames from GitHub demo videos, YouTube thumbnails, and Playwright screenshots of live demos |
 | Content source | Root repo `profile/`, `experiences/`, `projects/`, `achievements/` |
 | Site content | `portfolio/src/data/portfolio.ts` — the single content source |
 
@@ -61,10 +61,14 @@ You operate **only inside `portfolio/`**. Read root files (`profile/`, `experien
 
 ### Site quality
 
-- Preserve the established layout: fixed white nav with orange diamond, dark rounded hero, orange CTA, project cards, dark flagship experience cards.
-- Keep Tailwind tokens and component structure consistent; do not redesign without a request.
-- Keep images local, small, and relevant. Use poster frames extracted from project demo videos, not the MP4s themselves.
+- Preserve the established layout: responsive white nav (desktop links, mobile hamburger), dark rounded hero, orange CTA with SVG arrow, project cards, dark flagship experience cards.
+- Keep Tailwind tokens and component structure consistent; do not redesign without a request. Cards stretch to equal row height via `h-full`; project images use `16/10` with `object-fit: contain`.
+- Keep images local, small, and relevant. Sources include `ffmpeg` poster frames from demo videos, the RAG Search Engine YouTube thumbnail, and a Playwright screenshot of the live Noise Margin Detector demo. Never hotlink or commit MP4s.
 - Maintain `reference/` Firecrawl snapshots as design reference; do not treat them as factual content.
+
+### Documentation upkeep
+
+- Keep `portfolio/.agent/AGENT.md`, `rules.md` and `skills.md` in sync with the site. Whenever structure, components, dependencies, assets, styling or workflows change, update these three files in the same change (see `rules.md` P12).
 
 ### Validation
 
@@ -91,6 +95,7 @@ You operate **only inside `portfolio/`**. Read root files (`profile/`, `experien
 
 - [ ] `portfolio/.agent/rules.md` and `skills.md` consulted when relevant
 - [ ] Only relevant fields in `src/data/portfolio.ts` changed
+- [ ] `AGENT.md`, `rules.md` and `skills.md` updated if the change affected structure, components, dependencies, assets, styling or workflows
 - [ ] No fabricated facts, no new pages/dependencies unless requested
 - [ ] `bun run build` passes
 - [ ] `git status --short` shows only intended portfolio files

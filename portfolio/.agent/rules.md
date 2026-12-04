@@ -30,9 +30,9 @@ Never invent or infer names, dates, roles, companies, metrics, URLs, images, tec
 
 Keep the established system:
 
-- Fixed white nav with orange diamond logo; links: Home / About / Experience / Works / Contact.
-- Dark rounded hero cards with large heavy headings, grey body copy, orange CTA.
-- Light project cards with local images and tech chips.
+- Responsive white nav: desktop links (Home / About / Experience · orange diamond · Works / Contact); below `md` a diamond + "Sparsh Jain" header with a hamburger dropdown containing all five links.
+- Dark rounded hero cards with large heavy headings, grey body copy, orange CTA with a centered SVG arrow.
+- Light project cards with local images and tech chips; images are `16/10` with `object-fit: contain` (no crop), and all cards use `h-full` to match their grid row height.
 - Dark cards for flagship experiences (Cognitive Sprints, Medicoed), light cards for earlier roles.
 - Tailwind theme tokens from `src/index.css` (`accent`, `ink`, `muted`).
 
@@ -72,3 +72,13 @@ Stage only portfolio files belonging to the task. Keep commit messages short and
 ## P11 — When to ask
 
 Ask when a requested change would add structure, dependencies, or unverified facts; when root data conflicts with site data; or before any external/deploy action. Ask one focused question with concrete options.
+
+## P12 — Keep the three portfolio agent docs current
+
+Whenever a change affects the portfolio's structure, components, dependencies, assets, styling, routes, or workflows, update all three files that need it **in the same change**:
+
+- `portfolio/.agent/AGENT.md` — authority, toolchain, responsibilities, tone, checklist
+- `portfolio/.agent/rules.md` — operating rules
+- `portfolio/.agent/skills.md` — file map, schemas, components, assets, commands, caveats
+
+Do not leave a doc describing an older nav, image source, dependency, or layout. Documentation drift is treated as an incomplete task.
