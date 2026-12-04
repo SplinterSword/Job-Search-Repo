@@ -91,6 +91,7 @@ Components:
 - `ExperienceCard.tsx` — dark for `featured`, light otherwise; optional `compact` limits bullets to two and chips to five.
 - `ProjectCard.tsx` — image or dark name panel, metadata, tech chips, external links.
 - `SectionHeading.tsx` — small uppercase label with a hairline rule.
+- `ArrowIcon.tsx` — inline SVG arrow used inside CTA buttons (no font dependency).
 - `Reveal.tsx` — Framer Motion wrapper for first-load entrance and scroll-reveal animations; respects `useReducedMotion()`.
 - `Footer.tsx` — diamond logo, profile links, email, copyright.
 

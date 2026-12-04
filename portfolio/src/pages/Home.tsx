@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { experiences, profile, projects, services, skillGroups } from "../data/portfolio";
+import ArrowIcon from "../components/ArrowIcon";
 import ExperienceCard from "../components/ExperienceCard";
 import ProjectCard from "../components/ProjectCard";
 import Reveal from "../components/Reveal";
@@ -29,11 +30,11 @@ export default function Home() {
         <Reveal entrance delay={0.24}>
           <a
             href={`mailto:${profile.email}`}
-            className="mt-10 inline-flex items-center gap-4 rounded-full bg-accent px-7 py-4 text-sm font-bold text-white transition duration-300 hover:scale-[1.03] hover:brightness-110 active:scale-[0.98]"
+            className="mt-10 inline-flex items-center gap-2 rounded-full bg-accent px-7 py-4 text-sm font-bold text-white transition duration-300 hover:scale-[1.03] hover:brightness-110 active:scale-[0.98]"
           >
             Contact Me
             <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white text-accent">
-              →
+              <ArrowIcon />
             </span>
           </a>
         </Reveal>
