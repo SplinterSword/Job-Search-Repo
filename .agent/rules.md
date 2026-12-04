@@ -16,6 +16,7 @@ A fact is not "recorded" until all dependent files agree with it. When informati
 | New achievement/certification/open-source item | Its collection `index.yaml`, related `profile/summary.md` or skills if relevant, generated resumes |
 | A metric or result in a raw log | `responsibilities.md`, `achievements.md`, index metadata, summary, generated resume bullets |
 | Any fact shown on the public site | `portfolio/src/data/portfolio.ts` (see `portfolio/.agent/rules.md` P1/P2) |
+| Contact links, headline, years of experience, current role/companies | `SplinterSword/README.md` (see R17) |
 
 Never leave a stale copy behind. Use `grep` across the repo to find duplicates before finishing.
 
@@ -166,3 +167,13 @@ When new information is added anywhere in the career record:
 5. Verify with `bun run build` and, if visually relevant, a local Playwright check.
 
 Root career files stay the source of truth; the portfolio is a presentation of them, not an independent record.
+
+## R17 — GitHub profile README sync
+
+`SplinterSword/README.md` is the GitHub profile surface and lives in a nested git repo. When new information is added to the career record, check whether it needs an update — especially contact links, headline, years of experience, current companies/products, or the tech stack.
+
+- Keep it short, first-person and human, in the voice of `profile/summary.md` — no brochure lists or hype.
+- Update only the lines affected by the new fact; do not restructure it without being asked.
+- The four links must always match `profile/identity.yaml`.
+- If the README changes, commit inside `SplinterSword/` and then stage the updated gitlink pointer in the parent repo so both repositories record the change.
+- If no GitHub-profile fact changed, leave the README alone (YAGNI).

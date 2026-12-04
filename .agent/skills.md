@@ -53,6 +53,7 @@ The portfolio link lives in `profile/identity.yaml` and in both resume templates
 ├── resumes/template/     # one-page resume templates
 ├── portfolio/            # Vite/React portfolio website
 │   └── .agent/           # portfolio-specific AGENT.md, rules.md, skills.md
+├── SplinterSword/        # nested git repo — GitHub profile README (tracked as gitlink)
 ├── .secrets/             # IGNORED — FIRECRAWL_API_KEY only
 └── .playwright-mcp/      # IGNORED — browser snapshot artifacts
 ```
@@ -163,6 +164,10 @@ Vite + React + TypeScript + Tailwind v4 site modeled on the Orafolio template an
 | `portfolio/public/images/` | Local poster frames extracted from project demo videos. |
 | `portfolio/reference/` | Firecrawl snapshots of the Orafolio template (design reference only). |
 | `portfolio/bun.lock`, `package.json` | Bun-managed dependencies and scripts — use Bun, not npm. |
+
+### `SplinterSword/` — GitHub profile
+
+Nested git repo containing `README.md`, the GitHub profile surface. The parent repo tracks this directory as a gitlink (`160000`), not as regular files. Its four links must match `profile/identity.yaml`; see `rules.md` R17. When it changes, commit inside `SplinterSword/`, then stage the updated gitlink in the parent repo.
 
 ## 5. Data model and schemas
 

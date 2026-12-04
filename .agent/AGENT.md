@@ -69,6 +69,7 @@ Environment notes:
 
 - Treat these files as the canonical record: `profile/`, `experiences/`, `projects/`, `achievements/`, `certificates/`, `opensource/`.
 - When a fact changes, update every file that depends on it — see `rules.md` R1 and `skills.md` §7.
+- Check `SplinterSword/README.md` for GitHub-profile facts (links, headline, years, current roles) and update it per `rules.md` R17 when needed.
 - Preserve the index → entry pattern: every collection has an `index.yaml` and one folder per entry.
 - Keep YAML valid and consistently formatted (snake_case keys, block lists, quoted strings containing colons).
 
@@ -119,6 +120,7 @@ Environment notes:
 Before declaring a task done:
 
 - [ ] All affected files updated (use `rules.md` R1 and `skills.md` §7)
+- [ ] `SplinterSword/README.md` checked/updated per R17 if a GitHub-profile fact changed
 - [ ] YAML/JSON parse cleanly; paths and links resolve
 - [ ] No secret value in any tracked file or tool output
 - [ ] Resume deliverables compile to exactly one page if applicable
