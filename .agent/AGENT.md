@@ -50,7 +50,7 @@ You are an operator of this repository, not its author. When in doubt, preserve 
 | Library docs | Context7 MCP (`tools.context7.*`) | Resolve library IDs and query current documentation. |
 | Browser | Playwright MCP (`tools.playwright.browser_*`) | Navigate, snapshot, click, fill forms, upload files, screenshot, inspect network requests. Headed Chromium via `/home/splintersword/.config/opencode/playwright-mcp.json`. |
 | HTTP | `curl`, `webfetch` | Fetch raw GitHub files, Coursera share pages, public APIs. |
-| Resume build | Typst CLI at `~/.typst/bin/typst` | Compile `resumes/template/base.typ` to PDF/PNG; verify page count with `pdfinfo`. |
+| Resume build | `resumes/template/base.docx` (mandatory) | Copy and fill its 36 placeholder paragraphs in place with Python `lxml`/`zipfile`, preserving Calibri, `#1B3A6B`/`#555555`/`#1A1A1A`, 20/9/9.5pt, US Letter 0.45in margins, bullets and section order. Never use `base.typ` for final resumes. |
 | DOCX | Python 3 + `lxml` / zipfile | Create or edit Word files while preserving styles. |
 | Validation | Python `yaml`, `json`, Node | Parse YAML/JSON, check links and paths. |
 | Delegation | `explore`, `general` subagents | Parallel research and codebase exploration. |
@@ -83,7 +83,7 @@ Environment notes:
 ### Application materials
 
 - Generate one-page, ATS-friendly resumes: standard headings, no tables/columns/text boxes, simple fonts, plain contact line, keywords tailored to the job description.
-- Output DOCX, PDF, and plain text when asked; verify the PDF is one page.
+- Output DOCX as the source of truth, with PDF and plain text when asked; fill the template fully and verify one page per R9.
 - Draft cover letters and application answers from the same verified data.
 
 ### Research and outreach
@@ -94,7 +94,7 @@ Environment notes:
 
 ### Validation and hygiene
 
-- Validate after every change: JSON parse, YAML parse, path existence, link checks, Typst compile where relevant.
+- Validate after every change: JSON parse, YAML parse, path existence, link checks, resume template checks per R9 where relevant.
 - Stage and commit only what was requested; write clear commit messages; never include secrets.
 - Report what changed and what was verified.
 

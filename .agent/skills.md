@@ -10,7 +10,7 @@ This repository is Sparsh Jain's career data store and job-search workspace. It 
 - detailed work histories with raw logs,
 - project metadata plus upstream technical documentation,
 - achievements, certifications, and open-source contributions,
-- one-page resume templates (Typst and DOCX),
+- one-page resume templates (`base.docx` is the resume template of record; `base.typ` is a non-canonical reference),
 - MCP/tool configuration for research and browser automation.
 
 The intended output of the repo is tailored, evidence-backed job application material.
@@ -148,8 +148,8 @@ Treat these as sources; do not overwrite them when generating new resumes.
 
 | File | Notes |
 |---|---|
-| `base.typ` | One-page Typst template. `#let` variables at top (name, contacts, skills, experiences, projects, education), US Letter, 0.45in margins, 9pt text, four sections. Compile with `~/.typst/bin/typst compile`. |
-| `base.docx` | Editable Word skeleton derived from `Sparsh_Jain_Resume_Octogen.docx`, 36 placeholder paragraphs, same page setup and styles. |
+| `base.typ` | Non-canonical Typst reference. Do not use for final resume deliverables (R9). |
+| `base.docx` | **Resume template of record** (R9). Word skeleton derived from `Sparsh_Jain_Resume_Octogen.docx`: 36 placeholder paragraphs, US Letter with 0.45in margins, Calibri run fonts, `#1B3A6B` name/headings, `#555555` contact/dates, `#1A1A1A` body, 20/9/9.5pt sizes, bold skill labels and company lines, `ListParagraph` bullets, and four sections (skills, experience ×2, projects ×3, education). Copy and fill in place; never rebuild from scratch. |
 
 ### `portfolio/` — public website
 
@@ -400,7 +400,7 @@ tags: [...]
 3. Create `responsibilities.md` (themed sections) and `achievements.md` (XYZ format) from the log.
 4. Add the entry to `experiences/index.yaml`.
 5. Update `profile/skills.yaml` if new technologies appear; update `profile/summary.md` if the story changes.
-6. Validate and compile the resume if needed.
+6. Validate and regenerate the resume from `base.docx` per R9 if needed.
 
 ### 7.3 Adding a project
 
@@ -424,10 +424,10 @@ tags: [...]
 1. Read `profile/identity.yaml`, `profile/skills.yaml`, `profile/education.yaml`, and the relevant collection indexes.
 2. Select the experiences/projects/achievements most relevant to the job description.
 3. Mirror the job's keywords **only where supported** by existing data.
-4. Fill a copy of `resumes/template/base.typ` (or `base.docx`), keeping one page.
-5. Compile: `~/.typst/bin/typst compile <file>.typ <out>.pdf`
-6. Check `pdfinfo <out>.pdf | grep Pages` → must be `1`.
-7. Export plain text for ATS checking; never use tables/columns.
+4. Copy `resumes/template/base.docx` into the application folder and fill its placeholder paragraphs in place with Python `zipfile` + `lxml`, preserving all run, paragraph and section formatting. Never use `base.typ` for a final resume.
+5. Fill every slot backed by verified facts — 3 skill lines, `EXPERIENCE` with 2 companies × up to 7 bullets, `PROJECTS` with 3 projects × 2 bullets, `EDUCATION` — in the template's order. Omit a slot rather than invent content.
+6. Validate per R9: XML parses; `sectPr`, Calibri fonts, `#1B3A6B`/`#555555`/`#1A1A1A` colors, 20/9/9.5pt sizes and bullet numbering are preserved; no tables/columns/text boxes; ≤36 paragraphs; content reaches near the bottom margin without overflow.
+7. Export PDF and plain text from the DOCX when asked. If a DOCX renderer is available, confirm one page with `pdfinfo`; otherwise use the preserved template section properties and slot budget as the one-page gate.
 
 ### 7.6 Job-search workflow
 
@@ -440,9 +440,10 @@ tags: [...]
 
 | Need | Command / path |
 |---|---|
-| Typst CLI | `~/.typst/bin/typst` (not on PATH) |
-| Compile resume | `~/.typst/bin/typst compile resumes/template/base.typ /tmp/opencode/resume.pdf` |
-| Page count | `pdfinfo /tmp/opencode/resume.pdf \| grep Pages` |
+| Resume template (canonical) | `resumes/template/base.docx` — copy and fill in place; never generate from `base.typ` (R9) |
+| Build resume DOCX | Python 3 + `lxml` / `zipfile`, preserving styles, runs and section properties |
+| Resume validation | XML parse + template `sectPr`/fonts/colors/bullets/slot checks per R9; if a renderer exists, `pdfinfo <out>.pdf \| grep Pages` → `1` |
+| Typst CLI (non-canonical) | `~/.typst/bin/typst` — quick drafts only, not final resume deliverables |
 | Validate JSON | `node -e "JSON.parse(require('fs').readFileSync('opencode.json','utf8'))"` |
 | Validate YAML | `python3 -c "import yaml,sys; yaml.safe_load(open(sys.argv[1]))" <file>` |
 | MCP status | `opencode mcp list` |
