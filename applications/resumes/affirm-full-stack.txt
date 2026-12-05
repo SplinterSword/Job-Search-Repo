@@ -1,0 +1,41 @@
+                                                                Sparsh Jain
+  +91 9717791297 | sparshj2003@gmail.com | linkedin.com/in/sparsh-jain2003 | github.com/SplinterSword | youtube.com/@sparshjain3724 | job-search-repo-
+                                                                     psi.vercel.app
+TECHNICAL SKILLS
+Languages & Frameworks: TypeScript, JavaScript, Python, Go, React, Next.js, Node.js, Express, FastAPI
+Product & APIs: REST APIs, WebSockets, Server-Sent Events, OAuth and session-based authentication, role-based access control, multi-tenant
+systems, payment gateway integration (Stripe, PayU)
+Data, Testing & Infrastructure: PostgreSQL, MongoDB, pgvector, Docker, Google Cloud Platform, Microsoft Azure, GitHub Actions CI/CD, reusable
+components and documented test workflows
+EXPERIENCE
+Cognitive Sprints | Full Stack Engineer | Remote, US
+May 2026 - Present
+• Architected ElevIQ from a blank repository by selecting React/TypeScript and Node.js/Express and designing a scalable folder structure, resulting
+  in a three-engineer team that onboarded quickly from the docs and AI-agent rules.
+• Shipped the 10+ screen participant portal in a day and the full platform solo by reusing components and building cohorts, memberships, roles,
+  dashboards and reports end to end, resulting in delivery ahead of the hard deadline.
+• Hardened invitations and role management by adding 72-hour expiry, revocation, owner-only controls and read-only modes, resulting in closed
+  privilege-escalation paths and revivable dead organizations.
+Medicoed | Full Stack Engineer | Remote, US
+Feb 2026 - Present
+• Took end-to-end ownership across three products by carrying Medicoed, Prasha and DBMCI's revision engine from frontend through backend and
+  deployment, resulting in continuous production releases on web and mobile.
+• Migrated payments from Stripe to PayU by building checkout and payment pages to the verification requirements, resulting in an approved end-
+  to-end payment flow.
+• Added an encrypted coupon system by implementing expiries, plan gating and influencer attribution with admin panels, resulting in controlled
+  discounts and partner collaboration.
+• Containerized and deployed both products by writing optimized 24MB Dockerfiles and least-privilege GCP CI/CD pipelines, resulting in cleanly
+  separated test and production environments.
+PROJECTS
+Octogen | Next.js, TypeScript, tRPC, Prisma, pgvector, Gemini, Groq
+GitHub: github.com/SplinterSword/octogen
+• Built a full-stack application with typed tRPC APIs, Prisma and pgvector, resulting in vector search over per-file embeddings with grounded
+  answers.
+GitMarks | Go, Lua, Neovim, MongoDB, Docker
+GitHub: github.com/SplinterSword/gitmarks
+• Built a Go-backed developer tool with a Neovim plugin and MongoDB persistence, resulting in a containerized workflow for bookmarking
+  technical references.
+EDUCATION
+B.Tech, Electronics and Communication | Jaypee Institute of Information Technology
+2026 | CGPA: 7.74
+

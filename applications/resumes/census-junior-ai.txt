@@ -1,0 +1,39 @@
+                                                                Sparsh Jain
+  +91 9717791297 | sparshj2003@gmail.com | linkedin.com/in/sparsh-jain2003 | github.com/SplinterSword | youtube.com/@sparshjain3724 | job-search-repo-
+                                                                     psi.vercel.app
+TECHNICAL SKILLS
+Languages & Frameworks: Python, TypeScript, JavaScript, FastAPI, Flask, Streamlit, React, Next.js, Node.js
+AI & Machine Learning: Retrieval-Augmented Generation (RAG), LLM integration (Gemini, Groq), AI agents and tool calling, Google Agent
+Development Kit, vector embeddings and semantic search, XGBoost, computer vision (OpenCV, YOLOv8)
+Data & Infrastructure: PostgreSQL, MongoDB, pgvector, SQLite, Docker, Google Cloud Platform, Microsoft Azure, GitHub Actions CI/CD, REST
+APIs, Git and PR-based review
+EXPERIENCE
+Medicoed | Full Stack Engineer | Remote, US
+Feb 2026 - Present
+• Designed DBMCI's revision engine by parsing 100+ page PDFs into markdown and applying semantic chunking with typed metadata, resulting in
+  source-cited, hallucination-free retrieval.
+• Fixed unfair scoring by replacing keyword heuristics with semantic similarity and LLM evaluation, resulting in fair assessment when final
+  diagnoses used different wording.
+• Built the OPD clinical simulation by implementing the full flow from history taking through handover, resulting in a 35+ screen product with
+  metadata-tagged actions ready for scoring.
+• Solved AI case convergence by sampling random diagnoses from the available options as prompts, resulting in varied, realistic cases without a
+  training database.
+Cognitive Sprints | Full Stack Engineer | Remote, US
+May 2026 - Present
+• Built an AI chat agent by wiring tool-calling access to live organization data and a knowledge base, resulting in real-time answers about
+  participants, cohorts and roles alongside AI-generated alignment pathways.
+• Replaced a proposed web-scraping approach by integrating official CIP CSV datasets, fuzzy matching and the O*NET API during the approval
+  wait, resulting in automatic role and capability assignment with only minor fixes once the key arrived.
+PROJECTS
+RAG Search Engine | Python, BM25, Gemini, CLIP, Cross-Encoder
+GitHub: github.com/SplinterSword/RAG-Search-Engine
+• Built a hybrid retrieval pipeline combining BM25, semantic embeddings, reciprocal-rank fusion and a cross-encoder reranker, resulting in relevant
+  results with optional retrieval-augmented answers.
+EyeNet | Python, OpenCV, YOLOv8, Flask, SQLite, SSE
+GitHub: github.com/SplinterSword/EyeNet
+• Built a real-time computer-vision pipeline with YOLOv8 hazard detection and a Flask dashboard that streams live alerts over Server-Sent Events,
+  resulting in severity-sorted alerts in the browser.
+EDUCATION
+B.Tech, Electronics and Communication | Jaypee Institute of Information Technology
+2026 | CGPA: 7.74
+

@@ -1,0 +1,40 @@
+                                                                Sparsh Jain
+  +91 9717791297 | sparshj2003@gmail.com | linkedin.com/in/sparsh-jain2003 | github.com/SplinterSword | youtube.com/@sparshjain3724 | job-search-repo-
+                                                                     psi.vercel.app
+TECHNICAL SKILLS
+Languages & Frameworks: TypeScript, JavaScript, Python, Go, React, Next.js, Node.js, Express, FastAPI
+AI & Agents: LLM integration (Gemini, Groq), AI agents and tool calling, Google Agent Development Kit, RAG, vector embeddings and semantic
+search, LLM evaluation
+Data & Infrastructure: PostgreSQL, MongoDB, pgvector, Docker, Google Cloud Platform, Microsoft Azure, GitHub Actions CI/CD, REST APIs,
+WebSockets, SSE
+EXPERIENCE
+Cognitive Sprints | Full Stack Engineer | Remote, US
+May 2026 - Present
+• Architected ElevIQ from a blank repository by selecting React/TypeScript and Node.js/Express and designing a scalable folder structure, resulting
+  in a three-engineer team that onboarded quickly from the docs and AI-agent rules.
+• Shipped the 10+ screen participant portal in a day and the full platform solo by reusing components and building cohorts, memberships, roles,
+  dashboards and reports end to end, resulting in delivery ahead of the hard deadline.
+• Built an AI chat agent by wiring tool-calling access to live organization data and a knowledge base, resulting in real-time answers about
+  participants, cohorts and roles alongside AI-generated alignment pathways.
+• Demoed the completed portal and console to investors and clients by walking through live participant and admin flows, resulting in an
+  enthusiastic response and a public launch on 19/08/26.
+Medicoed | Full Stack Engineer | Remote, US
+Feb 2026 - Present
+• Took end-to-end ownership across three products by carrying Medicoed, Prasha and DBMCI's revision engine from frontend through backend and
+  deployment, resulting in continuous production releases on web and mobile.
+• Fixed unfair scoring by replacing keyword heuristics with semantic similarity and LLM evaluation, resulting in fair assessment when final
+  diagnoses used different wording.
+• Containerized and deployed both products by writing optimized 24MB Dockerfiles and least-privilege GCP CI/CD pipelines, resulting in cleanly
+  separated test and production environments.
+PROJECTS
+Octogen | Next.js, TypeScript, tRPC, Prisma, pgvector, Gemini, Groq
+GitHub: github.com/SplinterSword/octogen
+• Built a full-stack AI application with typed tRPC APIs, Prisma and pgvector, resulting in semantic retrieval over stored embeddings.
+RAG Search Engine | Python, BM25, Gemini, CLIP, Cross-Encoder
+GitHub: github.com/SplinterSword/RAG-Search-Engine
+• Built a hybrid retrieval pipeline combining BM25, semantic embeddings and cross-encoder reranking, resulting in relevant results with optional
+  retrieval-augmented answers.
+EDUCATION
+B.Tech, Electronics and Communication | Jaypee Institute of Information Technology
+2026 | CGPA: 7.74
+

@@ -1,0 +1,40 @@
+                                                                Sparsh Jain
+  +91 9717791297 | sparshj2003@gmail.com | linkedin.com/in/sparsh-jain2003 | github.com/SplinterSword | youtube.com/@sparshjain3724 | job-search-repo-
+                                                                     psi.vercel.app
+TECHNICAL SKILLS
+Languages & Frameworks: TypeScript, JavaScript, Python, Go, React, Next.js, Node.js, Express, FastAPI
+Security & Architecture: OAuth and session-based authentication, RBAC, multi-tenant systems, Web Crypto API, REST APIs, WebSockets, SSE
+Data & Infrastructure: PostgreSQL, MongoDB, pgvector, Docker, Google Cloud Platform, Microsoft Azure, GitHub Actions CI/CD
+EXPERIENCE
+Cognitive Sprints | Full Stack Engineer | Remote, US
+May 2026 - Present
+• Architected ElevIQ from a blank repository by selecting React/TypeScript and Node.js/Express and designing a scalable folder structure, resulting
+  in a three-engineer team that onboarded quickly from the docs and AI-agent rules.
+• Hardened invitations and role management by adding 72-hour expiry, revocation, owner-only controls and read-only modes, resulting in closed
+  privilege-escalation paths and revivable dead organizations.
+• Built an AI chat agent by wiring tool-calling access to live organization data and a knowledge base, resulting in real-time answers about
+  participants, cohorts and roles.
+Medicoed | Full Stack Engineer | Remote, US
+Feb 2026 - Present
+• Took end-to-end ownership across three products by carrying Medicoed, Prasha and DBMCI's revision engine from frontend through backend and
+  deployment, resulting in continuous production releases on web and mobile.
+• Added an encrypted coupon system by implementing expiries, plan gating and influencer attribution with admin panels, resulting in controlled
+  discounts and partner collaboration.
+• Containerized and deployed both products by writing optimized 24MB Dockerfiles and least-privilege GCP CI/CD pipelines, resulting in cleanly
+  separated test and production environments.
+AfterQuery | Software Engineer | Remote, US
+Aug 2025 - Jan 2026
+• Automated LLM testing by writing shell-scripting pipelines, resulting in hands-off evaluation and clear per-model performance insights.
+PROJECTS
+Passwuts | Next.js, TypeScript, Web Crypto API, Firebase, Manifest V3
+GitHub: github.com/SplinterSword/Passwuts
+• Built a browser extension that keeps credentials encrypted client-side using the Web Crypto API, resulting in secrets that never leave the device in
+  plaintext.
+GitMarks | Go, Lua, Neovim, MongoDB, Docker
+GitHub: github.com/SplinterSword/gitmarks
+• Built a Go-backed developer tool with a Neovim plugin and MongoDB persistence, resulting in a containerized workflow for bookmarking
+  technical references.
+EDUCATION
+B.Tech, Electronics and Communication | Jaypee Institute of Information Technology
+2026 | CGPA: 7.74
+
