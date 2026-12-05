@@ -425,9 +425,10 @@ tags: [...]
 2. Select the experiences/projects/achievements most relevant to the job description.
 3. Mirror the job's keywords **only where supported** by existing data.
 4. Copy `resumes/template/base.docx` into the application folder and fill its placeholder paragraphs in place with Python `zipfile` + `lxml`, preserving all run, paragraph and section formatting. Never use `base.typ` for a final resume.
-5. Fill every slot backed by verified facts — 3 skill lines, `EXPERIENCE` with 2 companies × up to 7 bullets, `PROJECTS` with 3 projects × 2 bullets, `EDUCATION` — in the template's order. Omit a slot rather than invent content.
-6. Validate per R9: XML parses; `sectPr`, Calibri fonts, `#1B3A6B`/`#555555`/`#1A1A1A` colors, 20/9/9.5pt sizes and bullet numbering are preserved; no tables/columns/text boxes; ≤36 paragraphs; content reaches near the bottom margin without overflow.
-7. Export PDF and plain text from the DOCX when asked. If a DOCX renderer is available, confirm one page with `pdfinfo`; otherwise use the preserved template section properties and slot budget as the one-page gate.
+5. Fill every slot backed by verified facts — 3 skill lines, `EXPERIENCE` with 2 companies × 7 and 8 bullets, `PROJECTS` with 3 projects × 2 bullets, `EDUCATION` — in the template's order. Omit a slot rather than invent content.
+6. Respect the template's right tab stops: in experience headers, the company goes in the bold first run, role/location in the grey run **before** the `w:tab`, and dates in the run **after** it; in project headers, the project name goes in the bold navy first run, the tech stack before the `w:tab`, and link labels (`[Live Demo]`, `[Demo Video]`, `[GitHub]`, as present) inside their `w:hyperlink` runs with `  |  ` separators; in education, degree/field precede the tab and year/CGPA follow it. Never put dates or links in the first run.
+7. Validate per R9: XML parses; `sectPr`, Calibri fonts, `#1B3A6B`/`#555555`/`#1A1A1A` colors, 20/9/9.5pt sizes and bullet numbering are preserved; no tables/columns/text boxes; ≤36 paragraphs; link labels remain inside `w:hyperlink` elements; content reaches near the bottom margin without overflow.
+8. Export PDF and plain text from the DOCX when asked. If a DOCX renderer is available, confirm one page with `pdfinfo`; otherwise use the preserved template section properties and slot budget as the one-page gate.
 
 ### 7.6 Job-search workflow
 
