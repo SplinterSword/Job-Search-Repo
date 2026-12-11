@@ -3,6 +3,12 @@ headline: Full Stack Engineer
 years_of_experience: 1.5
 phone: "+91 9717791297"
 email: sparshj2003@gmail.com
+address:
+  line1: "X/1431 2nd Floor"
+  line2: "Street No. 4 Rajgarh Colony"
+  city: Delhi
+  pincode: "110031"
+  country: India
 links:
   linkedin: https://linkedin.com/in/sparsh-jain2003
   github: https://github.com/SplinterSword

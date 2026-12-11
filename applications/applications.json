@@ -806,7 +806,7 @@
         }
       ],
       "notes": "BLOCKED (not submitted): Workday step 2 'My Information' cannot pass without user's street address + postal code, which are nowhere in the repo (only city New Delhi, India is recorded). Draft exists in candidate Workday account. Supply exact Address Line 1 + Postal Code to complete steps 3-5 and submit.",
-      "next_action": "User to provide Address Line 1 + Postal Code (and confirm City); then finish Workday steps and submit under blanket approval",
+      "next_action": "Address now in profile/identity.yaml (address.line1/line2/city/pincode); then finish Workday steps and submit under blanket approval (R10 approval recorded in approval_note)",
       "verification": {
         "checked_at": "2026-12-10",
         "source_url": "https://ironmountain.wd5.myworkdayjobs.com/en-GB/iron-mountain-jobs/job/svk--bratislava--na-pntoch-18/software-engineer_j0108828"
@@ -924,7 +924,7 @@
         }
       ],
       "notes": "BLOCKED (not submitted): Disney Phenom form step 'My Information' filled truthfully (country India etc.) and Next attempted 2026-12-10; only Address Line 1 + Postal Code missing. Supply exact street address + postal code to continue (experience/questions/review steps remain).",
-      "next_action": "User to provide Address Line 1 + Postal Code; then finish and submit under blanket approval",
+      "next_action": "Address now in profile/identity.yaml (address.line1/line2/city/pincode); then finish and submit under blanket approval (R10 approval recorded in approval_note)",
       "verification": {
         "checked_at": "2026-12-10",
         "source_url": "https://join.disneycareers.com/global/en/apply?jobSeqNo=TWNTWDUS10164767EXTERNALENGLOBAL"
@@ -1033,7 +1033,7 @@
         }
       ],
       "notes": "BLOCKED (not submitted): Allstate Workday requires creating an email/password candidate account (no SSO). Agent will not invent/store a user password. User can create the Allstate Workday account themselves (page left open at Create Account, tab 9), supply/confirm address+postal, then agent can continue steps 2-7 under blanket approval — or user completes it directly.",
-      "next_action": "User: create Allstate Workday account with own password + provide Address Line 1/Postal Code; agent then resumes application",
+      "next_action": "User: create Allstate Workday account with own password; address is in profile/identity.yaml (address.line1/line2/city/pincode); agent then resumes application",
       "verification": {
         "checked_at": "2026-12-10",
         "source_url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---GA-Remote/Applied-Machine-Learning-Engineer-Consultant-II---Software-Engineering-Emphasis_R37524-1/apply"
