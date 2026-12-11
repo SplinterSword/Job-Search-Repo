@@ -144,10 +144,10 @@ Folder files: `contribution.yaml`, `README.md`, `achievements.md`.
 | `resumes/` | Tailored `base.docx`-derived resumes (DOCX of record, PDF copies where a form requires them). Each entry's `resume_path` points here. |
 | `cover-letters/` | Tailored cover letters (`.md` source plus `.txt` where a form needs plain text). |
 | `references/` | Reference sheets attached to applications (e.g. `bask-references`). |
-| `tracker/` | Local Vite + React + TypeScript board for the JSON (five drag-and-drop columns, click-through detail modal). Its Vite plugin exposes `GET /api/applications` and `PATCH /api/status`, writes `applications.json` atomically with one rotating `.bak`, and appends `status_history`. It has its own operating docs at `tracker/.agent/` (AGENT.md, rules.md T1–T12, skills.md) — read them before editing the app, plus its `README.md` before running it. Never deploy publicly (contains personal form data). |
+| `tracker/` | Local Vite + React + TypeScript board for the JSON (five drag-and-drop columns, click-through detail modal). Its Vite plugin exposes `GET /api/applications` and `PATCH /api/status`, writes `applications.json` atomically with one rotating `.bak`. It has its own operating docs at `tracker/.agent/` (AGENT.md, rules.md T1–T13, skills.md) — read them before editing the app, plus its `README.md` before running it. Never deploy publicly (contains personal form data). |
 
 Notes:
-- Merged 2026-12-11 from the former `applications.json` + `leads.json` pair; statuses renamed where needed (`submitted` → `applied`, `submitted_accidental` → `applied_accidental`, `dropped_expired` → `expired`, `material_prepared` → `prepared`) with the original status preserved in each entry's seeded `status_history` note.
+- Merged 2026-12-11 from the former `applications.json` + `leads.json` pair; statuses renamed where needed (`submitted` → `applied`, `submitted_accidental` → `applied_accidental`, `dropped_expired` → `expired`, `material_prepared` → `prepared`) with the mapping recorded here.
 - All outreach drafts are unsent proposals (`outreach_status: "not_sent"`); demo-project ideas are proposals only and are **not** built by the agent (R18).
 
 ### `base-resumes/` — read-only source material
@@ -421,7 +421,6 @@ Role-centric: everything for a job role — company/role summaries, status, resu
     "compensation_raw": "<as published or null>",
     "visa_sponsorship": "<available | not_stated | ... or null>",
     "status": "<one of meta.status_values>",
-    "status_history": [{ "status": "...", "at": "YYYY-MM-DD", "note": "..." }],
     "research_status": "<set on research_only entries, else null>",
     "prepared_at": "YYYY-MM-DD or null",
     "applied_at": "YYYY-MM-DD or null",
@@ -454,7 +453,7 @@ Role-centric: everything for a job role — company/role summaries, status, resu
 }
 ```
 
-Rules of thumb: a lead is stored in full on one entry only (prefer the submitted/active role); siblings reference it via `shared_lead_ids`. `applied` requires a confirmed submission plus a `status_history` entry. Demo ideas are proposals (`status: "idea"`, `repo_url: null`) — the agent does not build them unless the user explicitly authorizes it (R18).
+Rules of thumb: a lead is stored in full on one entry only (prefer the submitted/active role); siblings reference it via `shared_lead_ids`. `applied` requires a confirmed submission. Demo ideas are proposals (`status: "idea"`, `repo_url: null`) — the agent does not build them unless the user explicitly authorizes it (R18).
 
 ## 6. Naming and formatting conventions
 
@@ -524,7 +523,7 @@ Rules of thumb: a lead is stored in full on one entry only (prefer the submitted
 ### 7.7 Recording status, leads and outreach drafts (R18)
 
 1. **Every role/company gets one entry** in `applications[]`. Real postings are `entry_type: "role"`; researched companies with no fitting role are `entry_type: "research_only"` (`role_title: null`, `status: "not_applied"`).
-2. **Status first.** Create entries as `not_applied` (or `shortlisted`/`prepared` as work progresses). On a confirmed submission — and only then — set `status: "applied"`, `applied_at`, approval fields, and append a `status_history` entry. Accidental submissions are `applied_accidental`, recorded truthfully.
+2. **Status first.** Create entries as `not_applied` (or `shortlisted`/`prepared` as work progresses). On a confirmed submission — and only then — set `status: "applied"`, `applied_at`, approval fields. Accidental submissions are `applied_accidental`, recorded truthfully.
 3. **Leads under the role.** Store each verified lead once, on the most relevant entry (prefer submitted/active); siblings use `shared_lead_ids`. Every lead needs `source_url`, `verified_at`, `confidence`, `relevance` — no invented contacts (R5).
 4. **Two drafts per lead.** Write `outreach_drafts.without_demo_project` and `.with_demo_project` from verified evidence only. Drafts stay `outreach_status: "not_sent"` until the user approves an actual send (R10); update the tracker the same day a message is sent.
 5. **Demo ideas are proposals — do not build them.** Record evidenced gaps as `demo_project_ideas[]` with `gap` + `evidence_url` + `status: "idea"`. The agent does not scaffold, code, or create a repo/`repo_url` for a demo unless the user explicitly authorizes that build; the user builds demo projects later on their own. The with-demo draft proposes the build ("I could build…"), never implies it exists.
@@ -550,7 +549,7 @@ Cleanup is never automatic and is not a tracker UI action — do not add a delet
 | Resume validation | XML parse + template `sectPr`/fonts/colors/bullets/slot checks per R9; if a renderer exists, `pdfinfo <out>.pdf \| grep Pages` → `1` |
 | Typst CLI (non-canonical) | `~/.typst/bin/typst` — quick drafts only, not final resume deliverables |
 | Validate JSON | `node -e "JSON.parse(require('fs').readFileSync('opencode.json','utf8'))"` |
-| Validate tracker | `node -e "JSON.parse(require('fs').readFileSync('applications/applications.json','utf8'))"` plus the R13/R18 checks (status/entry vocabulary, `status_history` tail, lead evidence fields + both drafts, `shared_lead_ids` resolution, `resume_path` existence) |
+| Validate tracker | `node -e "JSON.parse(require('fs').readFileSync('applications/applications.json','utf8'))"` plus the R13/R18 checks (status/entry vocabulary, lead evidence fields + both drafts, `shared_lead_ids` resolution, `resume_path` existence) |
 | Validate YAML | `python3 -c "import yaml,sys; yaml.safe_load(open(sys.argv[1]))" <file>` |
 | MCP status | `opencode mcp list` |
 | Firecrawl secret | `.secrets/FIRECRAWL_API_KEY` referenced as `{file:.secrets/FIRECRAWL_API_KEY}` — never display the value |

@@ -44,13 +44,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
       "status": "applied",
-      "status_history": [
-        {
-          "status": "applied",
-          "at": "2026-12-05",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
-        }
-      ],
       "research_status": null,
       "prepared_at": null,
       "applied_at": "2026-12-05",
@@ -89,13 +82,6 @@
       "compensation_raw": "$45K–$205K + equity",
       "visa_sponsorship": "not_stated",
       "status": "message_sent",
-      "status_history": [
-        {
-          "status": "message_sent",
-          "at": "2026-12-05",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'message_sent'."
-        }
-      ],
       "research_status": null,
       "prepared_at": null,
       "applied_at": "2026-12-05",
@@ -131,13 +117,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
       "status": "dropped",
-      "status_history": [
-        {
-          "status": "dropped",
-          "at": "2026-12-05",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'dropped'."
-        }
-      ],
       "research_status": null,
       "prepared_at": null,
       "applied_at": null,
@@ -173,13 +152,6 @@
       "compensation_raw": "€73K–€109K/yr",
       "visa_sponsorship": "available",
       "status": "skipped_by_instruction",
-      "status_history": [
-        {
-          "status": "skipped_by_instruction",
-          "at": "2026-12-05",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
-        }
-      ],
       "research_status": "submitted_contacts_pending",
       "prepared_at": null,
       "applied_at": null,
@@ -222,13 +194,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
       "status": "skipped_by_instruction",
-      "status_history": [
-        {
-          "status": "skipped_by_instruction",
-          "at": "2026-12-05",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
-        }
-      ],
       "research_status": null,
       "prepared_at": null,
       "applied_at": null,
@@ -264,13 +229,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
       "status": "skipped_by_instruction",
-      "status_history": [
-        {
-          "status": "skipped_by_instruction",
-          "at": "2026-12-05",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
-        }
-      ],
       "research_status": null,
       "prepared_at": null,
       "applied_at": null,
@@ -306,13 +264,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
       "status": "skipped_by_instruction",
-      "status_history": [
-        {
-          "status": "skipped_by_instruction",
-          "at": "2026-12-05",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
-        }
-      ],
       "research_status": null,
       "prepared_at": null,
       "applied_at": null,
@@ -348,13 +299,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
       "status": "applied",
-      "status_history": [
-        {
-          "status": "applied",
-          "at": "2026-12-07",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
-        }
-      ],
       "research_status": null,
       "prepared_at": "2026-12-07",
       "applied_at": "2026-12-07",
@@ -394,13 +338,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "available",
       "status": "applied_accidental",
-      "status_history": [
-        {
-          "status": "applied_accidental",
-          "at": "2026-12-07",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted_accidental'."
-        }
-      ],
       "research_status": null,
       "prepared_at": "2026-12-07",
       "applied_at": "2026-12-07",
@@ -441,13 +378,6 @@
       "compensation_raw": "Not published (base range, bonus eligible)",
       "visa_sponsorship": "not_stated",
       "status": "expired",
-      "status_history": [
-        {
-          "status": "expired",
-          "at": "2026-12-07",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'dropped_expired'."
-        }
-      ],
       "research_status": "form_prepared_contacts_pending",
       "prepared_at": "2026-12-07",
       "applied_at": null,
@@ -494,13 +424,6 @@
       "compensation_raw": "€73K–€109K/yr",
       "visa_sponsorship": "available",
       "status": "applied",
-      "status_history": [
-        {
-          "status": "applied",
-          "at": "2026-12-10",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
-        }
-      ],
       "research_status": "submitted_contacts_pending",
       "prepared_at": "2026-12-07",
       "applied_at": "2026-12-10",
@@ -563,13 +486,6 @@
       "compensation_raw": "Not published",
       "visa_sponsorship": "required_yes_per_form_answer",
       "status": "applied",
-      "status_history": [
-        {
-          "status": "applied",
-          "at": "2026-12-10",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
-        }
-      ],
       "research_status": "submitted_contacts_pending",
       "prepared_at": "2026-12-07",
       "applied_at": "2026-12-10",
@@ -627,13 +543,6 @@
       "compensation_raw": "Not published on JD",
       "visa_sponsorship": "not_stated",
       "status": "applied",
-      "status_history": [
-        {
-          "status": "applied",
-          "at": "2026-12-10",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
-        }
-      ],
       "research_status": "found",
       "prepared_at": "2026-12-10",
       "applied_at": "2026-12-10",
@@ -728,13 +637,6 @@
       "compensation_raw": "27,600–31,200 EUR as written on JD",
       "visa_sponsorship": "not_stated",
       "status": "in_preparation",
-      "status_history": [
-        {
-          "status": "in_preparation",
-          "at": "2026-12-10",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'in_preparation'."
-        }
-      ],
       "research_status": "found",
       "prepared_at": "2026-12-10",
       "applied_at": null,
@@ -832,13 +734,6 @@
       "compensation_raw": "$119,200–$159,800 (Glendale) / $124,900–$167,400 (Seattle/NY)",
       "visa_sponsorship": "not_stated",
       "status": "in_preparation",
-      "status_history": [
-        {
-          "status": "in_preparation",
-          "at": "2026-12-10",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'in_preparation'."
-        }
-      ],
       "research_status": "found_stretch_only",
       "prepared_at": "2026-12-10",
       "applied_at": null,
@@ -950,13 +845,6 @@
       "compensation_raw": "Not published on official JD as scraped",
       "visa_sponsorship": "not_stated",
       "status": "in_preparation",
-      "status_history": [
-        {
-          "status": "in_preparation",
-          "at": "2026-12-10",
-          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'in_preparation'."
-        }
-      ],
       "research_status": "found_stretch_only",
       "prepared_at": "2026-12-10",
       "applied_at": null,
@@ -1057,13 +945,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
-        }
-      ],
       "research_status": "no_fitting_role",
       "prepared_at": null,
       "applied_at": null,
@@ -1154,13 +1035,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_remote_role_found); no application submitted."
-        }
-      ],
       "research_status": "no_remote_role_found",
       "prepared_at": null,
       "applied_at": null,
@@ -1239,13 +1113,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: duplicate_merged_into_airmethod); no application submitted."
-        }
-      ],
       "research_status": "duplicate_merged_into_airmethod",
       "prepared_at": null,
       "applied_at": null,
@@ -1286,13 +1153,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified_presumed_liatrio); no application submitted."
-        }
-      ],
       "research_status": "entity_unverified_presumed_liatrio",
       "prepared_at": null,
       "applied_at": null,
@@ -1383,13 +1243,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified_presumed_oneleet); no application submitted."
-        }
-      ],
       "research_status": "entity_unverified_presumed_oneleet",
       "prepared_at": null,
       "applied_at": null,
@@ -1479,13 +1332,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
-        }
-      ],
       "research_status": "no_fitting_role",
       "prepared_at": null,
       "applied_at": null,
@@ -1581,13 +1427,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: found_no_fitting_role); no application submitted."
-        }
-      ],
       "research_status": "found_no_fitting_role",
       "prepared_at": null,
       "applied_at": null,
@@ -1675,13 +1514,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified); no application submitted."
-        }
-      ],
       "research_status": "entity_unverified",
       "prepared_at": null,
       "applied_at": null,
@@ -1717,13 +1549,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_remote_fitting_role); no application submitted."
-        }
-      ],
       "research_status": "no_remote_fitting_role",
       "prepared_at": null,
       "applied_at": null,
@@ -1802,13 +1627,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
-        }
-      ],
       "research_status": "no_fitting_role",
       "prepared_at": null,
       "applied_at": null,
@@ -1898,13 +1716,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
-        }
-      ],
       "research_status": "no_fitting_role",
       "prepared_at": null,
       "applied_at": null,
@@ -1983,13 +1794,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: ambiguous_no_named_role); no application submitted."
-        }
-      ],
       "research_status": "ambiguous_no_named_role",
       "prepared_at": null,
       "applied_at": null,
@@ -2068,13 +1872,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: ambiguous_no_role_found); no application submitted."
-        }
-      ],
       "research_status": "ambiguous_no_role_found",
       "prepared_at": null,
       "applied_at": null,
@@ -2138,13 +1935,6 @@
       "compensation_raw": null,
       "visa_sponsorship": null,
       "status": "not_applied",
-      "status_history": [
-        {
-          "status": "not_applied",
-          "at": "2026-12-10",
-          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified); no application submitted."
-        }
-      ],
       "research_status": "entity_unverified",
       "prepared_at": null,
       "applied_at": null,

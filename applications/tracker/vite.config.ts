@@ -47,12 +47,6 @@ function moveEntry(id: string, target: string, confirmed: boolean) {
   fs.copyFileSync(dataFile, backupFile)
 
   const at = today()
-  entry.status_history = entry.status_history || []
-  entry.status_history.push({
-    status: target,
-    at,
-    note: `Moved via tracker UI from '${from}' to '${target}' on ${at} (user action).`,
-  })
   entry.status = target
 
   if (target === 'applied') {

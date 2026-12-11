@@ -54,7 +54,7 @@ Write behavior (T3):
 1. Validate `status` against the hard-coded `ALLOWED_STATUSES` set, which mirrors `meta.status_values` (including `interviewing`, `rejected`, `accepted`).
 2. Find the entry by `id`; if `status` is unchanged, return `changed: false` without writing.
 3. If the target is `applied`, require `confirmed === true` (the UI shows a confirmation dialog first).
-4. Copy the JSON to `applications.json.bak`, append `{status, at, note}` to `status_history`, set `status`, set `applied_at` if missing, update `meta.last_updated`, write to `applications.json.tmp` and rename atomically.
+4. Copy the JSON to `applications.json.bak`, set `status`, set `applied_at` if missing, update approval fields and `meta.last_updated`, write to `applications.json.tmp` and rename atomically. No history array is written.
 5. The UI replaces just that entry in state from the response.
 
 ## 5. Status mapping
@@ -74,9 +74,9 @@ Dropping into `not_submitted` sets `not_applied`; granular never-submitted state
 ## 6. UI structure
 
 - `App.tsx` — fetches data, renders the five columns and counts, handles native HTML5 drag/drop (`dataTransfer` carries the entry id), opens the detail modal on card click, shows banners for errors/notices, and calls `PATCH /api/status`.
-- `Detail` modal — sections: Summary; Status & history; Documents & form answers; Open roles recorded; Leads & messages (both drafts with copy buttons); Potential demo projects (proposals only, not built); Verification. `Escape` and backdrop click close it.
+- `Detail` modal — sections: Summary; Status; Documents & form answers; Open roles recorded; Leads & messages (both drafts with copy buttons); Potential demo projects (proposals only, not built); Verification. `Escape` and backdrop click close it.
 - `status.ts` — column definitions, status-to-column mapping, card counts and `formatValue`.
-- `types.ts` — `TrackerData`, `ApplicationEntry`, `Lead`, `DemoIdea`, `OpenRole`, `StatusHistoryEntry`. If the JSON schema changes, update these types and the components that render them together.
+- `types.ts` — `TrackerData`, `ApplicationEntry`, `Lead`, `DemoIdea`, `OpenRole`. If the JSON schema changes, update these types and the components that render them together.
 - `styles.css` — plain CSS; five-column horizontal board, navy accents, cards, modal. No Tailwind.
 
 ## 7. Validation workflow

@@ -97,7 +97,7 @@ Environment notes:
 - Find and store leads — HR managers, recruiters, hiring managers, engineering leads and founders — under the relevant role entry in `applications/applications.json`. Every lead requires a `source_url` and `verified_at`; never invent a name, title, email or URL (R5/R18).
 - Keep two outreach drafts per lead: one without a demo project and one with a proposed demo project. Drafts are proposals only and are never sent without explicit approval (R10).
 - Record demo-project ideas for evidenced gaps in a company's services only as proposals under that role entry. **Do not build demo projects** — no scaffolding, code, repo or `repo_url` — unless the user explicitly authorizes that specific build; the user builds demo projects later on their own otherwise (R18).
-- Update the tracker in the same change as any submission, approval, outreach send or resume change; `status: applied` and `applied_at` are set only after a confirmed submission, with a `status_history` entry.
+- Update the tracker in the same change as any submission, approval, outreach send or resume change; `status: applied` and `applied_at` are set only after a confirmed submission.
 - Stop before any external submission and ask for approval.
 
 ### Validation and hygiene
@@ -131,7 +131,7 @@ Before declaring a task done:
 - [ ] All affected files updated (use `rules.md` R1 and `skills.md` §7)
 - [ ] `SplinterSword/README.md` checked/updated per R17 if a GitHub-profile fact changed
 - [ ] YAML/JSON parse cleanly; paths and links resolve
-- [ ] `applications/applications.json` validates per R18/R13 (statuses/entry types in `meta` vocabulary, `status_history` ends at current status, every lead has `source_url` + `verified_at` + both drafts, `shared_lead_ids` resolve, every `resume_path` exists, no stale references to the removed separate leads file in `applications/`)
+- [ ] `applications/applications.json` validates per R18/R13 (statuses/entry types in `meta` vocabulary, every lead has `source_url` + `verified_at` + both drafts, `shared_lead_ids` resolve, every `resume_path` exists, no stale references to the removed separate leads file in `applications/`)
 - [ ] No demo project built or described as built without explicit user authorization (R18)
 - [ ] Any cleanup followed R19 (explicit approval, outside-repo backup, shared-file check, `shortlist.md` sync, validation)
 - [ ] No secret value in any tracked file or tool output
@@ -162,7 +162,7 @@ When working on anything inside `portfolio/`, read those three files. Root caree
 The `applications/tracker/` folder is a local Vite/React board for `applications/applications.json`. It has its own operating docs:
 
 - `applications/tracker/.agent/AGENT.md` — tracker-specific identity, authority, toolchain and tone
-- `applications/tracker/.agent/rules.md` — tracker rules T1–T12 (single source of truth, status writes, YAGNI, privacy)
+- `applications/tracker/.agent/rules.md` — tracker rules T1–T13 (single source of truth, status writes, YAGNI, privacy, cleanup)
 - `applications/tracker/.agent/skills.md` — file map, API contract, status mapping, commands and caveats
 
 When working on anything inside `applications/tracker/`, read those three files. The root JSON remains the source of truth for application data (R18); the app is local-only and must never be deployed because it renders personal form data. Do not add dependencies, columns or external actions unless explicitly asked.

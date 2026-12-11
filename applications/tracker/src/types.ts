@@ -1,9 +1,3 @@
-export interface StatusHistoryEntry {
-  status: string
-  at: string
-  note: string
-}
-
 export interface Lead {
   id: string
   name: string
@@ -56,7 +50,6 @@ export interface ApplicationEntry {
   compensation_raw: string | null
   visa_sponsorship: string | null
   status: string
-  status_history: StatusHistoryEntry[]
   research_status: string | null
   prepared_at: string | null
   applied_at: string | null

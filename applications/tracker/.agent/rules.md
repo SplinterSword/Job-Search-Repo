@@ -22,9 +22,9 @@ The original JSON status stays visible on each card, so "skipped by instruction"
 
 ## T3 — Status writes
 
-- Status changes go through `PATCH /api/status` only. The handler validates the target against `meta.status_values`, re-reads the JSON fresh, updates `status`, appends a `status_history` entry (`status`, `at`, `note`), updates `meta.last_updated`, writes to a temp file and renames it atomically, and keeps one rotating `applications.json.bak` (git-ignored).
+- Status changes go through `PATCH /api/status` only. The handler validates the target against `meta.status_values`, re-reads the JSON fresh, updates `status`, `applied_at`/approval fields and `meta.last_updated`, writes to a temp file and renames it atomically, and keeps one rotating `applications.json.bak` (git-ignored). Status history is not tracked.
 - Moving to `applied` requires the UI confirmation dialog and sets `applied_at` if missing. The UI must never create `applied_accidental`; that state is only for truthful historical records.
-- Preserve user-authored `notes` and `approval_note` verbatim. Never rewrite or delete `status_history`.
+- Preserve user-authored `notes` and `approval_note` verbatim.
 - A test drag that writes real data must be reported and restored from the backup unless the user intended the change.
 
 ## T4 — No fabrication or external action
@@ -52,7 +52,7 @@ Use `bun install`, `bun run dev`, `bun run build`, `bun run preview` and `bun.lo
 After every change:
 
 - `bun run build` must pass with zero TypeScript errors.
-- `applications/applications.json` must parse and pass root R13/R18 checks (vocabulary, history tail, lead evidence fields, resolved `shared_lead_ids`, existing `resume_path`).
+- `applications/applications.json` must parse and pass root R13/R18 checks (vocabulary, lead evidence fields, resolved `shared_lead_ids`, existing `resume_path`).
 - For visual or interaction changes, load the local board in Playwright and check the five columns, the detail modal and (if relevant) a status write that is then restored.
 - Do not declare success if a gate fails.
 

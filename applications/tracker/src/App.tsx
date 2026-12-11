@@ -117,7 +117,7 @@ function Detail({
           </section>
 
           <section>
-            <h3>Status &amp; history</h3>
+            <h3>Status</h3>
             <div className="field-grid">
               <Field label="Current status" value={entry.status} />
               <Field label="Board column" value={columnForStatus(entry.status)} />
@@ -128,15 +128,6 @@ function Detail({
               <Field label="Next action" value={entry.next_action} />
               <Field label="Notes" value={entry.notes} />
             </div>
-            <ol className="timeline">
-              {(entry.status_history || []).map((item, index) => (
-                <li key={`${item.at}-${index}`}>
-                  <strong>{item.status?.replaceAll('_', ' ')}</strong>
-                  <span className="muted small"> {item.at}</span>
-                  <div className="small">{item.note}</div>
-                </li>
-              ))}
-            </ol>
           </section>
 
           <section>

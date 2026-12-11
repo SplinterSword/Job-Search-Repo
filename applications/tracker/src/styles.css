@@ -142,5 +142,3 @@ button { font: inherit; cursor: pointer; }
 .draft button { border: 1px solid #c4d3e8; background: #f0f3f7; border-radius: 4px; font-size: 11px; padding: 2px 8px; }
 .draft p { margin: 6px 0 0; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
 
-.timeline { margin: 10px 0 0; padding-left: 18px; }
-.timeline li { margin-bottom: 6px; font-size: 12px; }

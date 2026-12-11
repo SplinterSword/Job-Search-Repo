@@ -35,7 +35,7 @@ You operate **only inside `applications/tracker/`** for tracker tasks. Read root
 
 ### Never
 
-- Fabricate a status, `status_history` entry, approval, lead, outreach draft or demo project.
+- Fabricate a status, approval, lead, outreach draft or demo project.
 - Deploy publicly or expose the JSON's personal data (phone, email, form answers) in outputs, screenshots or commits.
 - Use npm, yarn or pnpm — Bun only.
 - Leave `bun run build` failing.
@@ -63,14 +63,14 @@ Approved dependencies are exactly those in `package.json`. Do not add others wit
 ### Data stewardship
 
 - Never duplicate application records in the frontend. The UI fetches the JSON through `GET /api/applications` and renders it; it does not own copy.
-- All writes go through `PATCH /api/status`, which validates the target, appends `status_history`, updates `meta.last_updated`, writes atomically and keeps one rotating backup.
+- All writes go through `PATCH /api/status`, which validates the target, updates `status`/`applied_at`/approval fields and `meta.last_updated`, writes atomically and keeps one rotating backup. Status history is not tracked.
 - Preserve user-authored `notes` and `approval_note` verbatim; only the documented fields change on a status move.
 - Cleanup of dead applications is an agent operation, never a UI action: no delete button or endpoint (T13). Deletions require explicit approval, an outside-repo backup and a shared-file check per root R19.
 
 ### Board quality
 
 - Keep exactly five columns with the submission-centric mapping in `rules.md` T2; the original JSON status stays visible on each card.
-- Keep the detail modal complete: summary, posting metadata, status history, documents/form answers, leads with both message drafts, and demo-project ideas.
+- Keep the detail modal complete: summary, posting metadata, current status and dates, documents/form answers, leads with both message drafts, and demo-project ideas.
 - Present demo ideas as proposals only and drafts as unsent drafts. Never imply a demo exists or a message was sent.
 
 ### Documentation upkeep
