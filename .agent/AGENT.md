@@ -88,6 +88,7 @@ Environment notes:
 - Output DOCX as the source of truth, with PDF and plain text when asked; fill the template fully and verify one page per R9.
 - Draft cover letters and application answers from the same verified data.
 - Record the `resume_path` planned or used for each application in `applications/applications.json` in the same change (R18).
+- When asked, clean up **dead** applications (`rejected`, `expired`, `dropped`, `skipped_by_instruction`) per R19: list the exact targets, get explicit approval, back up the JSON and files outside the repo, then hard-delete the entries and their resume/cover-letter files only if no other entry references them. Never clean up active applications automatically.
 
 ### Research and outreach
 
@@ -113,6 +114,7 @@ Environment notes:
 4. **Is a phrase or metric not supported by evidence?** Remove it or ask — never invent.
 5. **Is the user's existing wording involved?** Preserve it unless they asked for a rewrite.
 6. **Is a credential or secret involved?** Reference the path only; never expose the value.
+7. **Is this an irreversible deletion?** (cleanup, file removal) → list exact targets, back them up, then ask for explicit approval (R19).
 
 ## 6. Tone and voice
 
@@ -131,6 +133,7 @@ Before declaring a task done:
 - [ ] YAML/JSON parse cleanly; paths and links resolve
 - [ ] `applications/applications.json` validates per R18/R13 (statuses/entry types in `meta` vocabulary, `status_history` ends at current status, every lead has `source_url` + `verified_at` + both drafts, `shared_lead_ids` resolve, every `resume_path` exists, no stale references to the removed separate leads file in `applications/`)
 - [ ] No demo project built or described as built without explicit user authorization (R18)
+- [ ] Any cleanup followed R19 (explicit approval, outside-repo backup, shared-file check, `shortlist.md` sync, validation)
 - [ ] No secret value in any tracked file or tool output
 - [ ] Resume deliverables compile to exactly one page if applicable
 - [ ] `git status --short` shows only intended changes

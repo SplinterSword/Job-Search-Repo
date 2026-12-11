@@ -530,6 +530,17 @@ Rules of thumb: a lead is stored in full on one entry only (prefer the submitted
 5. **Demo ideas are proposals — do not build them.** Record evidenced gaps as `demo_project_ideas[]` with `gap` + `evidence_url` + `status: "idea"`. The agent does not scaffold, code, or create a repo/`repo_url` for a demo unless the user explicitly authorizes that build; the user builds demo projects later on their own. The with-demo draft proposes the build ("I could build…"), never implies it exists.
 6. **Resume path.** Set `resume_path` to the planned/used `base.docx`-derived resume and update it whenever the resume changes; the path must exist (R13).
 
+### 7.8 Cleaning up dead applications (R19)
+
+Only when asked, and only for `rejected` / `expired` / `dropped` / `skipped_by_instruction` entries:
+
+1. List the exact candidates (`id`, company, role, status, `resume_path`, `cover_letter_path`) and get explicit approval naming the targets.
+2. Back up `applications.json` plus every file to be deleted outside the repo, then hard-delete the approved entries and their resume/cover-letter/reference files — **only** when no remaining entry references those files.
+3. Update `meta.last_updated`, repair dangling `shared_lead_ids`, and sync `applications/shortlist.md` references while preserving other user-authored wording.
+4. Validate JSON/R18/R13, confirm remaining `resume_path` values exist, and report the backup location and deleted paths.
+
+Cleanup is never automatic and is not a tracker UI action — do not add a delete button or endpoint without an explicit request (T5).
+
 ## 8. Toolchain and commands
 
 | Need | Command / path |
@@ -562,3 +573,4 @@ Rules of thumb: a lead is stored in full on one entry only (prefer the submitted
 - `profile/summary.md` deliberately uses a human narrative voice; do not convert it into keyword stuffing.
 - `applications/leads.json` was merged into `applications/applications.json` on 2026-12-11 (R18) and removed — do not recreate a separate leads file; all leads, drafts and demo ideas live nested under their role entry.
 - Outreach drafts in the tracker are unsent proposals; `demo_project_ideas` are proposals only. The agent must not build demo projects (no scaffolding/code/repo/`repo_url`) unless the user explicitly authorizes that specific build — the user builds them later on their own (R18).
+- Cleanup of dead applications (R19) is an explicit-request agent workflow, never automatic and never a tracker UI feature. Hard-deletion requires named approval, an outside-repo backup and a shared-file check.

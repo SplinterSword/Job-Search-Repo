@@ -77,3 +77,12 @@ Stage only tracker files belonging to the task by explicit path. Keep commit mes
 ## T12 — When to ask
 
 Ask when a change would add structure, dependencies or unverified content; when the root data conflicts with the UI; before any deploy or external action; or before changing the status vocabulary/root R18. Ask one focused question with concrete options.
+
+## T13 — Cleanup of dead applications (on request only)
+
+Cleanup follows root R19 and happens **only when the user explicitly asks** — never automatically, never from the board UI, and never as a side effect of a status move. Dead means `rejected`, `expired`, `dropped`, `skipped_by_instruction` only. Active states and `research_only` entries are never selected.
+
+- List exact candidates (`id`, company, role, status, `resume_path`, `cover_letter_path`) and get explicit approval naming them. No approval → no deletion.
+- Back up `applications/applications.json` and every file to delete outside the repo before removal; hard-delete approved entries and their resume/cover-letter/reference files only if no remaining entry references those files.
+- Update `meta.last_updated`, repair dangling `shared_lead_ids`, sync `applications/shortlist.md`, and validate JSON/R13/R18 plus remaining file paths. Report backup location and deleted paths.
+- Do **not** add a delete button, menu item or API endpoint to the tracker for cleanup without an explicit request (T5). The UI stays status-only.

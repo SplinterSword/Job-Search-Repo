@@ -20,6 +20,7 @@ A fact is not "recorded" until all dependent files agree with it. When informati
 | Application status, submission, approval or next action | `applications/applications.json` — `status`, `status_history`, `applied_at`, approval fields (see R18) |
 | New lead, outreach draft or demo-project idea | `applications/applications.json` — `leads[]` / `demo_project_ideas[]` nested under the relevant role entry (see R18) |
 | Resume used or planned for an application | `applications/applications.json` — `resume_path`; the file itself under `applications/resumes/` per R9 |
+| Cleanup/removal of a dead application | `applications/applications.json` (remove entry, fix `shared_lead_ids`, update `meta.last_updated`), its `resume_path`/`cover_letter_path` files under `applications/`, and `applications/shortlist.md` references (see R19) |
 
 Never leave a stale copy behind. Use `grep` across the repo to find duplicates before finishing.
 
@@ -140,7 +141,7 @@ After any change, run the checks that apply:
 - YAML: Python `yaml.safe_load` on every edited `.yaml`
 - Paths: every `path` / `*_file` / `documentation` entry resolves
 - Resume: validate the `base.docx`-derived file per R9 (XML parse, preserved `sectPr`/fonts/colors/bullets, ≤36 paragraphs, no tables/columns/text boxes); if a DOCX renderer is available, confirm `Pages: 1`
-- Application tracker: `applications/applications.json` parses; every `status`/`entry_type`/`outreach_status` is in the `meta` vocabulary; each `status_history` ends at the current `status`; every lead has `source_url`, `verified_at`, `confidence`, `relevance` and both outreach drafts; every `shared_lead_ids` entry resolves to a stored lead; every `resume_path` exists; no stale references to the removed separate leads file remain in `applications/` data files (R18)
+- Application tracker: `applications/applications.json` parses; every `status`/`entry_type`/`outreach_status` is in the `meta` vocabulary; each `status_history` ends at the current `status`; every lead has `source_url`, `verified_at`, `confidence`, `relevance` and both outreach drafts; every `shared_lead_ids` entry resolves to a stored lead; every `resume_path` exists; no stale references to the removed separate leads file remain in `applications/` data files (R18); after cleanup, no remaining entry points to a deleted resume/cover-letter file (R19)
 - Links: no stale old filenames or placeholder URLs remain
 - Git: `git status --short` shows only intended files
 
@@ -200,3 +201,15 @@ Root career files stay the source of truth; the portfolio is a presentation of t
 - **Resume path.** Every role entry records `resume_path` — the resume planned or used for that application. It must exist on disk and be derived from `resumes/template/base.docx` per R9. Update it in the same change whenever the resume changes.
 - **Summaries and user wording.** `company_summary` / `role_summary` come only from verified sources (posting, company page, or the prior tracked record). Preserve user-authored `notes` and `approval_note` wording verbatim; update only stale file cross-references.
 - **Validate per R13** after every tracker change.
+
+## R19 — Cleanup of dead applications (on request only)
+
+Cleanup happens **only when the user explicitly asks**; never automatically and never as a side effect of a status change. "Dead" means terminal closed statuses only: `rejected`, `expired`, `dropped`, `skipped_by_instruction`. `applied`, `applied_accidental`, `message_sent`, `interviewing`, `accepted` and every `research_only` entry are never selected by this rule.
+
+1. List the exact candidates (`id`, company, role, status, `resume_path`, `cover_letter_path`) and get explicit approval naming the targets before deleting anything (AGENT.md §2, R15). No approval → no deletion.
+2. Back up `applications/applications.json` and every file to be deleted to an ignored location **outside the repo** (e.g. `/tmp/opencode/`) before any removal. Do not create an in-repo archive unless the user asks for one.
+3. Remove the approved entries from `applications[]`. Delete their `resume_path` DOCX/PDF and cover-letter/reference files **only if no remaining entry references them** — check `resume_path`, `cover_letter_path`, `form_answers.resume_attached` and `shared_lead_ids`. Never delete a shared file.
+4. Update `meta.last_updated`, fix dangling `shared_lead_ids` in sibling entries, and update `applications/shortlist.md` where it references removed applications — preserve all other user-authored wording.
+5. Validate per R13/R18: JSON parses, history tails match status, all remaining `resume_path` values exist, no orphan file references, and `git status --short` shows only intended deletions. Report the backup location and deleted paths.
+
+Never delete active applications, demo-project work or unrelated files; never skip the approval, backup or shared-file check. Do not add a delete action to the tracker UI without an explicit request.

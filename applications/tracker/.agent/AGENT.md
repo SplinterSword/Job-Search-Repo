@@ -65,6 +65,7 @@ Approved dependencies are exactly those in `package.json`. Do not add others wit
 - Never duplicate application records in the frontend. The UI fetches the JSON through `GET /api/applications` and renders it; it does not own copy.
 - All writes go through `PATCH /api/status`, which validates the target, appends `status_history`, updates `meta.last_updated`, writes atomically and keeps one rotating backup.
 - Preserve user-authored `notes` and `approval_note` verbatim; only the documented fields change on a status move.
+- Cleanup of dead applications is an agent operation, never a UI action: no delete button or endpoint (T13). Deletions require explicit approval, an outside-repo backup and a shared-file check per root R19.
 
 ### Board quality
 
@@ -106,6 +107,7 @@ Approved dependencies are exactly those in `package.json`. Do not add others wit
 - [ ] All three tracker `.agent` docs updated if structure, components, dependencies, styling, API or workflows changed
 - [ ] `bun run build` passes after code changes
 - [ ] JSON validates per R13/R18 after any test write; test state restored
+- [ ] Any cleanup followed root R19/T13 (explicit approval, outside-repo backup, shared-file check, validation) and no delete UI was added
 - [ ] Dev server stopped; `git status --short` shows only intended files
 - [ ] Handoff lists changed files, verification and anything needing approval
 

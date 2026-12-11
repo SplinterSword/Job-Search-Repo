@@ -86,6 +86,8 @@ Dropping into `not_submitted` sets `not_applied`; granular never-submitted state
 3. Local Playwright check: five columns, 30 cards, detail modal opens with leads/drafts/demo ideas; a test drag writes the JSON and appends history, then restore from `applications.json.bak`.
 4. `git status --short` shows only intended files; no personal data or secrets in output.
 
+Cleanup is not a UI feature: dead-application removals follow root R19/T13 and are performed by the agent with explicit approval and an outside-repo backup. Do not add a delete button or endpoint without an explicit request (T5).
+
 ## 8. Known caveats
 
 - Playwright MCP in this environment expects a Chromium build newer than the one installed (`chromium-1255`). Either run `npx @playwright/mcp install-browser chromium`, or use a local `playwright-core` script with `executablePath` pointing at `/home/splintersword/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome`.
@@ -94,3 +96,4 @@ Dropping into `not_submitted` sets `not_applied`; granular never-submitted state
 - No npm: use Bun for everything.
 - These three `.agent` docs are **not** in `opencode.json`'s global `instructions` array (that would load them into every session). Root `.agent/AGENT.md` §10 and root `.agent/skills.md` §4 point here — read them when working in this subproject.
 - Demo-project ideas are proposals only; the agent does not build them (root R18). Outreach drafts are never sent (root R10).
+- Cleanup of dead applications (root R19, T13) is never automatic and is not exposed in the board UI; any deletion needs named approval, an outside-repo backup and a shared-file check.
