@@ -144,7 +144,7 @@ Folder files: `contribution.yaml`, `README.md`, `achievements.md`.
 | `resumes/` | Tailored `base.docx`-derived resumes (DOCX of record, PDF copies where a form requires them). Each entry's `resume_path` points here. |
 | `cover-letters/` | Tailored cover letters (`.md` source plus `.txt` where a form needs plain text). |
 | `references/` | Reference sheets attached to applications (e.g. `bask-references`). |
-| `tracker/` | Local Vite + React + TypeScript board for the JSON (five drag-and-drop columns, click-through detail modal). Its Vite plugin exposes `GET /api/applications` and `PATCH /api/status`, writes `applications.json` atomically with one rotating `.bak`, and appends `status_history`. Read its `README.md` before running it; never deploy publicly (contains personal form data). |
+| `tracker/` | Local Vite + React + TypeScript board for the JSON (five drag-and-drop columns, click-through detail modal). Its Vite plugin exposes `GET /api/applications` and `PATCH /api/status`, writes `applications.json` atomically with one rotating `.bak`, and appends `status_history`. It has its own operating docs at `tracker/.agent/` (AGENT.md, rules.md T1–T12, skills.md) — read them before editing the app, plus its `README.md` before running it. Never deploy publicly (contains personal form data). |
 
 Notes:
 - Merged 2026-12-11 from the former `applications.json` + `leads.json` pair; statuses renamed where needed (`submitted` → `applied`, `submitted_accidental` → `applied_accidental`, `dropped_expired` → `expired`, `material_prepared` → `prepared`) with the original status preserved in each entry's seeded `status_history` note.

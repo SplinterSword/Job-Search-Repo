@@ -153,3 +153,13 @@ The `portfolio/` folder is a Vite/React website that presents this repository's 
 - `portfolio/.agent/skills.md` — full portfolio file map, data schema, routes and commands
 
 When working on anything inside `portfolio/`, read those three files. Root career files remain the source of truth for facts; `portfolio/src/data/portfolio.ts` is the only place site content is defined. Do not add pages, routes, dependencies or sections unless explicitly asked.
+
+## 10. Tracker subproject
+
+The `applications/tracker/` folder is a local Vite/React board for `applications/applications.json`. It has its own operating docs:
+
+- `applications/tracker/.agent/AGENT.md` — tracker-specific identity, authority, toolchain and tone
+- `applications/tracker/.agent/rules.md` — tracker rules T1–T12 (single source of truth, status writes, YAGNI, privacy)
+- `applications/tracker/.agent/skills.md` — file map, API contract, status mapping, commands and caveats
+
+When working on anything inside `applications/tracker/`, read those three files. The root JSON remains the source of truth for application data (R18); the app is local-only and must never be deployed because it renders personal form data. Do not add dependencies, columns or external actions unless explicitly asked.
