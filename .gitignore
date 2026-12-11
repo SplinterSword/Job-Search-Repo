@@ -1,2 +1,6 @@
 .secrets/
 .playwright-mcp/
+applications/*.bak
+applications/*.tmp
+applications/tracker/node_modules/
+applications/tracker/dist/

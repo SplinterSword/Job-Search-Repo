@@ -14,6 +14,9 @@
       "applied",
       "applied_accidental",
       "message_sent",
+      "interviewing",
+      "rejected",
+      "accepted",
       "dropped",
       "expired",
       "skipped_by_instruction"

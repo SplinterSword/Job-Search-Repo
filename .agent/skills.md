@@ -51,7 +51,7 @@ The portfolio link lives in `profile/identity.yaml` and in both resume templates
 ├── certificates/         # index + 1 entry folder
 ├── opensource/           # index + 1 entry folder (Layer5)
 ├── base-resumes/         # source DOCX/PDF resumes (read-only references)
-├── applications/         # canonical tracker (applications.json, R18) + shortlist.md, resumes/, cover-letters/, references/
+├── applications/         # canonical tracker (applications.json, R18) + shortlist.md, resumes/, cover-letters/, references/, tracker/ (local UI)
 ├── resumes/template/     # one-page resume templates
 ├── portfolio/            # Vite/React portfolio website
 │   └── .agent/           # portfolio-specific AGENT.md, rules.md, skills.md
@@ -144,6 +144,7 @@ Folder files: `contribution.yaml`, `README.md`, `achievements.md`.
 | `resumes/` | Tailored `base.docx`-derived resumes (DOCX of record, PDF copies where a form requires them). Each entry's `resume_path` points here. |
 | `cover-letters/` | Tailored cover letters (`.md` source plus `.txt` where a form needs plain text). |
 | `references/` | Reference sheets attached to applications (e.g. `bask-references`). |
+| `tracker/` | Local Vite + React + TypeScript board for the JSON (five drag-and-drop columns, click-through detail modal). Its Vite plugin exposes `GET /api/applications` and `PATCH /api/status`, writes `applications.json` atomically with one rotating `.bak`, and appends `status_history`. Read its `README.md` before running it; never deploy publicly (contains personal form data). |
 
 Notes:
 - Merged 2026-12-11 from the former `applications.json` + `leads.json` pair; statuses renamed where needed (`submitted` → `applied`, `submitted_accidental` → `applied_accidental`, `dropped_expired` → `expired`, `material_prepared` → `prepared`) with the original status preserved in each entry's seeded `status_history` note.
@@ -401,7 +402,8 @@ Role-centric: everything for a job role — company/role summaries, status, resu
     "entry_types": ["role", "research_only"],
     "status_values": ["not_applied", "shortlisted", "prepared", "in_preparation",
       "prepared_pending_approval", "applied", "applied_accidental",
-      "message_sent", "dropped", "expired", "skipped_by_instruction"],
+      "message_sent", "interviewing", "rejected", "accepted",
+      "dropped", "expired", "skipped_by_instruction"],
     "outreach_status_values": ["not_sent", "draft_ready", "approved_to_send", "sent"]
   },
   "applications": [{
@@ -462,7 +464,7 @@ Rules of thumb: a lead is stored in full on one entry only (prefer the submitted
 - `null` means explicitly unknown/not applicable; do not use empty strings.
 - Achievement files: `achievements.md` for experiences/certificates/opensource, `highlights.md` for achievements collection.
 - Preserve the section order and style of existing files when adding new entries.
-- Tracker (`applications/applications.json`, R18): application/entry ids and lead ids are lowercase kebab-case; `status`, `entry_type` and `outreach_status` must come from the `meta` vocabulary (`not_applied` default → `prepared` → `applied`; granular states allowed); dates are ISO `YYYY-MM-DD`; `null` means unknown/not applicable; demo ideas stay `status: "idea"` with `repo_url: null` until the user builds one or explicitly authorizes the agent to.
+- Tracker (`applications/applications.json`, R18): application/entry ids and lead ids are lowercase kebab-case; `status`, `entry_type` and `outreach_status` must come from the `meta` vocabulary (`not_applied` default → `prepared` → `applied` → `interviewing` → `rejected` | `accepted`; granular states allowed); dates are ISO `YYYY-MM-DD`; `null` means unknown/not applicable; demo ideas stay `status: "idea"` with `repo_url: null` until the user builds one or explicitly authorizes the agent to. The local `applications/tracker/` UI maps granular statuses onto five board columns submission-centrically (never-submitted states, `applied`/`applied_accidental`/`message_sent`, then interviewing/rejected/accepted).
 
 ## 7. Workflows
 
