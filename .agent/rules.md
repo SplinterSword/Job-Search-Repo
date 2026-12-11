@@ -17,6 +17,9 @@ A fact is not "recorded" until all dependent files agree with it. When informati
 | A metric or result in a raw log | `responsibilities.md`, `achievements.md`, index metadata, summary, generated resume bullets |
 | Any fact shown on the public site | `portfolio/src/data/portfolio.ts` (see `portfolio/.agent/rules.md` P1/P2) |
 | Contact links, headline, years of experience, current role/companies | `SplinterSword/README.md` (see R17) |
+| Application status, submission, approval or next action | `applications/applications.json` — `status`, `status_history`, `applied_at`, approval fields (see R18) |
+| New lead, outreach draft or demo-project idea | `applications/applications.json` — `leads[]` / `demo_project_ideas[]` nested under the relevant role entry (see R18) |
+| Resume used or planned for an application | `applications/applications.json` — `resume_path`; the file itself under `applications/resumes/` per R9 |
 
 Never leave a stale copy behind. Use `grep` across the repo to find duplicates before finishing.
 
@@ -92,6 +95,7 @@ If the repository and verified sources do not contain a fact, omit it or ask the
 - `README.md` at repo root only if the repository's purpose/workflow changes
 - `.agent/skills.md` if the repository structure, schema, or workflow changes
 - Resume templates/generated resumes if the change affects application content
+- `applications/applications.json` if the change affects any application, lead, outreach draft, demo-project idea or resume path (R18)
 
 ## R9 — Resume generation rules
 
@@ -136,6 +140,7 @@ After any change, run the checks that apply:
 - YAML: Python `yaml.safe_load` on every edited `.yaml`
 - Paths: every `path` / `*_file` / `documentation` entry resolves
 - Resume: validate the `base.docx`-derived file per R9 (XML parse, preserved `sectPr`/fonts/colors/bullets, ≤36 paragraphs, no tables/columns/text boxes); if a DOCX renderer is available, confirm `Pages: 1`
+- Application tracker: `applications/applications.json` parses; every `status`/`entry_type`/`outreach_status` is in the `meta` vocabulary; each `status_history` ends at the current `status`; every lead has `source_url`, `verified_at`, `confidence`, `relevance` and both outreach drafts; every `shared_lead_ids` entry resolves to a stored lead; every `resume_path` exists; no stale references to the removed separate leads file remain in `applications/` data files (R18)
 - Links: no stale old filenames or placeholder URLs remain
 - Git: `git status --short` shows only intended files
 
@@ -181,3 +186,17 @@ Root career files stay the source of truth; the portfolio is a presentation of t
 - The four links must always match `profile/identity.yaml`.
 - If the README changes, commit inside `SplinterSword/` and then stage the updated gitlink pointer in the parent repo so both repositories record the change.
 - If no GitHub-profile fact changed, leave the README alone (YAGNI).
+
+## R18 — Canonical application & lead tracker
+
+`applications/applications.json` is the **single source of truth** for every application, researched company, lead (HR manager, recruiter, hiring manager, engineering lead, founder), outreach draft and demo-project idea. There is no separate `leads.json` — do not recreate it. The full schema lives in `.agent/skills.md` §5; this rule defines the behavior.
+
+- **Role-centric layout.** Top-level `meta` (minimal validation vocabulary only: `last_updated`, `entry_types`, `status_values`, `outreach_status_values`) plus `applications[]`. Each entry is one job role (`entry_type: "role"`) and owns everything for that role: company and role summaries, posting metadata, status + `status_history`, approval fields, `resume_path`, `leads[]`, and `demo_project_ideas[]`. A researched company with no fitting role is an `entry_type: "research_only"` entry (`role_title: null`, `status: "not_applied"`, `research_status` set) so its leads and ideas stay in the same array — never a second top-level array.
+- **Store each lead once.** A lead is stored in full on exactly one entry — prefer the submitted/active role for that company. Sibling entries at the same company list that lead's id in `shared_lead_ids` and never duplicate contact data, so contacts cannot drift out of sync.
+- **Status lifecycle.** Core flow: `not_applied` → `prepared` → `applied`. Granular states from the `meta.status_values` vocabulary are also allowed (`shortlisted`, `in_preparation`, `prepared_pending_approval`, `applied_accidental`, `message_sent`, `dropped`, `expired`, `skipped_by_instruction`). `not_applied` is the default for anything not yet submitted. Set `status: "applied"` (and `applied_at`) **only after a confirmed submission**; record `approved_by_user` / `approval_note`, or mark `applied_accidental` truthfully when a submission happened without approval. Append a `status_history` entry (`status`, `at`, `note`) on **every** status change — never rewrite history.
+- **Leads require evidence.** Every lead needs `name`, `title`, `profile_url` or `source_url`, `verified_at`, `confidence` and `relevance`. Never invent a name, title, email or URL (R5). If an entity or contact cannot be verified, record that honestly (`research_status` such as `entity_unverified`) and do not draft outreach to them.
+- **Two outreach drafts per lead.** Each lead carries `outreach_drafts.without_demo_project` and `outreach_drafts.with_demo_project`, grounded only in repo-verified evidence (R2/R3) and tailored to that lead and role. Drafts are **not sent messages**: `outreach_status` stays `not_sent` until an actual send, which requires explicit user approval per R10; update the tracker the same day.
+- **Demo projects are ideas only — the user builds them.** `demo_project_ideas[]` items are proposals for an evidenced gap in a company's services: each requires `gap`, `evidence_url` and `status: "idea"`. The agent must **not** build, scaffold, or write code for a demo project in this repository, create a repo for it, or fill `repo_url`, unless the user explicitly authorizes that specific build — by default the user builds demo projects later on their own. Never mark an idea `built`/shipped without user confirmation and evidence in the repo. The `with_demo_project` draft must describe the demo as **proposed** ("I could build…", "I'd like to show you…"), never as already built; implying a demo exists is fabrication (R5).
+- **Resume path.** Every role entry records `resume_path` — the resume planned or used for that application. It must exist on disk and be derived from `resumes/template/base.docx` per R9. Update it in the same change whenever the resume changes.
+- **Summaries and user wording.** `company_summary` / `role_summary` come only from verified sources (posting, company page, or the prior tracked record). Preserve user-authored `notes` and `approval_note` wording verbatim; update only stale file cross-references.
+- **Validate per R13** after every tracker change.

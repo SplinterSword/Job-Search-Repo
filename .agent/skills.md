@@ -11,6 +11,7 @@ This repository is Sparsh Jain's career data store and job-search workspace. It 
 - project metadata plus upstream technical documentation,
 - achievements, certifications, and open-source contributions,
 - one-page resume templates (`base.docx` is the resume template of record; `base.typ` is a non-canonical reference),
+- a canonical application tracker (`applications/applications.json`) holding every application and researched company with its status, leads, outreach drafts and demo-project ideas (R18),
 - MCP/tool configuration for research and browser automation.
 
 The intended output of the repo is tailored, evidence-backed job application material.
@@ -50,6 +51,7 @@ The portfolio link lives in `profile/identity.yaml` and in both resume templates
 ├── certificates/         # index + 1 entry folder
 ├── opensource/           # index + 1 entry folder (Layer5)
 ├── base-resumes/         # source DOCX/PDF resumes (read-only references)
+├── applications/         # canonical tracker (applications.json, R18) + shortlist.md, resumes/, cover-letters/, references/
 ├── resumes/template/     # one-page resume templates
 ├── portfolio/            # Vite/React portfolio website
 │   └── .agent/           # portfolio-specific AGENT.md, rules.md, skills.md
@@ -133,6 +135,20 @@ The certificate covers three DeepLearning.AI courses on Coursera with completion
 Folder files: `contribution.yaml`, `README.md`, `achievements.md`.
 `contribution.yaml` lists four merged Layer5 PRs (#1181, #7002, #6762, #7107) with repos, merge dates, categories, technologies, descriptions, and source URLs.
 
+### `applications/` — canonical application & lead tracker (R18)
+
+| File / folder | Purpose |
+|---|---|
+| `applications.json` | **Single source of truth** for applications and researched companies. Role-centric `applications[]` (see §5): `entry_type: "role"` entries own status/history, resume path, nested `leads[]`, two `outreach_drafts` per lead and `demo_project_ideas[]`; companies with no fitting role are `entry_type: "research_only"`. There is no `leads.json` — do not recreate it. |
+| `shortlist.md` | Human-readable shortlist and pipeline diary. Keep its tracker references pointing at `applications.json`; substantive status/leads live in the JSON. |
+| `resumes/` | Tailored `base.docx`-derived resumes (DOCX of record, PDF copies where a form requires them). Each entry's `resume_path` points here. |
+| `cover-letters/` | Tailored cover letters (`.md` source plus `.txt` where a form needs plain text). |
+| `references/` | Reference sheets attached to applications (e.g. `bask-references`). |
+
+Notes:
+- Merged 2026-12-11 from the former `applications.json` + `leads.json` pair; statuses renamed where needed (`submitted` → `applied`, `submitted_accidental` → `applied_accidental`, `dropped_expired` → `expired`, `material_prepared` → `prepared`) with the original status preserved in each entry's seeded `status_history` note.
+- All outreach drafts are unsent proposals (`outreach_status: "not_sent"`); demo-project ideas are proposals only and are **not** built by the agent (R18).
+
 ### `base-resumes/` — read-only source material
 
 | File | Notes |
@@ -171,7 +187,7 @@ Nested git repo containing `README.md`, the GitHub profile surface. The parent r
 
 ## 5. Data model and schemas
 
-Every collection follows: **`index.yaml` + one folder per entry**. Paths in an index are relative to that collection's folder.
+Every career collection follows: **`index.yaml` + one folder per entry**. Paths in an index are relative to that collection's folder. The one exception is the application tracker (`applications/applications.json`, R18), which is a single role-centric JSON file — see its schema at the end of this section.
 
 ### Index entry shapes
 
@@ -374,6 +390,70 @@ verification:
 tags: [...]
 ```
 
+### `applications/applications.json` (R18 — canonical tracker)
+
+Role-centric: everything for a job role — company/role summaries, status, resume path, leads, outreach drafts and demo-project ideas — is nested under that role's entry in `applications[]`. Companies researched with no fitting role are `research_only` entries in the same array.
+
+```json
+{
+  "meta": {
+    "last_updated": "YYYY-MM-DD",
+    "entry_types": ["role", "research_only"],
+    "status_values": ["not_applied", "shortlisted", "prepared", "in_preparation",
+      "prepared_pending_approval", "applied", "applied_accidental",
+      "message_sent", "dropped", "expired", "skipped_by_instruction"],
+    "outreach_status_values": ["not_sent", "draft_ready", "approved_to_send", "sent"]
+  },
+  "applications": [{
+    "id": "<kebab-case-id>",
+    "entry_type": "role | research_only",
+    "company": "<Company>",
+    "company_aliases": [],
+    "company_website": "<URL or null>",
+    "company_summary": "<verified summary>",
+    "role_title": "<Title or null for research_only>",
+    "role_summary": "<JD-derived summary or null>",
+    "job_url": "<URL or null>",
+    "source_board": "<Board or null>",
+    "location": "<location or null>",
+    "compensation_raw": "<as published or null>",
+    "visa_sponsorship": "<available | not_stated | ... or null>",
+    "status": "<one of meta.status_values>",
+    "status_history": [{ "status": "...", "at": "YYYY-MM-DD", "note": "..." }],
+    "research_status": "<set on research_only entries, else null>",
+    "prepared_at": "YYYY-MM-DD or null",
+    "applied_at": "YYYY-MM-DD or null",
+    "approved_by_user": true,
+    "approval_note": "<approval evidence or null>",
+    "resume_path": "applications/resumes/<file>.docx or null",
+    "cover_letter_path": "applications/cover-letters/<file>.md or null",
+    "form_answers": {},
+    "value_proposition": "...",
+    "open_roles": [],
+    "leads": [{
+      "id": "<company>-<name>",
+      "name": "...", "title": "...",
+      "profile_url": "...", "source_url": "...",
+      "verified_at": "YYYY-MM-DD", "confidence": "high | medium | ...",
+      "relevance": "...", "outreach_status": "not_sent",
+      "outreach_drafts": {
+        "without_demo_project": "<draft text>",
+        "with_demo_project": "<draft text proposing a demo, never claiming one exists>"
+      }
+    }],
+    "shared_lead_ids": ["<lead ids stored on a sibling entry for the same company>"],
+    "demo_project_ideas": [{
+      "id": "...", "gap": "...", "evidence_url": "...", "idea": "...",
+      "why_it_helps": "...", "status": "idea", "repo_url": null
+    }],
+    "notes": "...", "next_action": "...",
+    "verification": { "checked_at": "YYYY-MM-DD", "source_url": "..." }
+  }]
+}
+```
+
+Rules of thumb: a lead is stored in full on one entry only (prefer the submitted/active role); siblings reference it via `shared_lead_ids`. `applied` requires a confirmed submission plus a `status_history` entry. Demo ideas are proposals (`status: "idea"`, `repo_url: null`) — the agent does not build them unless the user explicitly authorizes it (R18).
+
 ## 6. Naming and formatting conventions
 
 - IDs: lowercase kebab-case; must be identical in folder name, index `id`, and metadata `id` (legacy `cognitive sprints/` excepted for folder name only).
@@ -382,6 +462,7 @@ tags: [...]
 - `null` means explicitly unknown/not applicable; do not use empty strings.
 - Achievement files: `achievements.md` for experiences/certificates/opensource, `highlights.md` for achievements collection.
 - Preserve the section order and style of existing files when adding new entries.
+- Tracker (`applications/applications.json`, R18): application/entry ids and lead ids are lowercase kebab-case; `status`, `entry_type` and `outreach_status` must come from the `meta` vocabulary (`not_applied` default → `prepared` → `applied`; granular states allowed); dates are ISO `YYYY-MM-DD`; `null` means unknown/not applicable; demo ideas stay `status: "idea"` with `repo_url: null` until the user builds one or explicitly authorizes the agent to.
 
 ## 7. Workflows
 
@@ -434,8 +515,18 @@ tags: [...]
 
 1. Search with Firecrawl/Playwright/direct APIs; shortlist with title, company, stack fit, location, salary, URL.
 2. Generate a tailored resume and cover-letter draft per shortlisted role.
-3. Research contacts; output name, role, URL, relevance, outreach draft.
+3. Research contacts (HR managers, recruiters, hiring managers, engineering leads, founders) with verified source URLs; output name, role, URL, relevance, outreach drafts.
 4. Fill forms with Playwright if asked; stop before final Submit and request approval (`rules.md` R10).
+5. Record everything in `applications/applications.json` per §7.7 in the same change — status, `resume_path`, leads, drafts and demo ideas first; never a separate leads file.
+
+### 7.7 Recording status, leads and outreach drafts (R18)
+
+1. **Every role/company gets one entry** in `applications[]`. Real postings are `entry_type: "role"`; researched companies with no fitting role are `entry_type: "research_only"` (`role_title: null`, `status: "not_applied"`).
+2. **Status first.** Create entries as `not_applied` (or `shortlisted`/`prepared` as work progresses). On a confirmed submission — and only then — set `status: "applied"`, `applied_at`, approval fields, and append a `status_history` entry. Accidental submissions are `applied_accidental`, recorded truthfully.
+3. **Leads under the role.** Store each verified lead once, on the most relevant entry (prefer submitted/active); siblings use `shared_lead_ids`. Every lead needs `source_url`, `verified_at`, `confidence`, `relevance` — no invented contacts (R5).
+4. **Two drafts per lead.** Write `outreach_drafts.without_demo_project` and `.with_demo_project` from verified evidence only. Drafts stay `outreach_status: "not_sent"` until the user approves an actual send (R10); update the tracker the same day a message is sent.
+5. **Demo ideas are proposals — do not build them.** Record evidenced gaps as `demo_project_ideas[]` with `gap` + `evidence_url` + `status: "idea"`. The agent does not scaffold, code, or create a repo/`repo_url` for a demo unless the user explicitly authorizes that build; the user builds demo projects later on their own. The with-demo draft proposes the build ("I could build…"), never implies it exists.
+6. **Resume path.** Set `resume_path` to the planned/used `base.docx`-derived resume and update it whenever the resume changes; the path must exist (R13).
 
 ## 8. Toolchain and commands
 
@@ -446,6 +537,7 @@ tags: [...]
 | Resume validation | XML parse + template `sectPr`/fonts/colors/bullets/slot checks per R9; if a renderer exists, `pdfinfo <out>.pdf \| grep Pages` → `1` |
 | Typst CLI (non-canonical) | `~/.typst/bin/typst` — quick drafts only, not final resume deliverables |
 | Validate JSON | `node -e "JSON.parse(require('fs').readFileSync('opencode.json','utf8'))"` |
+| Validate tracker | `node -e "JSON.parse(require('fs').readFileSync('applications/applications.json','utf8'))"` plus the R13/R18 checks (status/entry vocabulary, `status_history` tail, lead evidence fields + both drafts, `shared_lead_ids` resolution, `resume_path` existence) |
 | Validate YAML | `python3 -c "import yaml,sys; yaml.safe_load(open(sys.argv[1]))" <file>` |
 | MCP status | `opencode mcp list` |
 | Firecrawl secret | `.secrets/FIRECRAWL_API_KEY` referenced as `{file:.secrets/FIRECRAWL_API_KEY}` — never display the value |
@@ -466,3 +558,5 @@ tags: [...]
 - `.agent/AGENT.md` is not auto-discovered by OpenCode; it is loaded via the `instructions` array in `opencode.json`. A new session may be needed after editing these files.
 - Two legacy folder names contain spaces (`cognitive sprints/`); always quote them in shell commands.
 - `profile/summary.md` deliberately uses a human narrative voice; do not convert it into keyword stuffing.
+- `applications/leads.json` was merged into `applications/applications.json` on 2026-12-11 (R18) and removed — do not recreate a separate leads file; all leads, drafts and demo ideas live nested under their role entry.
+- Outreach drafts in the tracker are unsent proposals; `demo_project_ideas` are proposals only. The agent must not build demo projects (no scaffolding/code/repo/`repo_url`) unless the user explicitly authorizes that specific build — the user builds them later on their own (R18).

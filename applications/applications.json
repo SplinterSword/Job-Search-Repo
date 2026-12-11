@@ -1,0 +1,2166 @@
+{
+  "meta": {
+    "last_updated": "2026-12-11",
+    "entry_types": [
+      "role",
+      "research_only"
+    ],
+    "status_values": [
+      "not_applied",
+      "shortlisted",
+      "prepared",
+      "in_preparation",
+      "prepared_pending_approval",
+      "applied",
+      "applied_accidental",
+      "message_sent",
+      "dropped",
+      "expired",
+      "skipped_by_instruction"
+    ],
+    "outreach_status_values": [
+      "not_sent",
+      "draft_ready",
+      "approved_to_send",
+      "sent"
+    ]
+  },
+  "applications": [
+    {
+      "id": "census-junior-ai-engineer",
+      "entry_type": "role",
+      "company": "CENSUS SA",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "CENSUS SA application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "Junior AI Engineer",
+      "role_summary": "RAG/agents/LLM evals, Python/SQL/Docker — direct match to Medicoed RAG and ElevIQ tool-calling",
+      "job_url": "https://census.breezy.hr/p/106c12f4278201-junior-ai-engineer/apply",
+      "source_board": "Breezy",
+      "location": "Remote — Europe",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "applied",
+      "status_history": [
+        {
+          "status": "applied",
+          "at": "2026-12-05",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": null,
+      "applied_at": "2026-12-05",
+      "approved_by_user": true,
+      "approval_note": "Explicit approval 2026-12-05; confirmation page: Application Submitted",
+      "resume_path": "applications/resumes/census-junior-ai.docx",
+      "cover_letter_path": "applications/cover-letters/census.md",
+      "form_answers": {
+        "experience_years": "1-3",
+        "nationality": "Indian"
+      },
+      "value_proposition": "RAG/agents/LLM evals, Python/SQL/Docker — direct match to Medicoed RAG and ElevIQ tool-calling",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Submitted with census-junior-ai.pdf per shortlist.md.",
+      "next_action": "Await response",
+      "verification": {
+        "checked_at": "2026-12-05",
+        "source_url": "https://census.breezy.hr/p/106c12f4278201-junior-ai-engineer/apply"
+      }
+    },
+    {
+      "id": "maintouch-full-stack",
+      "entry_type": "role",
+      "company": "Maintouch (YC)",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Maintouch (YC) application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "Full-Stack Engineer (Remote)",
+      "role_summary": "TypeScript/Node/Postgres, production LLM agents, end-to-end ownership from blank repo",
+      "job_url": "https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
+      "source_board": "Y Combinator Work at a Startup",
+      "location": "Fully remote; US Eastern overlap",
+      "compensation_raw": "$45K–$205K + equity",
+      "visa_sponsorship": "not_stated",
+      "status": "message_sent",
+      "status_history": [
+        {
+          "status": "message_sent",
+          "at": "2026-12-05",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'message_sent'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": null,
+      "applied_at": "2026-12-05",
+      "approved_by_user": true,
+      "approval_note": "YC message sent 2026-12-05 (conversation Maintouch)",
+      "resume_path": "applications/resumes/maintouch-full-stack.docx",
+      "cover_letter_path": "applications/cover-letters/maintouch.md",
+      "form_answers": {},
+      "value_proposition": "TypeScript/Node/Postgres, production LLM agents, end-to-end ownership from blank repo",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "YC flagged possible mismatch (1.5 yrs vs 2+ asked). No reply recorded.",
+      "next_action": "Await reply; follow up only with approval",
+      "verification": {
+        "checked_at": "2026-12-05",
+        "source_url": "https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote"
+      }
+    },
+    {
+      "id": "infisical-full-stack",
+      "entry_type": "role",
+      "company": "Infisical",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Infisical application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "Full Stack Engineer (Entry-Level)",
+      "role_summary": "React/Node/TypeScript, open-source security infra; Passwuts Web Crypto, RBAC/multi-tenant",
+      "job_url": "https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7/application",
+      "source_board": "Ashby",
+      "location": "Remote — US, UK, Brazil, Canada",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "dropped",
+      "status_history": [
+        {
+          "status": "dropped",
+          "at": "2026-12-05",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'dropped'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": "applications/resumes/infisical-full-stack.docx",
+      "cover_letter_path": "applications/cover-letters/infisical.md",
+      "form_answers": {},
+      "value_proposition": "React/Node/TypeScript, open-source security infra; Passwuts Web Crypto, RBAC/multi-tenant",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Form asks 'Do you live and work in the Americas?' and rejects others. Not filled; answering Yes from India would be false.",
+      "next_action": "None unless eligibility changes",
+      "verification": {
+        "checked_at": "2026-12-05",
+        "source_url": "https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7/application"
+      }
+    },
+    {
+      "id": "affirm-fullstack-repayment-ux",
+      "entry_type": "role",
+      "company": "Affirm",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Software Engineer II, Backend (Spain remote, visa sponsorship) prepared",
+      "role_title": "Software Engineer II, Fullstack (Repayment UX)",
+      "role_summary": "2+ yrs React/Python at junior/associate level per shortlist",
+      "job_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
+      "source_board": "Greenhouse",
+      "location": "Remote — Spain; visa sponsorship available",
+      "compensation_raw": "€73K–€109K/yr",
+      "visa_sponsorship": "available",
+      "status": "skipped_by_instruction",
+      "status_history": [
+        {
+          "status": "skipped_by_instruction",
+          "at": "2026-12-05",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
+        }
+      ],
+      "research_status": "submitted_contacts_pending",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": "User instruction: skip Affirm full-stack (resume already generated); Affirm Backend role is allowed instead",
+      "resume_path": "applications/resumes/affirm-full-stack.docx",
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "2+ yrs React/Python at junior/associate level per shortlist",
+      "open_roles": [
+        {
+          "title": "Software Engineer II, Backend",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
+          "location": "Remote — Spain",
+          "remote": true
+        }
+      ],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Resume exists; form not submitted.",
+      "next_action": "None per instruction",
+      "verification": {
+        "checked_at": "2026-12-05",
+        "source_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+      }
+    },
+    {
+      "id": "diagrid-fullstack",
+      "entry_type": "role",
+      "company": "Diagrid",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Diagrid application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "Fullstack Software Engineer",
+      "role_summary": "Node/TypeScript/React/Postgres/Docker/Kubernetes",
+      "job_url": "https://jobs.ashbyhq.com/diagrid/06fdf2f3-fff0-4628-b58c-2c07d408e656",
+      "source_board": "Ashby",
+      "location": "Remote — India",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "skipped_by_instruction",
+      "status_history": [
+        {
+          "status": "skipped_by_instruction",
+          "at": "2026-12-05",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": "User instruction: skip companies with already-generated resumes (this batch)",
+      "resume_path": "applications/resumes/diagrid-fullstack.docx",
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Node/TypeScript/React/Postgres/Docker/Kubernetes",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Posting title says Senior despite 2+ yrs ask.",
+      "next_action": "None per instruction",
+      "verification": {
+        "checked_at": "2026-12-05",
+        "source_url": "https://jobs.ashbyhq.com/diagrid/06fdf2f3-fff0-4628-b58c-2c07d408e656"
+      }
+    },
+    {
+      "id": "gitlab-enterprise-ai",
+      "entry_type": "role",
+      "company": "GitLab",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "GitLab application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "Enterprise Applications Developer, Enterprise AI",
+      "role_summary": "Python/TypeScript/REST/GraphQL, agents + integrations",
+      "job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+      "source_board": "Greenhouse",
+      "location": "Bangalore, India (remote)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "skipped_by_instruction",
+      "status_history": [
+        {
+          "status": "skipped_by_instruction",
+          "at": "2026-12-05",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": "User instruction: skip companies with already-generated resumes (this batch)",
+      "resume_path": "applications/resumes/gitlab-enterprise-ai.docx",
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Python/TypeScript/REST/GraphQL, agents + integrations",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Resume exists; form not submitted.",
+      "next_action": "None per instruction",
+      "verification": {
+        "checked_at": "2026-12-05",
+        "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002"
+      }
+    },
+    {
+      "id": "recro-full-stack",
+      "entry_type": "role",
+      "company": "Recro",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Recro application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "Full Stack Engineer",
+      "role_summary": "Next.js/TypeScript/Go/Postgres production experience",
+      "job_url": "https://www.linkedin.com/jobs/view/4490645746",
+      "source_board": "LinkedIn",
+      "location": "Remote — India",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "skipped_by_instruction",
+      "status_history": [
+        {
+          "status": "skipped_by_instruction",
+          "at": "2026-12-05",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'skipped_by_instruction'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": "User instruction: skip companies with already-generated resumes (this batch)",
+      "resume_path": "applications/resumes/recro-fullstack.docx",
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Next.js/TypeScript/Go/Postgres production experience",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Resume exists; form not submitted.",
+      "next_action": "None per instruction",
+      "verification": {
+        "checked_at": "2026-12-05",
+        "source_url": "https://www.linkedin.com/jobs/view/4490645746"
+      }
+    },
+    {
+      "id": "unloq-ai-engineer-decision-engine",
+      "entry_type": "role",
+      "company": "Unloq",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Unloq application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "AI Engineer, Decision Engine",
+      "role_summary": "Python/FastAPI/Postgres/Docker/AWS/Azure AI/RAG decision systems from Medicoed semantic scoring",
+      "job_url": "https://www.linkedin.com/jobs/view/4491567710",
+      "source_board": "LinkedIn Easy Apply",
+      "location": "Remote — India",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "applied",
+      "status_history": [
+        {
+          "status": "applied",
+          "at": "2026-12-07",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": "2026-12-07",
+      "applied_at": "2026-12-07",
+      "approved_by_user": true,
+      "approval_note": "Explicit approval 2026-12-07; confirmation: Application submitted · Applied now",
+      "resume_path": "applications/resumes/unloq-ai-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/unloq.md",
+      "form_answers": {
+        "screening_q1": "Yes",
+        "screening_q2": "Yes",
+        "screening_q3": "No"
+      },
+      "value_proposition": "Python/FastAPI/Postgres/Docker/AWS/Azure AI/RAG decision systems from Medicoed semantic scoring",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Easy Apply has no cover-letter field; letter on file only.",
+      "next_action": "Await response",
+      "verification": {
+        "checked_at": "2026-12-07",
+        "source_url": "https://www.linkedin.com/jobs/view/4491567710"
+      }
+    },
+    {
+      "id": "devpro-junior-angular-node",
+      "entry_type": "role",
+      "company": "Dev.Pro",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Dev.Pro application tracked in applications.json before the 2026-12-11 merge; see notes and value_proposition.",
+      "role_title": "Junior Software Engineer (Angular, Node.js)",
+      "role_summary": "TypeScript/Node.js; Angular is a documented gap",
+      "job_url": "https://jobs.workable.com/view/h1hLUv1Evmed8sUM3mRm76/remote-junior-software-engineer-%28angular%2C-node.js%29---op02304-in-porto-at-dev.pro",
+      "source_board": "Workable",
+      "location": "Remote — Portugal; visa sponsorship available",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "available",
+      "status": "applied_accidental",
+      "status_history": [
+        {
+          "status": "applied_accidental",
+          "at": "2026-12-07",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted_accidental'."
+        }
+      ],
+      "research_status": null,
+      "prepared_at": "2026-12-07",
+      "applied_at": "2026-12-07",
+      "approved_by_user": false,
+      "approval_note": "NO explicit approval — accidental submission 2026-12-07, recorded for truthfulness; do not represent as approved",
+      "resume_path": "applications/resumes/devpro-junior-angular.docx",
+      "cover_letter_path": "applications/cover-letters/devpro.md",
+      "form_answers": {
+        "cv_in_english": "Yes",
+        "english_level": "Upper-Intermediate",
+        "located_in_europe": "No",
+        "gdpr_consent": true
+      },
+      "value_proposition": "TypeScript/Node.js; Angular is a documented gap",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Job page shows disabled Applied button; email confirmation received per shortlist.md.",
+      "next_action": "Await response; no follow-up without approval",
+      "verification": {
+        "checked_at": "2026-12-07",
+        "source_url": "https://jobs.workable.com/view/h1hLUv1Evmed8sUM3mRm76/remote-junior-software-engineer-%28angular%2C-node.js%29---op02304-in-porto-at-dev.pro"
+      }
+    },
+    {
+      "id": "revalize-ai-enablement",
+      "entry_type": "role",
+      "company": "Revalize",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "AI Enablement Engineer role prepared (applications.json: revalize-ai-enablement)",
+      "role_title": "AI Enablement Engineer",
+      "role_summary": "For a manufacturing-software team that needs trustworthy LLM/RAG over messy enterprise data: semantic scoring replacing keyword heuristics (fair assessment despite wording differences) and source-cited semantic chunking over 100+ page PDFs at Medicoed; ElevIQ tool-calling agent over live org data at Cognitive Sprints.",
+      "job_url": "https://jobs.smartrecruiters.com/Revalize/744000160204504-ai-enablement-engineer",
+      "source_board": "SmartRecruiters (one-click Easy Apply)",
+      "location": "Remote — US + EMEA (8–5 ET/CET)",
+      "compensation_raw": "Not published (base range, bonus eligible)",
+      "visa_sponsorship": "not_stated",
+      "status": "expired",
+      "status_history": [
+        {
+          "status": "expired",
+          "at": "2026-12-07",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'dropped_expired'."
+        }
+      ],
+      "research_status": "form_prepared_contacts_pending",
+      "prepared_at": "2026-12-07",
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": "applications/resumes/revalize-ai-enablement.docx",
+      "cover_letter_path": "applications/cover-letters/revalize.md",
+      "form_answers": {
+        "city": "New Delhi, National Capital Territory of Delhi, India",
+        "phone_country": "+91",
+        "phone": "9717791297"
+      },
+      "value_proposition": "For a manufacturing-software team that needs trustworthy LLM/RAG over messy enterprise data: semantic scoring replacing keyword heuristics (fair assessment despite wording differences) and source-cited semantic chunking over 100+ page PDFs at Medicoed; ElevIQ tool-calling agent over live org data at Cognitive Sprints.",
+      "open_roles": [
+        {
+          "title": "AI Enablement Engineer",
+          "url": "https://jobs.smartrecruiters.com/Revalize/744000160204504-ai-enablement-engineer",
+          "location": "Remote — US + EMEA",
+          "remote": true
+        }
+      ],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "EXPIRED: live posting checked 2026-12-10 shows 'This job has expired' / disabled 'Sorry, this job has expired' button. Form refill not attempted. Resume/cover letter retained on file. No submission possible.",
+      "next_action": "None unless Revalize reposts; watch leads research",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://jobs.smartrecruiters.com/Revalize/744000160204504-ai-enablement-engineer"
+      }
+    },
+    {
+      "id": "affirm-software-engineer-ii-backend",
+      "entry_type": "role",
+      "company": "Affirm",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Software Engineer II, Backend (Spain remote, visa sponsorship) prepared",
+      "role_title": "Software Engineer II, Backend",
+      "role_summary": "Backend services that must be correct under real money/data constraints: production APIs, Docker/CI-CD, Postgres, RBAC/72-hour expiry hardening, encrypted systems (coupons, DKIM mail) at Medicoed/Cognitive Sprints; Python/FastAPI AI services.",
+      "job_url": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
+      "source_board": "Greenhouse",
+      "location": "Remote — Spain; visa sponsorship available",
+      "compensation_raw": "€73K–€109K/yr",
+      "visa_sponsorship": "available",
+      "status": "applied",
+      "status_history": [
+        {
+          "status": "applied",
+          "at": "2026-12-10",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
+        }
+      ],
+      "research_status": "submitted_contacts_pending",
+      "prepared_at": "2026-12-07",
+      "applied_at": "2026-12-10",
+      "approved_by_user": true,
+      "approval_note": "Explicit user instruction 2026-12-10: 'in affirm the current company is cognitive sprints, and then apply and move on' — Current Company changed Medicoed -> Cognitive Sprints (verified before/after), then Submit clicked.",
+      "resume_path": "applications/resumes/affirm-backend.docx",
+      "cover_letter_path": "applications/cover-letters/affirm.md",
+      "form_answers": {
+        "first_name": "Sparsh",
+        "last_name": "Jain",
+        "email": "sparshj2003@gmail.com",
+        "phone_country": "India +91",
+        "phone": "9717791297",
+        "resume_attached": "applications/resumes/affirm-backend.docx",
+        "cover_letter_attached": "applications/cover-letters/affirm.txt",
+        "linkedin": "https://linkedin.com/in/sparsh-jain2003",
+        "current_company": "Cognitive Sprints",
+        "preferred_name": "Sparsh",
+        "pronouns": "He/him/his",
+        "current_country_of_residence": "India",
+        "spain_visa_sponsorship_required": "Yes",
+        "eu_citizen": "No",
+        "citizenship": "Indian",
+        "how_learned_about_affirm": "Affirm’s Career Site",
+        "github": "https://github.com/SplinterSword",
+        "other_links": "https://job-search-repo-psi.vercel.app/",
+        "previously_employed_at_affirm": "I have not previously been employed at Affirm"
+      },
+      "value_proposition": "Backend services that must be correct under real money/data constraints: production APIs, Docker/CI-CD, Postgres, RBAC/72-hour expiry hardening, encrypted systems (coupons, DKIM mail) at Medicoed/Cognitive Sprints; Python/FastAPI AI services.",
+      "open_roles": [
+        {
+          "title": "Software Engineer II, Backend",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
+          "location": "Remote — Spain",
+          "remote": true
+        }
+      ],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "SUBMITTED 2026-12-10. Greenhouse confirmation page: 'Thank you for applying to Affirm. We have received your application and will be in touch shortly.' URL https://job-boards.greenhouse.io/affirm/jobs/8197317003/confirmation . Posting verified live same day via API before refill; form refilled in separate tab, reCAPTCHA cleared on submit.",
+      "next_action": "Await Affirm response; no follow-up without approval",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://job-boards.greenhouse.io/affirm/jobs/8197317003/confirmation"
+      }
+    },
+    {
+      "id": "bask-health-junior-full-stack",
+      "entry_type": "role",
+      "company": "Bask Health",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Junior Full Stack Engineer prepared; telehealth domain match",
+      "role_title": "Junior Full Stack Engineer",
+      "role_summary": "For an AI-first telehealth team: already shipped a 35+ screen clinical OPD simulation and LiveKit video at a health-ed company, plus Next.js/tRPC/Prisma (Octogen) and Capacitor mobile — usable from week one on patient-facing flows.",
+      "job_url": "https://jobs.workable.com/view/dQmbs7hhwbB3YCYj8eJSya/remote-junior-full-stack-engineer-in-united-states-at-bask-health",
+      "source_board": "Workable",
+      "location": "Remote — US",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "required_yes_per_form_answer",
+      "status": "applied",
+      "status_history": [
+        {
+          "status": "applied",
+          "at": "2026-12-10",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
+        }
+      ],
+      "research_status": "submitted_contacts_pending",
+      "prepared_at": "2026-12-07",
+      "applied_at": "2026-12-10",
+      "approved_by_user": true,
+      "approval_note": "Explicit approval 2026-12-10 via question prompt: 'Submit Bask now' (after Affirm submitted, user said move on)",
+      "resume_path": "applications/resumes/bask-fullstack.docx",
+      "cover_letter_path": "applications/cover-letters/bask.md",
+      "form_answers": {
+        "resume_attached": "applications/resumes/bask-fullstack.docx (replaced prefilled devpro-junior-angular.docx)",
+        "cover_letter": "value-first Bask text entered in Workable Cover letter field (applications/cover-letters/bask.md/.txt)",
+        "built_web_app_frontend_backend": "YES",
+        "js_ts_react_backend_experience": "YES",
+        "salary_expectation": "INR 20,00,000 per year (₹20 LPA)",
+        "visa_sponsorship_required": "YES",
+        "linkedin": "https://linkedin.com/in/sparsh-jain2003",
+        "github": "https://github.com/SplinterSword",
+        "headline": "Full Stack Engineer",
+        "references_file": "applications/references/bask-references.rtf attached 2026-12-10 (resume-based references sheet, option B approved by user; source text applications/references/bask-references.txt). NOTE: Workable references input does not accept .txt - RTF generated from the txt source. No alert after upload; verified attached in page text."
+      },
+      "value_proposition": "For an AI-first telehealth team: already shipped a 35+ screen clinical OPD simulation and LiveKit video at a health-ed company, plus Next.js/tRPC/Prisma (Octogen) and Capacitor mobile — usable from week one on patient-facing flows.",
+      "form_answers_planned": {},
+      "open_roles": [
+        {
+          "title": "Junior Full Stack Engineer",
+          "url": "https://jobs.workable.com/view/dQmbs7hhwbB3YCYj8eJSya/remote-junior-full-stack-engineer-in-united-states-at-bask-health",
+          "location": "Remote — US",
+          "remote": true
+        }
+      ],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "SUBMITTED 2026-12-10. Workable confirmation dialog: 'Thank you! Your application has been submitted successfully.' Page button now disabled 'Applied'. Submitted with bask-fullstack.docx, value-first cover, salary INR 20,00,000/yr (₹20 LPA), visa sponsorship Yes, references bask-references.rtf (Option B sheet).",
+      "next_action": "Await Bask Health response; no follow-up without approval",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://jobs.workable.com/view/dQmbs7hhwbB3YCYj8eJSya/remote-junior-full-stack-engineer-in-united-states-at-bask-health"
+      }
+    },
+    {
+      "id": "triple-a-software-engineer",
+      "entry_type": "role",
+      "company": "Triple-A",
+      "company_aliases": [
+        "Triple A",
+        "AAA"
+      ],
+      "company_website": "https://www.triple-a.io/",
+      "company_summary": "AMBIGUOUS NAME: exact-name match is Triple-A (Singapore payments/stablecoin), not AAA. Triple-A JD asks TypeScript/PostgreSQL/Docker/AWS - matches Sparsh's production stack. AAA interpretation checked separately (see notes).",
+      "role_title": "Technology – Software Engineer (Part-Time)",
+      "role_summary": "Junior or Mid-Senior sought; TS/JS or Go/Java, PostgreSQL/MySQL, Docker, AWS. PART-TIME - employment-type mismatch for a full-time seeker; flag for user decision.",
+      "job_url": "https://www.triple-a.io/open-position/technology-software-engineer",
+      "source_board": "Company careers (triple-a.io)",
+      "location": "Singapore (Hybrid) / Remote",
+      "compensation_raw": "Not published on JD",
+      "visa_sponsorship": "not_stated",
+      "status": "applied",
+      "status_history": [
+        {
+          "status": "applied",
+          "at": "2026-12-10",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'submitted'."
+        }
+      ],
+      "research_status": "found",
+      "prepared_at": "2026-12-10",
+      "applied_at": "2026-12-10",
+      "approved_by_user": true,
+      "approval_note": "Blanket approval 2026-12-10 ('apply to all companies'); resume built from base.docx clone (36 paras, 12 hyperlinks, sectPr preserved) + value-first cover letter same day.",
+      "resume_path": "applications/resumes/triple-a-software-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/triple-a.md",
+      "form_answers": {
+        "full_name": "Sparsh Jain",
+        "email": "sparshj2003@gmail.com",
+        "linkedin": "https://linkedin.com/in/sparsh-jain2003",
+        "role_selected": "Technology - Software Engineer (Singapore) Hybrid / Remote",
+        "resume_uploaded": "applications/resumes/triple-a-software-engineer.pdf (PDF conversion copy of the R9 DOCX resume; form accepts PDF/image only)",
+        "email_recorded_as_response_email": true
+      },
+      "value_proposition": "JD asks TypeScript, PostgreSQL, Docker, AWS for stablecoin payments — exact production stack shipped at Medicoed; ElevIQ agent from blank repo.",
+      "open_roles": [
+        {
+          "title": "Technology – Software Engineer (Part-Time)",
+          "url": "https://www.triple-a.io/open-position/technology-software-engineer",
+          "location": "Singapore (Hybrid) / Remote",
+          "remote": true,
+          "compensation_raw": "Not published on JD",
+          "posted_at": null,
+          "fit_notes": "Junior or Mid-Senior sought; TS/JS or Go/Java, PostgreSQL/MySQL, Docker, AWS. PART-TIME - employment-type mismatch for a full-time seeker; flag for user decision.",
+          "entity_note": "Triple-A (triple-a.io), Singapore-incorporated global payment institution licensed in US/EU/Singapore. Source: https://www.triple-a.io/about-us"
+        }
+      ],
+      "leads": [
+        {
+          "id": "triple-a-eric-barbier",
+          "name": "Eric Barbier",
+          "title": "CEO (founder per company newsroom)",
+          "profile_url": "https://sg.linkedin.com/in/ericbarbier",
+          "source_url": "https://www.triple-a.io/newsroom/triplea-the-first-digital-currency-payment-company-to-be-licenced-by-mas",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "CEO named in official JD",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Eric, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I would welcome a brief conversation about whether my background could help with Technology – Software Engineer (Part-Time), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Eric, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Triple A and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "triple-a-sherwin-daganato",
+          "name": "Sherwin Daganato",
+          "title": "Head of Cybersecurity and Cloud Infrastructure",
+          "profile_url": "https://sg.linkedin.com/in/sherwind",
+          "source_url": "https://www.triple-a.io/careers",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "Named with title on official careers page",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Sherwin, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I would welcome a brief conversation about whether my background could help with Technology – Software Engineer (Part-Time), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Sherwin, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Triple A and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "triple-a-software-engineer-demo-1",
+          "gap": "Junior or Mid-Senior sought; TS/JS or Go/Java, PostgreSQL/MySQL, Docker, AWS. PART-TIME - employment-type mismatch for a full-time seeker; flag for user decision.",
+          "evidence_url": "https://www.triple-a.io/open-position/technology-software-engineer",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "SUBMITTED 2026-12-10 via Triple-A Google Form under blanket approval ('apply to all companies'). Confirmation: 'Thank you for your submission! Your response has been recorded successfully.' Role is Part-Time per JD (flagged in shortlist notes). DOCX resume of record: applications/resumes/triple-a-software-engineer.docx; PDF uploaded generated from its text via Typst conversion because form rejects DOCX.",
+      "next_action": "Await Triple-A response",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://www.triple-a.io/open-position/technology-software-engineer"
+      }
+    },
+    {
+      "id": "iron-mountain-software-engineer-slovakia",
+      "entry_type": "role",
+      "company": "Iron Mountain",
+      "company_aliases": [],
+      "company_website": "https://www.ironmountain.com/",
+      "company_summary": "Information management/data-center co. Document/RAG document-intelligence angle matches Medicoed 100+ page PDF RAG.",
+      "role_title": "Software Engineer (J0108828)",
+      "role_summary": "Closest level match (bachelor's or 2 yrs experience in lieu); scope is Slovakia-based remote - residency eligibility for India-based candidate to verify before pursuing.",
+      "job_url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/svk--bratislava--na-pntoch-18/software-engineer_j0108828",
+      "source_board": "Workday",
+      "location": "Slovakia, remote",
+      "compensation_raw": "27,600–31,200 EUR as written on JD",
+      "visa_sponsorship": "not_stated",
+      "status": "in_preparation",
+      "status_history": [
+        {
+          "status": "in_preparation",
+          "at": "2026-12-10",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'in_preparation'."
+        }
+      ],
+      "research_status": "found",
+      "prepared_at": "2026-12-10",
+      "applied_at": null,
+      "approved_by_user": true,
+      "approval_note": "Blanket approval 2026-12-10 ('apply to all companies'); resume built from base.docx clone (36 paras, 12 hyperlinks, sectPr preserved) + value-first cover letter same day.",
+      "resume_path": "applications/resumes/iron-mountain-software-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/iron-mountain.md",
+      "form_answers": {
+        "workday_account": "Created via 'Sign in with Google' (sparshj2003@gmail.com) 2026-12-10 under blanket approval — no password invented/stored",
+        "resume_autofilled": "applications/resumes/iron-mountain-software-engineer.docx uploaded, parsed name/country India/phone correctly",
+        "how_did_you_hear": "Ironmountain.jobs (selection did not persist on Save — Workday error still lists it required)",
+        "worked_with_us_before": "No",
+        "city": "New Delhi",
+        "phone_device_type": "Mobile",
+        "BLOCKER": "Address Line 1 and Postal Code required by Workday and NOT in repo — not invented. Save and Continue errors: How Did You Hear About Us?, Address Line 1, Postal Code."
+      },
+      "value_proposition": "Document-intelligence: Medicoed RAG over 100+ page clinical PDFs with semantic scoring maps to Iron Mountain information-management core.",
+      "open_roles": [
+        {
+          "title": "Software Engineer (J0108828)",
+          "url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/svk--bratislava--na-pntoch-18/software-engineer_j0108828",
+          "location": "Slovakia, remote",
+          "remote": true,
+          "compensation_raw": "27,600–31,200 EUR as written on JD",
+          "posted_at": "30+ days ago at scrape (2026-12-10)",
+          "fit_notes": "Closest level match (bachelor's or 2 yrs experience in lieu); scope is Slovakia-based remote - residency eligibility for India-based candidate to verify before pursuing.",
+          "entity_note": "Iron Mountain Incorporated. Source: https://www.ironmountain.com/about-us/leadership"
+        }
+      ],
+      "leads": [
+        {
+          "id": "iron-mountain-suman-u-k",
+          "name": "Suman U K",
+          "title": "Manager, Talent Acquisition, Bengaluru, India",
+          "profile_url": "https://in.linkedin.com/in/suman-u-k",
+          "source_url": "https://in.linkedin.com/in/suman-u-k",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "LinkedIn snippet, Talent Acquisition Manager India",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Suman, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I would welcome a brief conversation about whether my background could help with Software Engineer (J0108828), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Suman, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Iron Mountain and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "iron-mountain-josh-langley",
+          "name": "Josh Langley",
+          "title": "SVP & Global CIO",
+          "profile_url": "https://www.linkedin.com/in/jlangley",
+          "source_url": "https://www.linkedin.com/in/jlangley",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "LinkedIn snippet: SVP & Global CIO, Enterprise IT 60+ countries",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Josh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I would welcome a brief conversation about whether my background could help with Software Engineer (J0108828), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Josh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Iron Mountain and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "iron-mountain-software-engineer-slovakia-demo-1",
+          "gap": "Closest level match (bachelor's or 2 yrs experience in lieu); scope is Slovakia-based remote - residency eligibility for India-based candidate to verify before pursuing.",
+          "evidence_url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/svk--bratislava--na-pntoch-18/software-engineer_j0108828",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "BLOCKED (not submitted): Workday step 2 'My Information' cannot pass without user's street address + postal code, which are nowhere in the repo (only city New Delhi, India is recorded). Draft exists in candidate Workday account. Supply exact Address Line 1 + Postal Code to complete steps 3-5 and submit.",
+      "next_action": "User to provide Address Line 1 + Postal Code (and confirm City); then finish Workday steps and submit under blanket approval",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://ironmountain.wd5.myworkdayjobs.com/en-GB/iron-mountain-jobs/job/svk--bratislava--na-pntoch-18/software-engineer_j0108828"
+      }
+    },
+    {
+      "id": "hulu-disney-software-engineer-ii",
+      "entry_type": "role",
+      "company": "Hulu (Disney)",
+      "company_aliases": [
+        "Hulu"
+      ],
+      "company_website": "https://www.hulu.com/",
+      "company_summary": "Disney streaming brand. SWE II Content Platforms is closest fit of Batch A but Remote-US only + 3yr AWS minimum (double candidate's total experience). Stretch lead only.",
+      "role_title": "Software Engineer II, Content Platforms & Operations",
+      "role_summary": "STRETCH: bachelor's + Node/Express/REST/GraphQL/Postgres/Kafka; minimum 3 years cloud AWS. US-remote scope excludes India-based candidate. Hulu is a brand served by org, not Hulu product team.",
+      "job_url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179958352",
+      "source_board": "Disney Careers",
+      "location": "Remote-US",
+      "compensation_raw": "$119,200–$159,800 (Glendale) / $124,900–$167,400 (Seattle/NY)",
+      "visa_sponsorship": "not_stated",
+      "status": "in_preparation",
+      "status_history": [
+        {
+          "status": "in_preparation",
+          "at": "2026-12-10",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'in_preparation'."
+        }
+      ],
+      "research_status": "found_stretch_only",
+      "prepared_at": "2026-12-10",
+      "applied_at": null,
+      "approved_by_user": true,
+      "approval_note": "Blanket approval 2026-12-10 ('apply to all companies'); resume built from base.docx clone (36 paras, 12 hyperlinks, sectPr preserved) + value-first cover letter same day.",
+      "resume_path": "applications/resumes/hulu-disney-software-engineer-ii.docx",
+      "cover_letter_path": "applications/cover-letters/hulu-disney.md",
+      "form_answers": {
+        "resume_uploaded": "applications/resumes/hulu-disney-software-engineer-ii.docx (Phenom Upload Resume, DOCX accepted)",
+        "country_region": "India",
+        "given_name": "Sparsh",
+        "family_name": "Jain",
+        "city": "New Delhi",
+        "email": "sparshj2003@gmail.com",
+        "country_code": "+91",
+        "phone": "9717791297",
+        "how_did_you_hear": "Search Engine / Internet",
+        "ever_employed_by_disney": "I am NOT a current or former employee",
+        "consent_checkbox": "checked (required application consent); SMS/WhatsApp opt-ins left unchecked",
+        "BLOCKER": "Validation on Next: 'Address Line 1 - This field is required', 'Postal Code - This field is required'. Neither is in the repo; not invented. State is optional for India."
+      },
+      "value_proposition": "JD core stack Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — shipped stack at Medicoed/Cognitive Sprints.",
+      "open_roles": [
+        {
+          "title": "Software Engineer II — Content Platforms & Operations (Disney Entertainment & Sports)",
+          "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179958352",
+          "location": "Remote-US (Glendale CA / New York NY / Seattle WA listings; no assigned workspace)",
+          "remote": true,
+          "compensation_raw": "$119,200–$159,800 (Glendale) / $124,900–$167,400 (Seattle/NY)",
+          "posted_at": "2026-12-04",
+          "fit_notes": "STRETCH: bachelor's + Node/Express/REST/GraphQL/Postgres/Kafka; minimum 3 years cloud AWS. US-remote scope excludes India-based candidate. Hulu is a brand served by org, not Hulu product team.",
+          "entity_note": "Hiring entity Disney Entertainment & Sports LLC, Disney Entertainment and ESPN Product & Technology."
+        },
+        {
+          "title": "Product Software Engineer II — Bengaluru, India (not counted as remote)",
+          "url": "https://www.disneycareers.com/en/job/bengaluru/product-software-engineer-ii/391/104413015456",
+          "location": "Bengaluru, India (Disney (India) Pvt Ltd; no remote designation in header)",
+          "remote": false,
+          "compensation_raw": "Not researched in JD header scrape",
+          "posted_at": "2026-12-10",
+          "fit_notes": "Location-based listing, no remote designation — excluded by remote-only filter as posted; worth watching if remote/hybrid-India confirmed on JD page."
+        }
+      ],
+      "leads": [
+        {
+          "id": "hulu-joe-lupone",
+          "name": "Joe Lupone",
+          "title": "Lead Tech Recruiter, Disney Streaming (Disney+ | Hulu)",
+          "profile_url": "https://www.linkedin.com/in/josephlupone",
+          "source_url": "https://www.linkedin.com/in/josephlupone",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "LinkedIn headline: hires for Disney Streaming/Hulu Engineering",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Joe, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I would welcome a brief conversation about whether my background could help with Software Engineer II, Content Platforms & Operations, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Joe, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Hulu and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "hulu-kathleen-kiss",
+          "name": "Kathleen Kiss",
+          "title": "Talent Acquisition Executive, Hulu & Disney+",
+          "profile_url": "https://www.linkedin.com/in/kathleenkiss",
+          "source_url": "https://www.linkedin.com/in/kathleenkiss",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "LinkedIn headline",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Kathleen, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I would welcome a brief conversation about whether my background could help with Software Engineer II, Content Platforms & Operations, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Kathleen, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Hulu and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "hulu-disney-software-engineer-ii-demo-1",
+          "gap": "STRETCH: bachelor's + Node/Express/REST/GraphQL/Postgres/Kafka; minimum 3 years cloud AWS. US-remote scope excludes India-based candidate. Hulu is a brand served by org, not Hulu product team.",
+          "evidence_url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179958352",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "BLOCKED (not submitted): Disney Phenom form step 'My Information' filled truthfully (country India etc.) and Next attempted 2026-12-10; only Address Line 1 + Postal Code missing. Supply exact street address + postal code to continue (experience/questions/review steps remain).",
+      "next_action": "User to provide Address Line 1 + Postal Code; then finish and submit under blanket approval",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://join.disneycareers.com/global/en/apply?jobSeqNo=TWNTWDUS10164767EXTERNALENGLOBAL"
+      }
+    },
+    {
+      "id": "allstate-applied-ml-engineer-consultant-ii",
+      "entry_type": "role",
+      "company": "Allstate",
+      "company_aliases": [
+        "AllState"
+      ],
+      "company_website": "https://www.allstatecorporation.com/",
+      "company_summary": "Remote US GenAI roles exist but require 3+ yrs Java-heavy stack (stretch, ~1.5 yrs above candidate). Recorded as stretch leads.",
+      "role_title": "Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis (R37524)",
+      "role_summary": "STRETCH: 3+ years, Java 17+/Spring Boot + Python GenAI production. Early Career Professional. Not a clean 1.5-yr fit.",
+      "job_url": "https://www.allstate.jobs/job/24303277/applied-machine-learning-engineer-consultant-ii-software-engineering-emphasis/",
+      "source_board": "Allstate Jobs",
+      "location": "Fully Remote, United States (live in country specified)",
+      "compensation_raw": "Not published on official JD as scraped",
+      "visa_sponsorship": "not_stated",
+      "status": "in_preparation",
+      "status_history": [
+        {
+          "status": "in_preparation",
+          "at": "2026-12-10",
+          "note": "Migrated 2026-12-11 into the role-centric applications/applications.json (R18); previous status was 'in_preparation'."
+        }
+      ],
+      "research_status": "found_stretch_only",
+      "prepared_at": "2026-12-10",
+      "applied_at": null,
+      "approved_by_user": true,
+      "approval_note": "Blanket approval 2026-12-10 ('apply to all companies'); resume built from base.docx clone (36 paras, 12 hyperlinks, sectPr preserved) + value-first cover letter same day.",
+      "resume_path": "applications/resumes/allstate-applied-ml-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/allstate.md",
+      "form_answers": {
+        "findings": "Allstate Workday tenant: Apply -> Autofill with Resume -> Step 1 Create Account/Sign In with Email Address + Password + Verify (password rules listed). NO Google/LinkedIn SSO option on this tenant (unlike Iron Mountain). Cookies declined.",
+        "BLOCKER_ACCOUNT": "Creating a password account for the user would require inventing/sharing a password in tool calls and would lock the user out — not done.",
+        "BLOCKER_DATA": "Downstream Workday 'My Information' step would also require Address Line 1 + Postal Code (same blocker as Iron Mountain/Disney), not in repo."
+      },
+      "value_proposition": "Deploying GenAI/ML to production in Python — shipped production GenAI/RAG at Medicoed, AI tool-calling agent at Cognitive Sprints.",
+      "open_roles": [
+        {
+          "title": "Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis (R37524)",
+          "url": "https://www.allstate.jobs/job/24303277/applied-machine-learning-engineer-consultant-ii-software-engineering-emphasis/",
+          "location": "Fully Remote, United States (live in country specified)",
+          "remote": true,
+          "compensation_raw": "Not published on official JD as scraped",
+          "posted_at": "2026-12-09",
+          "fit_notes": "STRETCH: 3+ years, Java 17+/Spring Boot + Python GenAI production. Early Career Professional. Not a clean 1.5-yr fit.",
+          "entity_note": "The Allstate Corporation, HQ Northbrook, Illinois."
+        },
+        {
+          "title": "Software Engineer Senior Consultant, AI – Remote (R37166)",
+          "url": "https://www.allstate.jobs/job/24231071/software-engineer-senior-consultant-ai-remote/",
+          "location": "Fully Remote, United States",
+          "remote": true,
+          "compensation_raw": "Not published on official JD",
+          "posted_at": "2026-12-09",
+          "fit_notes": "Senior title, 3+ yrs — not level fit. Recorded for completeness."
+        }
+      ],
+      "leads": [
+        {
+          "id": "allstate-zulfi-jeevanjee",
+          "name": "Zulfi Jeevanjee",
+          "title": "EVP & Chief Information Officer, Allstate Technology Solutions",
+          "profile_url": "https://www.allstatecorporation.com/about/leadership/zulfi-jeevanjee.aspx",
+          "source_url": "https://www.allstatecorporation.com/about/leadership/zulfi-jeevanjee.aspx",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Official leadership page (no LinkedIn URL verified)",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Zulfi, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I would welcome a brief conversation about whether my background could help with Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis (R37524), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Zulfi, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Allstate and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "allstate-chris-franzen",
+          "name": "Chris Franzen",
+          "title": "Talent Acquisition Manager, Allstate",
+          "profile_url": "https://www.linkedin.com/in/chris-franzen-9202164",
+          "source_url": "https://www.linkedin.com/in/chris-franzen-9202164",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "LinkedIn snippet",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I would welcome a brief conversation about whether my background could help with Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis (R37524), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Allstate and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "allstate-applied-ml-engineer-consultant-ii-demo-1",
+          "gap": "STRETCH: 3+ years, Java 17+/Spring Boot + Python GenAI production. Early Career Professional. Not a clean 1.5-yr fit.",
+          "evidence_url": "https://www.allstate.jobs/job/24303277/applied-machine-learning-engineer-consultant-ii-software-engineering-emphasis/",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "BLOCKED (not submitted): Allstate Workday requires creating an email/password candidate account (no SSO). Agent will not invent/store a user password. User can create the Allstate Workday account themselves (page left open at Create Account, tab 9), supply/confirm address+postal, then agent can continue steps 2-7 under blanket approval — or user completes it directly.",
+      "next_action": "User: create Allstate Workday account with own password + provide Address Line 1/Postal Code; agent then resumes application",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---GA-Remote/Applied-Machine-Learning-Engineer-Consultant-II---Software-Engineering-Emphasis_R37524-1/apply"
+      }
+    },
+    {
+      "id": "seon-research",
+      "entry_type": "research_only",
+      "company": "Seon",
+      "company_aliases": [],
+      "company_website": "https://seon.io",
+      "company_summary": "Real-time fraud prevention/AML platform. Nearest role SWE (AML) matches TS/Node/NestJS/Postgres stack but Hungary-based + 3yr gate. No fitting remote role.",
+      "role_title": null,
+      "role_summary": "Fails remote-scope + level: Hungary position, at least 3 years required. Live board 13 positions https://jobs.ashbyhq.com/seon — Remote engineering roles are Senior AI/ML AML (5+ yrs) and Senior Security (UK-Remote).",
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
+        }
+      ],
+      "research_status": "no_fitting_role",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only).",
+      "open_roles": [
+        {
+          "title": "Software Engineer (AML Team) — nearest miss, NOT fitting",
+          "url": "https://jobs.ashbyhq.com/seon/d269d5d6-621e-4ed6-b794-a8968fc8772b",
+          "location": "Hungary (Budapest Hybrid / remote-or-hybrid flexibility in Hungary)",
+          "remote": false,
+          "compensation_raw": "HUF 18M–24.5M (board listing)",
+          "posted_at": null,
+          "fit_notes": "Fails remote-scope + level: Hungary position, at least 3 years required. Live board 13 positions https://jobs.ashbyhq.com/seon — Remote engineering roles are Senior AI/ML AML (5+ yrs) and Senior Security (UK-Remote).",
+          "entity_note": "SEON Technologies, HQ Austin TX, offices London/Budapest/Jakarta/Singapore."
+        }
+      ],
+      "leads": [
+        {
+          "id": "seon-courtney-popelka",
+          "name": "Courtney Popelka",
+          "title": "Head of Global Talent Acquisition, SEON",
+          "profile_url": "https://www.linkedin.com/in/courtneypopelka",
+          "source_url": "https://www.linkedin.com/in/courtneypopelka",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "LinkedIn headline 10 Dec 2026",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Courtney, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I would welcome a brief conversation about whether my background could help with Seon, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Courtney, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Seon and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "seon-tamas-kadar",
+          "name": "Tamás Kádár",
+          "title": "Co-founder & CEO, SEON",
+          "profile_url": "https://seon.io/about-us/",
+          "source_url": "https://seon.io/about-us/",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Official About page names co-founders, Kádár CEO",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Tamás, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I would welcome a brief conversation about whether my background could help with Seon, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Tamás, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Seon and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "seon-research-demo-1",
+          "gap": "Fails remote-scope + level: Hungary position, at least 3 years required. Live board 13 positions https://jobs.ashbyhq.com/seon — Remote engineering roles are Senior AI/ML AML (5+ yrs) and Senior Security (UK-Remote).",
+          "evidence_url": "https://jobs.ashbyhq.com/seon/d269d5d6-621e-4ed6-b794-a8968fc8772b",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "HQ Austin per structured info/JD; major offices London, Budapest, Jakarta.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://jobs.ashbyhq.com/seon/d269d5d6-621e-4ed6-b794-a8968fc8772b"
+      }
+    },
+    {
+      "id": "airmethod-research",
+      "entry_type": "research_only",
+      "company": "AirMethod",
+      "company_aliases": [
+        "Air Methods",
+        "AirMethod"
+      ],
+      "company_website": "https://www.airmethods.com",
+      "company_summary": "Emergency air medical transport. No remote SWE role at any level found; only software-adjacent req is Senior AI Data Solutions Engineer explicitly non-remote Denver + 8yrs.",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_remote_role_found); no application submitted."
+        }
+      ],
+      "research_status": "no_remote_role_found",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote).",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "airmethod-britt-conley",
+          "name": "Britt Conley",
+          "title": "Head of Talent Acquisition, Air Methods",
+          "profile_url": "https://www.linkedin.com/in/brittconley",
+          "source_url": "https://www.linkedin.com/in/brittconley",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "LinkedIn headline",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Britt, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I would welcome a brief conversation about whether my background could help with AirMethod, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Britt, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to AirMethod and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "airmethod-desiree-clark",
+          "name": "Desiree Clark",
+          "title": "Talent Acquisition Manager, Air Methods",
+          "profile_url": "https://www.linkedin.com/in/desiree-clark-b9b424173",
+          "source_url": "https://www.linkedin.com/in/desiree-clark-b9b424173",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "LinkedIn profile statement",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Desiree, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I would welcome a brief conversation about whether my background could help with AirMethod, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Desiree, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to AirMethod and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "airmethod-research-demo-1",
+          "gap": "Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote).",
+          "evidence_url": "https://www.airmethods.com",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "HQ 5500 South Quebec St Ste 300, Greenwood Village CO. ATS iCIMS https://careers-airmethods.icims.com/ . Senior AI Data Solutions Engineer ID 2026-11432: 'Remote: No... must live in Denver CO', 8+ yrs, Snowflake expert - fails all filters. User listed AirMethod + Air Methods; treated as one entity (Air Methods Corporation).",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://www.airmethods.com"
+      }
+    },
+    {
+      "id": "air-methods-research",
+      "entry_type": "research_only",
+      "company": "Air Methods",
+      "company_aliases": [
+        "AirMethod"
+      ],
+      "company_website": null,
+      "company_summary": "See AirMethod entry — probable duplicate",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: duplicate_merged_into_airmethod); no application submitted."
+        }
+      ],
+      "research_status": "duplicate_merged_into_airmethod",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": null,
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [
+        "airmethod-britt-conley",
+        "airmethod-desiree-clark"
+      ],
+      "demo_project_ideas": [],
+      "notes": "Duplicate entry merged into AirMethod (Air Methods Corporation) on 2026-12-10 after entity verification. Keep this stub for traceability to user's original list.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": null
+      }
+    },
+    {
+      "id": "lario-research",
+      "entry_type": "research_only",
+      "company": "Lario",
+      "company_aliases": [
+        "Liatrio (presumed intended)"
+      ],
+      "company_website": "https://www.liatrio.ai",
+      "company_summary": "SPELLING UNVERIFIED: no remote-tech employer named Lario found (Lario Oil & Gas, Lario Therapeutics, Lario Industry Italy are not remote SWE employers). Presumed intended: Liatrio, remote-first DevOps/AI consultancy - but all openings senior+ (5+ yrs, US/Canada auth). Confirm spelling from source video before outreach.",
+      "role_title": null,
+      "role_summary": "5+ years required. Careers page lists 5 openings all senior-plus: Lead/Principal FDE, Principal Architect, Senior FDE, Principal Delivery Consultant https://www.liatrio.ai/careers",
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified_presumed_liatrio); no application submitted."
+        }
+      ],
+      "research_status": "entity_unverified_presumed_liatrio",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged).",
+      "open_roles": [
+        {
+          "title": "Senior Forward Deployed Engineer — Liatrio (lowest-seniority example, NOT fitting)",
+          "url": "https://jobs.lever.co/liatrio/dabbe592-d22e-49ef-91a9-b775a3296fdd",
+          "location": "Remote-first (US/Canada work authorization without sponsorship; 25% travel)",
+          "remote": true,
+          "compensation_raw": "$120,000–$170,000 base",
+          "posted_at": null,
+          "fit_notes": "5+ years required. Careers page lists 5 openings all senior-plus: Lead/Principal FDE, Principal Architect, Senior FDE, Principal Delivery Consultant https://www.liatrio.ai/careers",
+          "entity_note": "Liatrio presumed; HQ Austin TX per LinkedIn, site states remote-first, no HQ on About - medium confidence."
+        }
+      ],
+      "leads": [
+        {
+          "id": "lario-molly-hughes",
+          "name": "Molly Hughes",
+          "title": "Senior Recruiter, Liatrio",
+          "profile_url": "https://www.linkedin.com/in/molly-hughes-2643b92a",
+          "source_url": "https://www.linkedin.com/in/molly-hughes-2643b92a",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "LinkedIn profile timeline Feb 2025-present; headline 'Talent Acquisition Lead' refers to prior role",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Molly, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with Lario, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Molly, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Lario and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "lario-tim-short",
+          "name": "Tim Short",
+          "title": "Principal, Liatrio",
+          "profile_url": "https://www.linkedin.com/in/timothy-short",
+          "source_url": "https://www.linkedin.com/in/timothy-short",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "LinkedIn headline",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Tim, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with Lario, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Tim, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Lario and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "lario-research-demo-1",
+          "gap": "5+ years required. Careers page lists 5 openings all senior-plus: Lead/Principal FDE, Principal Architect, Senior FDE, Principal Delivery Consultant https://www.liatrio.ai/careers",
+          "evidence_url": "https://jobs.lever.co/liatrio/dabbe592-d22e-49ef-91a9-b775a3296fdd",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "EXACT strings 'Lario'/'Onalyt' appear in a Facebook remote-jobs video listing this company set (https://www.facebook.com/61595302391623/videos/these-are-companies-used-to-be-applying-to-right-now-before-this-month-end-so-do/1828802381660808/) — likely creator spelling errors. Confirm intended names before any outreach.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://jobs.lever.co/liatrio/dabbe592-d22e-49ef-91a9-b775a3296fdd"
+      }
+    },
+    {
+      "id": "onalyt-research",
+      "entry_type": "research_only",
+      "company": "Onalyt",
+      "company_aliases": [
+        "Oneleet (presumed candidate A)",
+        "Onalytica (candidate B)"
+      ],
+      "company_website": "https://www.oneleet.com",
+      "company_summary": "SPELLING UNVERIFIED: no company exists under exact name Onalyt. Candidate A Oneleet (YC S22 security/compliance): one title-fit role but 5+ yrs gate. Candidate B Onalytica (influencer SaaS, now Spotlight): no openings found. Confirm intent before outreach.",
+      "role_title": null,
+      "role_summary": "5+ years full-stack Go/JavaScript required — excludes 1.5yr candidate regardless of global-hiring language. Board: https://jobs.ashbyhq.com/oneleet (10 positions)",
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified_presumed_oneleet); no application submitted."
+        }
+      ],
+      "research_status": "entity_unverified_presumed_oneleet",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged.",
+      "open_roles": [
+        {
+          "title": "Fullstack Engineer, AI Implementation — Oneleet (title-fit, seniority fails)",
+          "url": "https://jobs.ashbyhq.com/oneleet/e178bb4b-b402-4630-aaba-89a3c2841518",
+          "location": "Board: US/EU – Remote; JD text: hire globally where legally engageable directly/EOR (internally inconsistent)",
+          "remote": true,
+          "compensation_raw": "$110K–$180K (US baseline)",
+          "posted_at": null,
+          "fit_notes": "5+ years full-stack Go/JavaScript required — excludes 1.5yr candidate regardless of global-hiring language. Board: https://jobs.ashbyhq.com/oneleet (10 positions)",
+          "entity_note": "Oneleet presumed candidate; HQ Amsterdam per profiles (medium confidence); SOC2/ISO/HIPAA/GDPR/PCI platform."
+        }
+      ],
+      "leads": [
+        {
+          "id": "onalyt-bryan-onel",
+          "name": "Bryan Onel",
+          "title": "Co-founder & CEO, Oneleet",
+          "profile_url": "https://www.linkedin.com/in/bryan-onel",
+          "source_url": "https://www.oneleet.com/press",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Official press page founder bio + LinkedIn",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Bryan, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I would welcome a brief conversation about whether my background could help with Onalyt, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Bryan, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Onalyt and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "onalyt-erik-vogelzang",
+          "name": "Erik Vogelzang",
+          "title": "Co-founder, Oneleet",
+          "profile_url": "https://www.linkedin.com/in/erikvogelzang-",
+          "source_url": "https://www.oneleet.com/press",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Same official press page",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Erik, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I would welcome a brief conversation about whether my background could help with Onalyt, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Erik, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Onalyt and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "onalyt-research-demo-1",
+          "gap": "5+ years full-stack Go/JavaScript required — excludes 1.5yr candidate regardless of global-hiring language. Board: https://jobs.ashbyhq.com/oneleet (10 positions)",
+          "evidence_url": "https://jobs.ashbyhq.com/oneleet/e178bb4b-b402-4630-aaba-89a3c2841518",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Candidate B Onalytica https://www.onalytica.com now part of Spotlight; site-scoped careers search no results, contacts not found. Confirm which was meant.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://jobs.ashbyhq.com/oneleet/e178bb4b-b402-4630-aaba-89a3c2841518"
+      }
+    },
+    {
+      "id": "a-place-for-mom-research",
+      "entry_type": "research_only",
+      "company": "A Place for Mom",
+      "company_aliases": [
+        "A place for Mom"
+      ],
+      "company_website": "https://www.aplaceformom.com",
+      "company_summary": "Senior-living referral platform. Stack overlap real (TS/React/Next/Node/Postgres, LLM features) but Technology slate senior-only (6+ and 10+ yrs, Remote-US). No fitting role.",
+      "role_title": null,
+      "role_summary": "Requires 6+ years full-stack TypeScript - over-level.",
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
+        }
+      ],
+      "research_status": "no_fitting_role",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged).",
+      "open_roles": [
+        {
+          "title": "Senior Software Engineer – Lead Platform",
+          "url": "https://jobs.ashbyhq.com/a-place-for-mom/ee4c0ce4-ceb6-4d38-a1d5-0dda8a737d2a",
+          "location": "Remote-US",
+          "remote": true,
+          "compensation_raw": "$160K–$190K",
+          "posted_at": null,
+          "fit_notes": "Requires 6+ years full-stack TypeScript - over-level."
+        },
+        {
+          "title": "Staff Software Engineer – Web",
+          "url": "https://jobs.ashbyhq.com/a-place-for-mom/4736499b-b6e3-46ad-9b9f-e812be4ecbbf",
+          "location": "Remote-US",
+          "remote": true,
+          "compensation_raw": "$170K–$210K",
+          "posted_at": null,
+          "fit_notes": "Requires 10+ years - over-level."
+        }
+      ],
+      "leads": [
+        {
+          "id": "a-place-for-mom-jason-conley",
+          "name": "Jason Conley",
+          "title": "Chief Technology Officer, A Place for Mom",
+          "profile_url": "https://www.aplaceformom.com/about/leadership",
+          "source_url": "https://www.aplaceformom.com/about/leadership",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Official Executive Leadership page (no LinkedIn URL verified)",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Jason, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with A Place for Mom, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Jason, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to A Place for Mom and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "a-place-for-mom-emee-kovesdi",
+          "name": "Emee Kovesdi",
+          "title": "Head of Talent Acquisition, A Place for Mom",
+          "profile_url": "https://www.linkedin.com/in/emeekovesdi",
+          "source_url": "https://www.linkedin.com/in/emeekovesdi",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "LinkedIn headline + own post announcing Head of TA role",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Emee, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with A Place for Mom, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Emee, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to A Place for Mom and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "a-place-for-mom-research-demo-1",
+          "gap": "Requires 6+ years full-stack TypeScript - over-level.",
+          "evidence_url": "https://jobs.ashbyhq.com/a-place-for-mom/ee4c0ce4-ceb6-4d38-a1d5-0dda8a737d2a",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "HQ 530 Fifth Avenue, New York NY 10036. Board 34 positions, Technology=4, all senior+ per Ashby https://jobs.ashbyhq.com/a-place-for-mom . Senior Director Eng Web Platform NY $240-245K not remote.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://jobs.ashbyhq.com/a-place-for-mom/ee4c0ce4-ceb6-4d38-a1d5-0dda8a737d2a"
+      }
+    },
+    {
+      "id": "woolpert-research",
+      "entry_type": "research_only",
+      "company": "Woolpert",
+      "company_aliases": [],
+      "company_website": "https://woolpert.com/",
+      "company_summary": "Geospatial/AI consulting; CSIS JD calls Python/Node AI delivery like Medicoed/ElevIQ pattern, but role is 8+ yrs (over-level).",
+      "role_title": null,
+      "role_summary": "NOT a level fit: 8+ years customer-facing consulting + Gemini/GCP Vertex AI required. Recorded for leads/outreach only, not application-ready.",
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: found_no_fitting_role); no application submitted."
+        }
+      ],
+      "research_status": "found_no_fitting_role",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged).",
+      "open_roles": [
+        {
+          "title": "AI/ML Engineer (Cloud AI/ML Delivery Engineer, CSIS)",
+          "url": "https://job-boards.greenhouse.io/woolpert/jobs/4433596009",
+          "location": "Remote – United States",
+          "remote": true,
+          "compensation_raw": "$118,200–$147,800",
+          "posted_at": null,
+          "fit_notes": "NOT a level fit: 8+ years customer-facing consulting + Gemini/GCP Vertex AI required. Recorded for leads/outreach only, not application-ready.",
+          "entity_note": "Woolpert, Inc. Sources: https://woolpert.com/ ; https://woolpert.com/news/woolpert-appoints-neil-churman-as-chief-executive-officer/"
+        }
+      ],
+      "leads": [
+        {
+          "id": "woolpert-neil-churman",
+          "name": "Neil Churman",
+          "title": "President & CEO",
+          "profile_url": "https://www.linkedin.com/in/neilchurman",
+          "source_url": "https://woolpert.com/news/woolpert-appoints-neil-churman-as-chief-executive-officer/",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "CEO appointment news + LinkedIn",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Neil, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I would welcome a brief conversation about whether my background could help with Woolpert, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Neil, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Woolpert and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "woolpert-chris-stoffran",
+          "name": "Chris Stoffran",
+          "title": "Talent Acquisition Manager",
+          "profile_url": "https://www.linkedin.com/in/chris-stoffran-ab293812a",
+          "source_url": "https://www.linkedin.com/in/chris-stoffran-ab293812a",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "LinkedIn snippet",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I would welcome a brief conversation about whether my background could help with Woolpert, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Woolpert and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "woolpert-research-demo-1",
+          "gap": "NOT a level fit: 8+ years customer-facing consulting + Gemini/GCP Vertex AI required. Recorded for leads/outreach only, not application-ready.",
+          "evidence_url": "https://job-boards.greenhouse.io/woolpert/jobs/4433596009",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Adjacent excluded: ERP Integration & Automation Engineer Bangalore (Dynamics 365, no Remote label); Senior SWE Pittsburgh hybrid. No junior remote SWE on live board.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://job-boards.greenhouse.io/woolpert/jobs/4433596009"
+      }
+    },
+    {
+      "id": "ecolocal-logistics-research",
+      "entry_type": "research_only",
+      "company": "Ecolocal Logistics",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "UNVERIFIED ENTITY: no company under this exact name found under variants searched. Do not outreach until user confirms correct spelling/entity.",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified); no application submitted."
+        }
+      ],
+      "research_status": "entity_unverified",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": null,
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Closest real entities (none confirmed intended): Ecological Logistics (South Africa, https://ecologicallogistics.co.za/), EcoLocal (Carshalton UK charity, https://www.ecolocal.org.uk/), Eco Logistics LLC (Beasley TX). No remote software roles for any.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": null
+      }
+    },
+    {
+      "id": "3m-research",
+      "entry_type": "research_only",
+      "company": "3M",
+      "company_aliases": [],
+      "company_website": "https://www.3m.com/",
+      "company_summary": "Bengaluru JDs list RAG/embeddings/agents stack matching Sparsh, but roles are on-site + senior (7-10 yrs). No remote fitting role found.",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_remote_fitting_role); no application submitted."
+        }
+      ],
+      "research_status": "no_remote_fitting_role",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior).",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "3m-priyanka-singh",
+          "name": "Priyanka Singh",
+          "title": "Talent Acquisition Leader, 3M Global Technology (per profile snippet)",
+          "profile_url": "https://in.linkedin.com/in/priyankasibm",
+          "source_url": "https://in.linkedin.com/in/priyankasibm",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "India TA leader snippet",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Priyanka, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I would welcome a brief conversation about whether my background could help with 3M, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Priyanka, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to 3M and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "3m-john-banovetz",
+          "name": "John Banovetz",
+          "title": "EVP/CTO per AIChE bio; LinkedIn snippet says Former CTO (currency uncertain)",
+          "profile_url": "https://www.linkedin.com/in/john-banovetz-5004666",
+          "source_url": "https://www.linkedin.com/in/john-banovetz-5004666",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "Tech leadership; title currency uncertain - verify before outreach",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi John, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I would welcome a brief conversation about whether my background could help with 3M, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi John, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to 3M and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "3m-research-demo-1",
+          "gap": "3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior).",
+          "evidence_url": "https://www.3m.com/",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior).",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Evidence: live IT category 18 jobs all On-site https://careers.3m.com/en/technology-jobs ; Lead SWE AI Full Stack Bengaluru needs 9+ yrs IT/7+ yrs full-stack https://careers.3m.com/en/job/bengaluru/lead-software-developer-ai-full-stack-developer/49341/103518695536",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://www.3m.com/"
+      }
+    },
+    {
+      "id": "infracloud-research",
+      "entry_type": "research_only",
+      "company": "Infracloud",
+      "company_aliases": [
+        "InfraCloud"
+      ],
+      "company_website": "https://www.improving.com/",
+      "company_summary": "InfraCloud (Pune workforce, founded 2016) acquired by Improving 15 Apr 2025; infracloud.io redirects to improving.com. AI/cloud modernization consulting. No remote ~1.5yr role verified.",
+      "role_title": null,
+      "role_summary": "Fails remote + level: 6+ years + Go required. Senior Golang K8s Pune/Bangalore Hybrid, AI Senior Houston, Senior/Staff Vancouver also non-fitting. Live board: https://www.improving.com/careers/open-positions/",
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
+        }
+      ],
+      "research_status": "no_fitting_role",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work.",
+      "open_roles": [
+        {
+          "title": "Full Stack Engineer — Pune, India (closest, NOT fitting)",
+          "url": "https://www.improving.com/careers/open-positions/details/?id=817fa4df-dde3-f111-84e8-6045bda7a05d",
+          "location": "Pune, India (no Remote label on JD)",
+          "remote": false,
+          "compensation_raw": "Not published",
+          "posted_at": null,
+          "fit_notes": "Fails remote + level: 6+ years + Go required. Senior Golang K8s Pune/Bangalore Hybrid, AI Senior Houston, Senior/Staff Vancouver also non-fitting. Live board: https://www.improving.com/careers/open-positions/",
+          "entity_note": "InfraCloud Technologies acquired by Improving; parent does enterprise AI/data/application/platform consulting. Sources: https://www.improving.com/thoughts/newsroom/infracloud-acquisition/ ; https://www.infracloud.io/"
+        }
+      ],
+      "leads": [
+        {
+          "id": "infracloud-vishal-biyani",
+          "name": "Vishal Biyani",
+          "title": "VP, Improving | Founder & CTO, InfraCloud",
+          "profile_url": "https://in.linkedin.com/in/vishalbiyani",
+          "source_url": "https://in.linkedin.com/in/vishalbiyani",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "LinkedIn + acquisition article titles",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Vishal, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I would welcome a brief conversation about whether my background could help with Infracloud, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Vishal, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Infracloud and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "infracloud-girish-shilamkar",
+          "name": "Girish Shilamkar",
+          "title": "President, Improving Pune / Founder & CEO, InfraCloud",
+          "profile_url": "https://www.improving.com/profile/girish-shilamkar/",
+          "source_url": "https://www.improving.com/careers/india/",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Improving careers India page + acquisition article",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Girish, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I would welcome a brief conversation about whether my background could help with Infracloud, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Girish, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Infracloud and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "infracloud-research-demo-1",
+          "gap": "Fails remote + level: 6+ years + Go required. Senior Golang K8s Pune/Bangalore Hybrid, AI Senior Houston, Senior/Staff Vancouver also non-fitting. Live board: https://www.improving.com/careers/open-positions/",
+          "evidence_url": "https://www.improving.com/careers/open-positions/details/?id=817fa4df-dde3-f111-84e8-6045bda7a05d",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Entity note: use Improving as current employer name; InfraCloud brand redirects.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://www.improving.com/careers/open-positions/details/?id=817fa4df-dde3-f111-84e8-6045bda7a05d"
+      }
+    },
+    {
+      "id": "hubspot-research",
+      "entry_type": "research_only",
+      "company": "HubSpot",
+      "company_aliases": [
+        "Hubspot"
+      ],
+      "company_website": "https://www.hubspot.com/",
+      "company_summary": "Customer platform incl. Breeze AI. All live remote Engineering roles are Principal level (Remote-USA/Ireland) - no ~1.5yr fit. Outreach angle is talent-community/early-talent routing, not applying to Principal roles.",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: no_fitting_role); no application submitted."
+        }
+      ],
+      "research_status": "no_fitting_role",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level.",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "hubspot-dharmesh-shah",
+          "name": "Dharmesh Shah",
+          "title": "Co-founder & CTO",
+          "profile_url": "https://www.linkedin.com/in/dharmesh",
+          "source_url": "https://www.linkedin.com/in/dharmesh",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Co-founder/CTO public profile",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Dharmesh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I would welcome a brief conversation about whether my background could help with HubSpot, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Dharmesh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to HubSpot and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "hubspot-angie-d-alli",
+          "name": "Angie D'Alli",
+          "title": "Technical Recruiter, Emerging Talent Acquisition (Intern/Co-Op SWE, US & Canada per profile)",
+          "profile_url": "https://www.linkedin.com/in/angiedalli",
+          "source_url": "https://www.linkedin.com/in/angiedalli",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "Early-talent remit but US/Canada scope",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Angie, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I would welcome a brief conversation about whether my background could help with HubSpot, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Angie, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to HubSpot and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "hubspot-research-demo-1",
+          "gap": "Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level.",
+          "evidence_url": "https://www.hubspot.com/",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Live board 51 jobs https://careers.hubspot.com/en/jobs/ ; Principal roles: Breeze USA https://careers.hubspot.com/en/jobs/8175197/principal-software-engineer-breeze/ , Ireland https://careers.hubspot.com/en/jobs/8195046/principal-software-engineer/ . Associate/Mid/Senior remote searches returned none.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://www.hubspot.com/"
+      }
+    },
+    {
+      "id": "ultraviolet-research",
+      "entry_type": "research_only",
+      "company": "Ultraviolet",
+      "company_aliases": [
+        "ultraviolet"
+      ],
+      "company_website": "https://www.ultraviolet.rs/",
+      "company_summary": "AMBIGUOUS (3+ entities). Most plausible: ultraviolet.rs (Belgrade, confidential computing/sovereign AI, remote-friendly, no named openings - generic careers@ultraviolet.rs). UltraViolet Cyber (McLean VA) remote roles are senior US-scoped security/sales. Ultraviolette Automotive (Indian EV, Bengaluru) also distinct.",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: ambiguous_no_named_role); no application submitted."
+        }
+      ],
+      "research_status": "ambiguous_no_named_role",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": ".rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles.",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "ultraviolet-drasko-draskovic",
+          "name": "Drasko Draskovic",
+          "title": "Founder & CEO, Abstract Machines/Ultraviolet (.rs)",
+          "profile_url": "https://fr.linkedin.com/in/draskodraskovic",
+          "source_url": "https://fr.linkedin.com/in/draskodraskovic",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": ".rs entity; headline emphasises Abstract Machines - verify currency before outreach",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Drasko, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I would welcome a brief conversation about whether my background could help with Ultraviolet, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Drasko, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Ultraviolet and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        },
+        {
+          "id": "ultraviolet-ira-goldstein",
+          "name": "Ira Goldstein",
+          "title": "CEO, UltraViolet Cyber",
+          "profile_url": "https://www.uvcyber.com/about/leadership/ira-goldstein",
+          "source_url": "https://www.uvcyber.com/about/leadership/ira-goldstein",
+          "verified_at": "2026-12-10",
+          "confidence": "high",
+          "relevance": "Cyber entity only; roles senior security/sales US-scoped, poor SWE fit",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Ira, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I would welcome a brief conversation about whether my background could help with Ultraviolet, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Ira, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Ultraviolet and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "ultraviolet-research-demo-1",
+          "gap": ".rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles.",
+          "evidence_url": "https://www.ultraviolet.rs/",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": ".rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "ultraviolet.rs careers https://www.ultraviolet.rs/company/careers/ generic, application careers@ultraviolet.rs (published on site), footer Belgrade/Remote-friendly. Remote countries not stated. User to confirm which Ultraviolet was meant.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://www.ultraviolet.rs/"
+      }
+    },
+    {
+      "id": "humanlabs-research",
+      "entry_type": "research_only",
+      "company": "HumanLabs",
+      "company_aliases": [
+        "humanlabs"
+      ],
+      "company_website": "https://humanlabs.in/",
+      "company_summary": "AMBIGUOUS: 5+ exact-name entities (India AI startup humanlabs.in 'Launching Soon', Barcelona BI, Israel wellness, medical labs). No remote SWE roles verified for any. Only India tech founder contact found.",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: ambiguous_no_role_found); no application submitted."
+        }
+      ],
+      "research_status": "ambiguous_no_role_found",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": "Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo.",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "humanlabs-anchit-dhiman",
+          "name": "Anchit Dhiman",
+          "title": "Founder, Human Labs (India) — 'Building AI Systems, Agents & Automation'",
+          "profile_url": "https://in.linkedin.com/in/anchit-dhiman-189371248",
+          "source_url": "https://in.linkedin.com/in/anchit-dhiman-189371248",
+          "verified_at": "2026-12-10",
+          "confidence": "medium",
+          "relevance": "India entity only; site is placeholder, profile-based credibility",
+          "outreach_status": "not_sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Anchit, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo. I would welcome a brief conversation about whether my background could help with HumanLabs, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
+            "with_demo_project": "Hi Anchit, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to HumanLabs and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
+          }
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "humanlabs-research-demo-1",
+          "gap": "Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo.",
+          "evidence_url": "https://humanlabs.in/",
+          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
+          "why_it_helps": "Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "User to confirm which HumanLabs entity was meant; outreach is founder-direct speculation/application, not a posted role.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": "https://humanlabs.in/"
+      }
+    },
+    {
+      "id": "clinics-from-cloud-research",
+      "entry_type": "research_only",
+      "company": "Clinics from Cloud",
+      "company_aliases": [
+        "clinics from cloud"
+      ],
+      "company_website": null,
+      "company_summary": "ENTITY NOT FOUND: exact-phrase searches return no company; clinicsfromcloud.com fails DNS. Name likely misspelled/misremembered. Possible conflation (low confidence): Cloud Enabled/VexaBot.ai (AI clinic OS for India).",
+      "role_title": null,
+      "role_summary": null,
+      "job_url": null,
+      "source_board": null,
+      "location": null,
+      "compensation_raw": null,
+      "visa_sponsorship": null,
+      "status": "not_applied",
+      "status_history": [
+        {
+          "status": "not_applied",
+          "at": "2026-12-10",
+          "note": "Research-only entry created during the 2026-12-11 merge of the former tracker pair (research_status: entity_unverified); no application submitted."
+        }
+      ],
+      "research_status": "entity_unverified",
+      "prepared_at": null,
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": null,
+      "cover_letter_path": null,
+      "form_answers": {},
+      "value_proposition": null,
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Do NOT treat VexaBot/Anil Bidari (https://in.linkedin.com/in/anil-bidari-2b139664) as verified intended entity - low confidence, no careers/remote roles found at vexabot.ai. User to confirm correct name/entity. If VexaBot intended, Medicoed clinical simulation+RAG would be directly relevant.",
+      "next_action": "Await user direction; no outreach without approval (R10/R18).",
+      "verification": {
+        "checked_at": "2026-12-10",
+        "source_url": null
+      }
+    }
+  ]
+}
