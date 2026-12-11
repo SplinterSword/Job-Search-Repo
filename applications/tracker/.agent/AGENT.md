@@ -50,7 +50,9 @@ You operate **only inside `applications/tracker/`** for tracker tasks. Read root
 | Framework | Vite 7 + React 19 + TypeScript 5 (strict, `noEmit`, bundler resolution) |
 | Styling | Plain CSS in `src/styles.css` — no Tailwind, no UI kit |
 | Drag and drop | Native HTML5 drag events in `src/App.tsx` — no dnd library |
-| Local API | Vite plugin in `vite.config.ts`: `GET /api/applications`, `PATCH /api/status` |
+| Local API | Vite plugin in `vite.config.ts`: `GET /api/applications`, `PATCH /api/status`, `GET /api/file` (resume/cover-letter viewer) |
+| Document viewer | `docx-preview` (explicitly approved) renders DOCX in the browser; PDFs use an iframe |
+| PDF converter | `bun run convert:pdf -- <docx> [output.pdf] [--force]` — `scripts/docx-to-pdf.mjs` uses `docx-preview` + Chromium + `playwright-core` to produce a validated one-page PDF from a canonical DOCX |
 | Data source | Root repo `applications/applications.json` (single source of truth, R18) |
 | Dev server | `bun run dev` → http://localhost:5173 (stop after verification) |
 | Visual check | Playwright against the local dev server; use accessibility snapshots where available |
@@ -70,7 +72,9 @@ Approved dependencies are exactly those in `package.json`. Do not add others wit
 ### Board quality
 
 - Keep exactly five columns with the submission-centric mapping in `rules.md` T2; the original JSON status stays visible on each card.
-- Keep the detail modal complete: summary, posting metadata, current status and dates, documents/form answers, leads with both message drafts, and demo-project ideas.
+- Keep the detail modal complete: summary, posting metadata, current status and dates, document view buttons, form answers, leads with both message drafts, and demo-project ideas.
+- Never show raw `resume_path` or `cover_letter_path` strings in the UI; use **View resume** / **View cover letter** to open the nested viewer. Suppress path-like form-answer fields too. The viewer prefers a sibling PDF over the DOCX.
+- When a form requires PDF, generate it from the canonical `base.docx`-derived DOCX via `convert:pdf`; never use legacy `.typ` files. Validate one page and text parity, and require `--force` before replacing an existing PDF.
 - Present demo ideas as proposals only and drafts as unsent drafts. Never imply a demo exists or a message was sent.
 
 ### Documentation upkeep

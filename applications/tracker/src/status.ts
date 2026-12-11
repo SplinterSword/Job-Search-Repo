@@ -39,9 +39,15 @@ export function cardCounts(entry: ApplicationEntry): string[] {
   return parts
 }
 
+function redactPaths(text: string): string {
+  return text
+    .replace(/applications\/resumes\/[^\s,;()]+/g, '[resume]')
+    .replace(/applications\/cover-letters\/[^\s,;()]+/g, '[cover letter]')
+}
+
 export function formatValue(value: unknown): string {
   if (value === null || value === undefined || value === '') return '—'
   if (typeof value === 'boolean') return value ? 'Yes' : 'No'
-  if (typeof value === 'object') return JSON.stringify(value, null, 2)
-  return String(value)
+  const text = typeof value === 'object' ? JSON.stringify(value, null, 2) : String(value)
+  return redactPaths(text)
 }

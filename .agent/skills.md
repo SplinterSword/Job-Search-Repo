@@ -144,7 +144,7 @@ Folder files: `contribution.yaml`, `README.md`, `achievements.md`.
 | `resumes/` | Tailored `base.docx`-derived resumes (DOCX of record, PDF copies where a form requires them). Each entry's `resume_path` points here. |
 | `cover-letters/` | Tailored cover letters (`.md` source plus `.txt` where a form needs plain text). |
 | `references/` | Reference sheets attached to applications (e.g. `bask-references`). |
-| `tracker/` | Local Vite + React + TypeScript board for the JSON (five drag-and-drop columns, click-through detail modal). Its Vite plugin exposes `GET /api/applications` and `PATCH /api/status`, writes `applications.json` atomically with one rotating `.bak`. It has its own operating docs at `tracker/.agent/` (AGENT.md, rules.md T1–T13, skills.md) — read them before editing the app, plus its `README.md` before running it. Never deploy publicly (contains personal form data). |
+| `tracker/` | Local Vite + React + TypeScript board for the JSON (five drag-and-drop columns, click-through detail modal). Its Vite plugin exposes `GET /api/applications`, `PATCH /api/status` and `GET /api/file` (document viewer), and writes `applications.json` atomically with one rotating `.bak`. Its detail modal opens resumes/cover letters in a viewer instead of showing paths. It has its own operating docs at `tracker/.agent/` (AGENT.md, rules.md T1–T13, skills.md) — read them before editing the app, plus its `README.md` before running it. Never deploy publicly (contains personal form data). |
 
 Notes:
 - Merged 2026-12-11 from the former `applications.json` + `leads.json` pair; statuses renamed where needed (`submitted` → `applied`, `submitted_accidental` → `applied_accidental`, `dropped_expired` → `expired`, `material_prepared` → `prepared`) with the mapping recorded here.
@@ -510,7 +510,7 @@ Rules of thumb: a lead is stored in full on one entry only (prefer the submitted
 5. Fill every slot backed by verified facts — 3 skill lines, `EXPERIENCE` with 2 companies × 7 and 8 bullets, `PROJECTS` with 3 projects × 2 bullets, `EDUCATION` — in the template's order. Omit a slot rather than invent content.
 6. Respect the template's right tab stops: in experience headers, the company goes in the bold first run, role/location in the grey run **before** the `w:tab`, and dates in the run **after** it; in project headers, the project name goes in the bold navy first run, the tech stack before the `w:tab`, and link labels (`[Live Demo]`, `[Demo Video]`, `[GitHub]`, as present) inside their `w:hyperlink` runs with `  |  ` separators; in education, degree/field precede the tab and year/CGPA follow it. Never put dates or links in the first run.
 7. Validate per R9: XML parses; `sectPr`, Calibri fonts, `#1B3A6B`/`#555555`/`#1A1A1A` colors, 20/9/9.5pt sizes and bullet numbering are preserved; no tables/columns/text boxes; ≤36 paragraphs; link labels remain inside `w:hyperlink` elements; content reaches near the bottom margin without overflow.
-8. Export PDF and plain text from the DOCX when asked. If a DOCX renderer is available, confirm one page with `pdfinfo`; otherwise use the preserved template section properties and slot budget as the one-page gate.
+8. Export plain text from the DOCX when asked. For PDF copies (forms that reject DOCX), run `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]` — this renders the canonical DOCX in Chromium via `docx-preview` and writes a US Letter PDF. Never use `base.typ` or legacy `.typ` files for final resumes. Confirm one page with `pdfinfo` and text parity with `pdftotext` before submitting.
 
 ### 7.6 Job-search workflow
 
@@ -546,7 +546,8 @@ Cleanup is never automatic and is not a tracker UI action — do not add a delet
 |---|---|
 | Resume template (canonical) | `resumes/template/base.docx` — copy and fill in place; never generate from `base.typ` (R9) |
 | Build resume DOCX | Python 3 + `lxml` / `zipfile`, preserving styles, runs and section properties |
-| Resume validation | XML parse + template `sectPr`/fonts/colors/bullets/slot checks per R9; if a renderer exists, `pdfinfo <out>.pdf \| grep Pages` → `1` |
+| Resume validation | XML parse + template `sectPr`/fonts/colors/bullets/slot checks per R9; `pdfinfo <out>.pdf \| grep Pages` → `1` and `pdftotext` parity check for converted PDFs |
+| DOCX → PDF (submission copies) | `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]` — canonical DOCX via `docx-preview` + Chromium; never from `.typ` |
 | Typst CLI (non-canonical) | `~/.typst/bin/typst` — quick drafts only, not final resume deliverables |
 | Validate JSON | `node -e "JSON.parse(require('fs').readFileSync('opencode.json','utf8'))"` |
 | Validate tracker | `node -e "JSON.parse(require('fs').readFileSync('applications/applications.json','utf8'))"` plus the R13/R18 checks (status/entry vocabulary, lead evidence fields + both drafts, `shared_lead_ids` resolution, `resume_path` existence) |

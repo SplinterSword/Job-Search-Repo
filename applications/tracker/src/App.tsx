@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { renderAsync } from 'docx-preview'
 import type { ApplicationEntry, Lead, TrackerData } from './types'
 import {
   COLUMNS,
@@ -30,6 +31,120 @@ function Link({ href, children }: { href: string | null; children: React.ReactNo
 
 function copy(text: string | null) {
   if (text) void navigator.clipboard?.writeText(text)
+}
+
+type ViewerKind = 'resume' | 'cover'
+
+const PATH_KEYS = new Set([
+  'resume_attached', 'resume_uploaded', 'cover_letter_attached',
+  'cover_letter', 'references_file',
+])
+
+function visibleFormAnswers(entry: ApplicationEntry) {
+  return Object.entries(entry.form_answers || {}).filter(([key, value]) => {
+    if (PATH_KEYS.has(key)) return false
+    const text = typeof value === 'string' ? value : ''
+    return !text.includes('applications/resumes/') && !text.includes('applications/cover-letters/')
+  })
+}
+
+function AttachmentViewer({
+  entry,
+  kind,
+  onClose,
+}: {
+  entry: ApplicationEntry
+  kind: ViewerKind
+  onClose: () => void
+}) {
+  const surfaceRef = useRef<HTMLDivElement>(null)
+  const objectUrlRef = useRef<string | null>(null)
+  const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading')
+  const [text, setText] = useState<string | null>(null)
+  const [pdfUrl, setPdfUrl] = useState<string | null>(null)
+  const label = kind === 'resume' ? 'Resume' : 'Cover letter'
+  const source = kind === 'resume' ? entry.resume_path : entry.cover_letter_path
+  const url = `/api/file?id=${encodeURIComponent(entry.id)}&kind=${kind}`
+
+  useEffect(() => {
+    if (!source) {
+      setStatus('error')
+      return
+    }
+    let cancelled = false
+    if (kind === 'cover') {
+      fetch(url)
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`)
+          return response.json() as Promise<{ text?: string }>
+        })
+        .then((result) => {
+          if (!cancelled) {
+            setText(result.text ?? '')
+            setStatus('ready')
+          }
+        })
+        .catch(() => { if (!cancelled) setStatus('error') })
+      return () => { cancelled = true }
+    }
+
+    fetch(url)
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`)
+        const contentType = response.headers.get('content-type') || ''
+        if (contentType.includes('application/pdf')) {
+          const objectUrl = URL.createObjectURL(await response.blob())
+          objectUrlRef.current = objectUrl
+          return objectUrl
+        }
+        const buffer = await response.arrayBuffer()
+        if (!cancelled && surfaceRef.current) {
+          await renderAsync(buffer, surfaceRef.current, surfaceRef.current, { className: 'docx-view' })
+        }
+        return null
+      })
+      .then((objectUrl) => {
+        if (cancelled) {
+          if (objectUrl) URL.revokeObjectURL(objectUrl)
+          return
+        }
+        if (objectUrl) setPdfUrl(objectUrl)
+        setStatus('ready')
+      })
+      .catch(() => { if (!cancelled) setStatus('error') })
+    return () => {
+      cancelled = true
+      if (objectUrlRef.current) {
+        URL.revokeObjectURL(objectUrlRef.current)
+        objectUrlRef.current = null
+      }
+    }
+  }, [kind, source, url])
+
+  // Escape is handled in App so closing the viewer never also closes the detail modal.
+
+  return (
+    <div className="backdrop viewer-backdrop" onClick={onClose}>
+      <div className="viewer" role="dialog" aria-modal="true" onClick={(event) => event.stopPropagation()}>
+        <div className="viewer-header">
+          <div>
+            <div className="muted small">{label}</div>
+            <strong>{entry.company} — {entry.role_title || 'Research only'}</strong>
+          </div>
+          <button className="close" type="button" onClick={onClose} aria-label="Close viewer">×</button>
+        </div>
+        <div className="viewer-body">
+          {status === 'loading' && <p className="muted">Loading document…</p>}
+          {status === 'error' && <p className="error-text">Could not load this document.</p>}
+          {kind === 'cover' && text !== null && <pre className="letter-view">{text}</pre>}
+          {kind === 'resume' && pdfUrl && (
+            <iframe className="pdf-view" src={pdfUrl} title={`${label} — ${entry.company}`} />
+          )}
+          {kind === 'resume' && !pdfUrl && <div ref={surfaceRef} className="docx-view" />}
+        </div>
+      </div>
+    </div>
+  )
 }
 
 function LeadCard({ lead }: { lead: Lead }) {
@@ -75,17 +190,13 @@ function LeadCard({ lead }: { lead: Lead }) {
 function Detail({
   entry,
   onClose,
+  onView,
 }: {
   entry: ApplicationEntry
   onClose: () => void
+  onView: (kind: ViewerKind) => void
 }) {
-  useEffect(() => {
-    const handler = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose()
-    }
-    window.addEventListener('keydown', handler)
-    return () => window.removeEventListener('keydown', handler)
-  }, [onClose])
+  // Escape is handled in App so the nested viewer takes priority over this modal.
 
   return (
     <div className="backdrop" onClick={onClose}>
@@ -132,13 +243,29 @@ function Detail({
 
           <section>
             <h3>Documents &amp; form answers</h3>
-            <div className="field-grid">
-              <Field label="Resume path" value={entry.resume_path} />
-              <Field label="Cover letter path" value={entry.cover_letter_path} />
+            <div className="link-row">
+              <button
+                type="button"
+                className="doc-button"
+                disabled={!entry.resume_path}
+                onClick={() => onView('resume')}
+              >
+                View resume
+              </button>
+              <button
+                type="button"
+                className="doc-button"
+                disabled={!entry.cover_letter_path}
+                onClick={() => onView('cover')}
+              >
+                View cover letter
+              </button>
+              {!entry.resume_path && <span className="muted small">No resume recorded</span>}
+              {!entry.cover_letter_path && <span className="muted small">No cover letter recorded</span>}
             </div>
-            {Object.keys(entry.form_answers || {}).length > 0 && (
+            {visibleFormAnswers(entry).length > 0 && (
               <div className="field-grid">
-                {Object.entries(entry.form_answers).map(([key, value]) => (
+                {visibleFormAnswers(entry).map(([key, value]) => (
                   <Field key={key} label={key} value={value} />
                 ))}
               </div>
@@ -217,10 +344,21 @@ function Detail({
 export default function App() {
   const [data, setData] = useState<TrackerData | null>(null)
   const [selected, setSelected] = useState<ApplicationEntry | null>(null)
+  const [viewer, setViewer] = useState<{ entry: ApplicationEntry; kind: ViewerKind } | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
   const [dragging, setDragging] = useState<string | null>(null)
+
+  useEffect(() => {
+    const handler = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return
+      if (viewer) setViewer(null)
+      else if (selected) setSelected(null)
+    }
+    window.addEventListener('keydown', handler)
+    return () => window.removeEventListener('keydown', handler)
+  }, [viewer, selected])
 
   useEffect(() => {
     fetch('/api/applications')
@@ -245,7 +383,7 @@ export default function App() {
     if (target === 'applied') {
       const ok = window.confirm(
         `Mark ${entry.company} — ${entry.role_title || 'research entry'} as APPLIED?\n\n` +
-        'Only confirm if you actually submitted this application. The tracker will record the date and append a status-history entry.',
+        'Only confirm if you actually submitted this application. The tracker will record the date.',
       )
       if (!ok) return
     }
@@ -351,7 +489,20 @@ export default function App() {
         </div>
       )}
 
-      {selected && <Detail entry={selected} onClose={() => setSelected(null)} />}
+      {selected && (
+        <Detail
+          entry={selected}
+          onClose={() => setSelected(null)}
+          onView={(kind) => setViewer({ entry: selected, kind })}
+        />
+      )}
+      {viewer && (
+        <AttachmentViewer
+          entry={viewer.entry}
+          kind={viewer.kind}
+          onClose={() => setViewer(null)}
+        />
+      )}
     </div>
   )
 }

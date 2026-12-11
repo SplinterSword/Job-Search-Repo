@@ -142,3 +142,49 @@ button { font: inherit; cursor: pointer; }
 .draft button { border: 1px solid #c4d3e8; background: #f0f3f7; border-radius: 4px; font-size: 11px; padding: 2px 8px; }
 .draft p { margin: 6px 0 0; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
 
+.doc-button {
+  border: 1px solid #1b3a6b;
+  background: #1b3a6b;
+  color: white;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+.doc-button:hover:not(:disabled) { background: #255089; }
+.doc-button:disabled { background: #eef1f5; border-color: #d5dce6; color: #888; cursor: not-allowed; }
+.error-text { color: #8a1f1f; }
+
+.viewer-backdrop { z-index: 20; }
+.viewer {
+  background: white;
+  border-radius: 12px;
+  width: min(1100px, 100%);
+  max-height: calc(100vh - 40px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 16px 50px rgba(0,0,0,.4);
+}
+.viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border-bottom: 1px solid #e2e7ee;
+  background: #f7f9fc;
+}
+.viewer-body { flex: 1; overflow: auto; padding: 16px; background: #eef1f5; }
+.pdf-view { width: 100%; height: calc(100vh - 140px); border: none; background: white; }
+.letter-view {
+  margin: 0;
+  padding: 24px;
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.docx-view { background: white; padding: 18px; border: 1px solid #dde3ec; border-radius: 6px; }
+

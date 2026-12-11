@@ -64,12 +64,59 @@ function moveEntry(id: string, target: string, confirmed: boolean) {
   return { entry, changed: true }
 }
 
+function attachmentFor(id: string | null, kind: string | null) {
+  if (!id || (kind !== 'resume' && kind !== 'cover')) return null
+  const entry = (readData().applications as any[]).find((e) => e.id === id)
+  if (!entry) return null
+  const relative = kind === 'resume' ? entry.resume_path : entry.cover_letter_path
+  if (!relative || typeof relative !== 'string' || relative.includes('\0')) return null
+  const allowedRoot = path.join(repoRoot, 'applications', kind === 'resume' ? 'resumes' : 'cover-letters')
+  const target = path.resolve(repoRoot, relative)
+  if (!target.startsWith(`${allowedRoot}${path.sep}`)) return null
+  if (!fs.existsSync(target) || !fs.statSync(target).isFile()) return null
+
+  // Prefer a one-page PDF copy when one sits beside the DOCX (submission forms often reject DOCX).
+  if (kind === 'resume' && target.toLowerCase().endsWith('.docx')) {
+    const sibling = target.replace(/\.docx$/i, '.pdf')
+    if (fs.existsSync(sibling) && fs.statSync(sibling).isFile()) return { target: sibling, kind }
+  }
+
+  return { target, kind }
+}
+
 function trackerApi(req: IncomingMessage, res: ServerResponse, next: () => void): void {
   const url = new URL(req.url || '/', 'http://localhost')
 
   if (url.pathname === '/api/applications' && req.method === 'GET') {
     try {
       send(res, 200, readData())
+    } catch (error) {
+      send(res, 500, { error: (error as Error).message })
+    }
+    return
+  }
+
+  if (url.pathname === '/api/file' && req.method === 'GET') {
+    const kind = url.searchParams.get('kind')
+    const found = attachmentFor(url.searchParams.get('id'), kind)
+    if (!found) {
+      send(res, 404, { error: 'Attachment not found' })
+      return
+    }
+    try {
+      if (found.kind === 'cover') {
+        send(res, 200, { text: fs.readFileSync(found.target, 'utf8') })
+        return
+      }
+      const ext = path.extname(found.target).toLowerCase()
+      const type = ext === '.pdf'
+        ? 'application/pdf'
+        : 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+      const content = fs.readFileSync(found.target)
+      res.statusCode = 200
+      res.setHeader('Content-Type', type)
+      res.setHeader('Content-Length', String(content.length))
+      res.end(content)
     } catch (error) {
       send(res, 500, { error: (error as Error).message })
     }

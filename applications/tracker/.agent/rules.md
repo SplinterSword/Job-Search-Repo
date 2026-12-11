@@ -35,7 +35,7 @@ The original JSON status stays visible on each card, so "skipped by instruction"
 
 ## T5 — YAGNI and minimal dependencies
 
-Do not add a dependency, route, page, column, animation library, UI kit or visual redesign without an explicit request. Approved dependencies are exactly those in `package.json`; native HTML5 drag-and-drop and plain CSS are the established approach.
+Do not add a dependency, route, page, column, animation library, UI kit or visual redesign without an explicit request. Approved dependencies are exactly those in `package.json` — `docx-preview` for rendering/converting DOCX and `playwright-core` for the PDF converter are explicitly approved; native HTML5 drag-and-drop and plain CSS are the established approach.
 
 ## T6 — Bun only
 

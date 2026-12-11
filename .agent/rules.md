@@ -109,6 +109,7 @@ If the repository and verified sources do not contain a fact, omit it or ask the
 - ATS-friendly: no tables, columns, text boxes, images of text, unusual fonts, or icons in place of text. Keep the template's four standard headings — `TECHNICAL SKILLS`, `EXPERIENCE`, `PROJECTS`, `EDUCATION` — and do not add extra sections.
 - Contact information as plain text on one or two lines. Tailor keywords to the job description, but only using skills/achievements actually supported by this repo.
 - DOCX is the source of truth. Output PDF and plain text from it when asked. Keep generated application files in a clearly named folder, never in `.secrets/`.
+- For forms that reject DOCX, generate the PDF **from the canonical DOCX** with `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]`. Never generate final resume PDFs from `resumes/template/base.typ` or legacy `.typ` files — those are non-canonical references. The converter overwrites a sibling PDF only with `--force`; validate `Pages: 1` and text parity before submitting.
 - Validate each resume: XML parses; `word/document.xml` preserves the template's `sectPr`, run fonts/colors/sizes and bullet numbering; there are no tables, columns, text boxes or drawings; and the paragraph count stays within the template's 36-slot budget. If a DOCX-to-PDF renderer is available, confirm `Pages: 1`; otherwise the preserved template section properties and slot budget are the one-page gate.
 
 ## R10 — External actions require approval
