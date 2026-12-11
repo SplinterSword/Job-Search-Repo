@@ -100,16 +100,16 @@ If the repository and verified sources do not contain a fact, omit it or ask the
 
 ## R9 — Resume generation rules
 
-`resumes/template/base.docx` is the only resume template of record. This rule supersedes the Typst-generation workflow and the Typst `pdfinfo` gate in R13 for resume deliverables; the ATS and one-page requirements below remain in force.
+`resumes/template/base.docx` is the only resume template of record. All resume generation is DOCX-based; the former Typst workflow and its sources have been removed. The ATS and one-page requirements below remain in force.
 
-- Start from a copy of `resumes/template/base.docx` and fill its placeholder paragraphs in place with Python `zipfile` + `lxml`. Never generate a resume from `resumes/template/base.typ` or from scratch, and never add new styles.
+- Start from a copy of `resumes/template/base.docx` and fill its placeholder paragraphs in place with Python `zipfile` + `lxml`. Never generate a resume from scratch or from a `.typ` file, and never add new styles.
 - Preserve the template exactly: Calibri run fonts; `#1B3A6B` for the name and section headings; `#555555` for the contact line and dates; `#1A1A1A` for body text and bold skill labels; 20pt name, 9pt contact, 9.5pt headings and body; US Letter with 0.45in margins; bold skill labels and company lines; `ListParagraph` bullet numbering; and the template's section order.
 - Use every template slot for which the repo has verified evidence: 3 skill lines, `EXPERIENCE` with 2 companies × up to 7 bullets, `PROJECTS` with 3 projects × 2 bullets, and `EDUCATION`. Do not pad with unsupported claims; omit a slot rather than invent a fact.
 - One page and fully used: content should leave no more than ~0.5in of whitespace before the bottom margin, must never overflow, and must not shrink fonts or margins to fit more text. If a resume overflows, cut the lowest-value bullets, not headings or contact info.
 - ATS-friendly: no tables, columns, text boxes, images of text, unusual fonts, or icons in place of text. Keep the template's four standard headings — `TECHNICAL SKILLS`, `EXPERIENCE`, `PROJECTS`, `EDUCATION` — and do not add extra sections.
 - Contact information as plain text on one or two lines. Tailor keywords to the job description, but only using skills/achievements actually supported by this repo.
 - DOCX is the source of truth. Output PDF and plain text from it when asked. Keep generated application files in a clearly named folder, never in `.secrets/`.
-- For forms that reject DOCX, generate the PDF **from the canonical DOCX** with `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]`. Never generate final resume PDFs from `resumes/template/base.typ` or legacy `.typ` files — those are non-canonical references. The converter overwrites a sibling PDF only with `--force`; validate `Pages: 1` and text parity before submitting.
+- For forms that reject DOCX, generate the PDF **from the canonical DOCX** with `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]`. Never generate final resume PDFs from `.typ` files — the Typst sources have been removed; regenerate PDFs from the DOCX. The converter overwrites a sibling PDF only with `--force`; validate `Pages: 1` and text parity before submitting.
 - Validate each resume: XML parses; `word/document.xml` preserves the template's `sectPr`, run fonts/colors/sizes and bullet numbering; there are no tables, columns, text boxes or drawings; and the paragraph count stays within the template's 36-slot budget. If a DOCX-to-PDF renderer is available, confirm `Pages: 1`; otherwise the preserved template section properties and slot budget are the one-page gate.
 
 ## R10 — External actions require approval
@@ -152,7 +152,7 @@ Do not declare success if a validation fails.
 
 - Stage only files belonging to the current request; use `git add <explicit paths>`.
 - Never use `git add -A` when unrelated user work exists.
-- Commit messages: short, imperative, descriptive (`content: add medicoed log, responsibilities and achievements`, `fix: correct typst template spacing`).
+- Commit messages: short, imperative, descriptive (`content: add medicoed log, responsibilities and achievements`, `fix: correct resume template spacing`).
 - Do not force-push, rewrite history, or change branches/worktrees without explicit instruction.
 - If the user asks for separate commits, split by logical unit and verify each commit's file list.
 

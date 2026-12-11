@@ -74,7 +74,7 @@ Approved dependencies are exactly those in `package.json`. Do not add others wit
 - Keep exactly five columns with the submission-centric mapping in `rules.md` T2; the original JSON status stays visible on each card.
 - Keep the detail modal complete: summary, posting metadata, current status and dates, document view buttons, form answers, leads with both message drafts, and demo-project ideas.
 - Never show raw `resume_path` or `cover_letter_path` strings in the UI; use **View resume** / **View cover letter** to open the nested viewer. Suppress path-like form-answer fields too. The viewer prefers a sibling PDF over the DOCX.
-- When a form requires PDF, generate it from the canonical `base.docx`-derived DOCX via `convert:pdf`; never use legacy `.typ` files. Validate one page and text parity, and require `--force` before replacing an existing PDF.
+- When a form requires PDF, generate it from the canonical `base.docx`-derived DOCX via `convert:pdf`; never use Typst sources — they have been removed. Validate one page and text parity, and require `--force` before replacing an existing PDF.
 - Present demo ideas as proposals only and drafts as unsent drafts. Never imply a demo exists or a message was sent.
 
 ### Documentation upkeep

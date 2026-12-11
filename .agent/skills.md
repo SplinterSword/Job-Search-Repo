@@ -10,7 +10,7 @@ This repository is Sparsh Jain's career data store and job-search workspace. It 
 - detailed work histories with raw logs,
 - project metadata plus upstream technical documentation,
 - achievements, certifications, and open-source contributions,
-- one-page resume templates (`base.docx` is the resume template of record; `base.typ` is a non-canonical reference),
+- one-page resume template (`base.docx` is the only resume template of record),
 - a canonical application tracker (`applications/applications.json`) holding every application and researched company with its status, leads, outreach drafts and demo-project ideas (R18),
 - MCP/tool configuration for research and browser automation.
 
@@ -165,8 +165,9 @@ Treat these as sources; do not overwrite them when generating new resumes.
 
 | File | Notes |
 |---|---|
-| `base.typ` | Non-canonical Typst reference. Do not use for final resume deliverables (R9). |
 | `base.docx` | **Resume template of record** (R9). Word skeleton derived from `Sparsh_Jain_Resume_Octogen.docx`: 36 placeholder paragraphs, US Letter with 0.45in margins, Calibri run fonts, `#1B3A6B` name/headings, `#555555` contact/dates, `#1A1A1A` body, 20/9/9.5pt sizes, bold skill labels and company lines, `ListParagraph` bullets, and four sections (skills, experience ×2, projects ×3, education). Copy and fill in place; never rebuild from scratch. |
+
+All Typst sources (`base.typ` and the per-resume `.typ` files) were removed on 2026-12-11. Existing PDFs remain as historical submission copies; regenerate any PDF from the canonical DOCX with `convert:pdf` (R9).
 
 ### `portfolio/` — public website
 
@@ -506,11 +507,11 @@ Rules of thumb: a lead is stored in full on one entry only (prefer the submitted
 1. Read `profile/identity.yaml`, `profile/skills.yaml`, `profile/education.yaml`, and the relevant collection indexes.
 2. Select the experiences/projects/achievements most relevant to the job description.
 3. Mirror the job's keywords **only where supported** by existing data.
-4. Copy `resumes/template/base.docx` into the application folder and fill its placeholder paragraphs in place with Python `zipfile` + `lxml`, preserving all run, paragraph and section formatting. Never use `base.typ` for a final resume.
+4. Copy `resumes/template/base.docx` into the application folder and fill its placeholder paragraphs in place with Python `zipfile` + `lxml`, preserving all run, paragraph and section formatting. Never generate from a `.typ` file.
 5. Fill every slot backed by verified facts — 3 skill lines, `EXPERIENCE` with 2 companies × 7 and 8 bullets, `PROJECTS` with 3 projects × 2 bullets, `EDUCATION` — in the template's order. Omit a slot rather than invent content.
 6. Respect the template's right tab stops: in experience headers, the company goes in the bold first run, role/location in the grey run **before** the `w:tab`, and dates in the run **after** it; in project headers, the project name goes in the bold navy first run, the tech stack before the `w:tab`, and link labels (`[Live Demo]`, `[Demo Video]`, `[GitHub]`, as present) inside their `w:hyperlink` runs with `  |  ` separators; in education, degree/field precede the tab and year/CGPA follow it. Never put dates or links in the first run.
 7. Validate per R9: XML parses; `sectPr`, Calibri fonts, `#1B3A6B`/`#555555`/`#1A1A1A` colors, 20/9/9.5pt sizes and bullet numbering are preserved; no tables/columns/text boxes; ≤36 paragraphs; link labels remain inside `w:hyperlink` elements; content reaches near the bottom margin without overflow.
-8. Export plain text from the DOCX when asked. For PDF copies (forms that reject DOCX), run `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]` — this renders the canonical DOCX in Chromium via `docx-preview` and writes a US Letter PDF. Never use `base.typ` or legacy `.typ` files for final resumes. Confirm one page with `pdfinfo` and text parity with `pdftotext` before submitting.
+8. Export plain text from the DOCX when asked. For PDF copies (forms that reject DOCX), run `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]` — this renders the canonical DOCX in Chromium via `docx-preview` and writes a US Letter PDF. Never use `.typ` files — all Typst sources have been removed. Confirm one page with `pdfinfo` and text parity with `pdftotext` before submitting.
 
 ### 7.6 Job-search workflow
 
@@ -544,11 +545,10 @@ Cleanup is never automatic and is not a tracker UI action — do not add a delet
 
 | Need | Command / path |
 |---|---|
-| Resume template (canonical) | `resumes/template/base.docx` — copy and fill in place; never generate from `base.typ` (R9) |
+| Resume template (canonical) | `resumes/template/base.docx` — copy and fill in place; never generate from `.typ` or from scratch (R9) |
 | Build resume DOCX | Python 3 + `lxml` / `zipfile`, preserving styles, runs and section properties |
 | Resume validation | XML parse + template `sectPr`/fonts/colors/bullets/slot checks per R9; `pdfinfo <out>.pdf \| grep Pages` → `1` and `pdftotext` parity check for converted PDFs |
 | DOCX → PDF (submission copies) | `cd applications/tracker && bun run convert:pdf -- ../resumes/<name>.docx [output.pdf] [--force]` — canonical DOCX via `docx-preview` + Chromium; never from `.typ` |
-| Typst CLI (non-canonical) | `~/.typst/bin/typst` — quick drafts only, not final resume deliverables |
 | Validate JSON | `node -e "JSON.parse(require('fs').readFileSync('opencode.json','utf8'))"` |
 | Validate tracker | `node -e "JSON.parse(require('fs').readFileSync('applications/applications.json','utf8'))"` plus the R13/R18 checks (status/entry vocabulary, lead evidence fields + both drafts, `shared_lead_ids` resolution, `resume_path` existence) |
 | Validate YAML | `python3 -c "import yaml,sys; yaml.safe_load(open(sys.argv[1]))" <file>` |

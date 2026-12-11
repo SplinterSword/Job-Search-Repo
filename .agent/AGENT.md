@@ -51,9 +51,9 @@ You are an operator of this repository, not its author. When in doubt, preserve 
 | Library docs | Context7 MCP (`tools.context7.*`) | Resolve library IDs and query current documentation. |
 | Browser | Playwright MCP (`tools.playwright.browser_*`) | Navigate, snapshot, click, fill forms, upload files, screenshot, inspect network requests. Headed Chromium via `/home/splintersword/.config/opencode/playwright-mcp.json`. |
 | HTTP | `curl`, `webfetch` | Fetch raw GitHub files, Coursera share pages, public APIs. |
-| Resume build | `resumes/template/base.docx` (mandatory) | Copy and fill its 36 placeholder paragraphs in place with Python `lxml`/`zipfile`, preserving Calibri, `#1B3A6B`/`#555555`/`#1A1A1A`, 20/9/9.5pt, US Letter 0.45in margins, bullets and section order. Never use `base.typ` for final resumes. |
+| Resume build | `resumes/template/base.docx` (mandatory) | Copy and fill its 36 placeholder paragraphs in place with Python `lxml`/`zipfile`, preserving Calibri, `#1B3A6B`/`#555555`/`#1A1A1A`, 20/9/9.5pt, US Letter 0.45in margins, bullets and section order. Never generate from a `.typ` file or from scratch. |
 | Application tracker | `applications/applications.json` (R18) | Single source of truth for every application/research entry: status, resume path, nested leads, outreach drafts (with/without demo project) and demo-project ideas. |
-| PDF conversion | `applications/tracker/scripts/docx-to-pdf.mjs` | Canonical DOCX → one-page PDF for application forms that reject DOCX (`bun run convert:pdf`); never from `.typ` (R9). |
+| PDF conversion | `applications/tracker/scripts/docx-to-pdf.mjs` | Canonical DOCX → one-page PDF for application forms that reject DOCX (`bun run convert:pdf`); never from Typst sources (R9). |
 | DOCX | Python 3 + `lxml` / zipfile | Create or edit Word files while preserving styles. |
 | Validation | Python `yaml`, `json`, Node | Parse YAML/JSON, check links and paths. |
 | Delegation | `explore`, `general` subagents | Parallel research and codebase exploration. |
