@@ -90,6 +90,7 @@ async function main() {
   .docx-print-wrapper { background: transparent !important; padding: 0 !important; margin: 0 !important; display: block !important; }
   .docx-print-wrapper > section.docx-print { box-shadow: none !important; margin: 0 !important; width: 100% !important; background: white !important; }
   .docx-print { color: #000; hyphens: auto; }
+  p[class*="_listparagraph"]::before { content: "•" !important; display: inline-block !important; width: 1.1em !important; margin-left: -1.1em !important; font-family: Calibri, Arial, sans-serif !important; }
 </style></head><body><div id="doc"></div></body></html>`)
     await page.addScriptTag({ path: jszipScript })
     await page.addScriptTag({ path: docxPreviewScript })

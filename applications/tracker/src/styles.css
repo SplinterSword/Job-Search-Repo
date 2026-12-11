@@ -187,4 +187,5 @@ button { font: inherit; cursor: pointer; }
   font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 .docx-view { background: white; padding: 18px; border: 1px solid #dde3ec; border-radius: 6px; }
+.docx-view p[class*="_listparagraph"]::before { content: "•" !important; display: inline-block !important; width: 1.1em !important; margin-left: -1.1em !important; font-family: Calibri, Arial, sans-serif !important; }
 
