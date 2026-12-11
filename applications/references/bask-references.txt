@@ -1,0 +1,29 @@
+Professional & Academic References — Sparsh Jain
+Full Stack Engineer
+Email: sparshj2003@gmail.com | Phone: +91 9717791297
+LinkedIn: https://linkedin.com/in/sparsh-jain2003
+GitHub: https://github.com/SplinterSword
+
+Professional experience
+
+1. Medicoed
+   Full Stack Engineer, February 2026 - Present (Remote, US)
+   - Built the OPD clinical simulation from history-taking through handover: 35+ screens with metadata-tagged actions ready for scoring.
+   - Built DBMCI's revision engine: semantic chunking with typed metadata over 100+ page PDFs, giving source-cited, hallucination-free retrieval.
+   - Replaced keyword-heuristic scoring with semantic similarity and LLM evaluation, so assessment stayed fair despite different final-diagnosis wording.
+   - Re-architected conferencing on LiveKit's SFU model for stable screen sharing and video with 10+ concurrent participants.
+   - Shipped an encrypted coupon system with expiries, plan gating and influencer attribution behind admin panels.
+
+2. Cognitive Sprints
+   Full Stack Engineer, May 2026 - Present (Remote, US)
+   - Architected ElevIQ from a blank repository (React/TypeScript, Node.js/Express); shipped cohorts, memberships, roles, dashboards and reports solo ahead of the hard deadline.
+   - Built an AI chat agent with tool-calling access to live organization data and a knowledge base for real-time answers.
+   - Replaced a proposed web-scraping approach with official CIP datasets and the O*NET API for automatic role/capability assignment.
+   - Hardened invitations and role management with 72-hour expiry, revocation and owner-only controls.
+
+Academic background
+
+3. Jaypee Institute of Information Technology (JIIT)
+   B.Tech, Electronics and Communication, 2026, CGPA 7.74
+
+Direct supervisor and professor references (name, role and contact details) are available on request.

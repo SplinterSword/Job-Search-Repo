@@ -130,10 +130,10 @@
       "leads": [],
       "shared_lead_ids": [],
       "demo_project_ideas": [],
-      "notes": "Form asks 'Do you live and work in the Americas?' and rejects others. Not filled; answering Yes from India would be false.",
+      "notes": "Form asks 'Do you live and work in the Americas?' and rejects others. Not filled; answering Yes from India would be false. Rechecked 2026-12-11: Ashby form still asks 'Do you live and work in the Americas?' with explicit rejection warning for other regions; truthful answer from India is No, so it stays dropped (revive not possible truthfully).",
       "next_action": "None unless eligibility changes",
       "verification": {
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-12-11",
         "source_url": "https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7/application"
       }
     },
@@ -151,15 +151,27 @@
       "location": "Remote — Spain; visa sponsorship available",
       "compensation_raw": "€73K–€109K/yr",
       "visa_sponsorship": "available",
-      "status": "skipped_by_instruction",
+      "status": "applied",
       "research_status": "submitted_contacts_pending",
       "prepared_at": null,
-      "applied_at": null,
-      "approved_by_user": false,
-      "approval_note": "User instruction: skip Affirm full-stack (resume already generated); Affirm Backend role is allowed instead",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Revived 2026-12-11 per user: 'revive every single one' + blanket approval 2026-12-10 ('apply to all companies')",
       "resume_path": "applications/resumes/affirm-full-stack.docx",
-      "cover_letter_path": null,
-      "form_answers": {},
+      "cover_letter_path": "applications/cover-letters/affirm-fullstack.md",
+      "form_answers": {
+        "phone_country": "India +91",
+        "current_company": "Cognitive Sprints",
+        "pronouns": "He/him/his",
+        "current_country_of_residence": "India",
+        "spain_visa_sponsorship_required": "Yes",
+        "eu_citizen": "No",
+        "citizenship": "Indian",
+        "how_learned_about_affirm": "Affirm’s Career Site",
+        "previously_employed_at_affirm": "I have not previously been employed at Affirm",
+        "resume_attached": "applications/resumes/affirm-full-stack.docx",
+        "cover_letter_attached": "applications/cover-letters/affirm-fullstack.txt"
+      },
       "value_proposition": "2+ yrs React/Python at junior/associate level per shortlist",
       "open_roles": [
         {
@@ -172,11 +184,11 @@
       "leads": [],
       "shared_lead_ids": [],
       "demo_project_ideas": [],
-      "notes": "Resume exists; form not submitted.",
-      "next_action": "None per instruction",
+      "notes": "Resume exists; form not submitted. REVIVED 2026-12-11: posting endpoint re-verified live (HTTP 200); value-first cover letter created. SUBMITTED 2026-12-11 (revived): Greenhouse confirmation page /confirmation (Thank you for applying).",
+      "next_action": "Await Affirm response",
       "verification": {
-        "checked_at": "2026-12-05",
-        "source_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+        "checked_at": "2026-12-11",
+        "source_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003/confirmation"
       }
     },
     {
@@ -193,25 +205,36 @@
       "location": "Remote — India",
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
-      "status": "skipped_by_instruction",
+      "status": "applied",
       "research_status": null,
       "prepared_at": null,
-      "applied_at": null,
-      "approved_by_user": false,
-      "approval_note": "User instruction: skip companies with already-generated resumes (this batch)",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Revived 2026-12-11 per user: 'revive every single one' + blanket approval 2026-12-10 ('apply to all companies')",
       "resume_path": "applications/resumes/diagrid-fullstack.docx",
-      "cover_letter_path": null,
-      "form_answers": {},
+      "cover_letter_path": "applications/cover-letters/diagrid.md",
+      "form_answers": {
+        "location": "New Delhi, Delhi, India",
+        "india_city": "Delhi NCR (Delhi, Gurugram, Noida); specify-city textbox=Delhi",
+        "typescript_node_experience": "<2 years",
+        "sponsorship_required": "No",
+        "legally_authorized_india": "Yes (button)",
+        "us_overlap_8_30pm_12am_ist": "Yes (button)",
+        "compensation_expectation": "Open to discuss; targeting at least 20 LPA equivalent (India remote)",
+        "notice_period": "No active notice period being served; can start within 30 days subject to handover (not serving notice)",
+        "resume_attached": "applications/resumes/diagrid-fullstack.docx (unsupported 'Kubernetes familiarity' token removed 2026-12-11)",
+        "essays": "why-diagrid, owned-feature (ElevIQ), AI-tools-daily, AI-automation-example (ElevIQ agent + Medicoed semantic scoring), frontend/backend split ~50/50, distributed-reliability optional essay (LiveKit SFU re-architecture)"
+      },
       "value_proposition": "Node/TypeScript/React/Postgres/Docker/Kubernetes",
       "open_roles": [],
       "leads": [],
       "shared_lead_ids": [],
       "demo_project_ideas": [],
-      "notes": "Posting title says Senior despite 2+ yrs ask.",
-      "next_action": "None per instruction",
+      "notes": "Posting title says Senior despite 2+ yrs ask. REVIVED 2026-12-11: posting endpoint re-verified live (HTTP 200); value-first cover letter created. Resume token fix 2026-12-11: removed unsupported 'Kubernetes familiarity' (not in skills.yaml/repo evidence). SUBMITTED 2026-12-11 (revived): Ashby Success page 'Your application was successfully submitted. We'll contact you if there are next steps.'",
+      "next_action": "Await Diagrid response",
       "verification": {
-        "checked_at": "2026-12-05",
-        "source_url": "https://jobs.ashbyhq.com/diagrid/06fdf2f3-fff0-4628-b58c-2c07d408e656"
+        "checked_at": "2026-12-11",
+        "source_url": "https://jobs.ashbyhq.com/diagrid/06fdf2f3-fff0-4628-b58c-2c07d408e656/application"
       }
     },
     {
@@ -228,25 +251,37 @@
       "location": "Bangalore, India (remote)",
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
-      "status": "skipped_by_instruction",
+      "status": "applied",
       "research_status": null,
       "prepared_at": null,
-      "applied_at": null,
-      "approved_by_user": false,
-      "approval_note": "User instruction: skip companies with already-generated resumes (this batch)",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Revived 2026-12-11 per user: 'revive every single one' + blanket approval 2026-12-10 ('apply to all companies')",
       "resume_path": "applications/resumes/gitlab-enterprise-ai.docx",
-      "cover_letter_path": null,
-      "form_answers": {},
+      "cover_letter_path": "applications/cover-letters/gitlab-enterprise-ai.md",
+      "form_answers": {
+        "phone_country": "India +91",
+        "preferred_name": "Sparsh",
+        "country_located": "India",
+        "currently_based_in_bangalore": "No",
+        "employment_agreements_restrictions": "No (none in repo record)",
+        "sponsorship_to_remain_in_current_location": "No (already in India)",
+        "previously_worked_at_gitlab": "No",
+        "current_country_of_residence": "India",
+        "voluntary_self_id": "left blank (voluntary section; no selections made)",
+        "resume_attached": "applications/resumes/gitlab-enterprise-ai.docx",
+        "cover_letter_attached": "applications/cover-letters/gitlab-enterprise-ai.txt"
+      },
       "value_proposition": "Python/TypeScript/REST/GraphQL, agents + integrations",
       "open_roles": [],
       "leads": [],
       "shared_lead_ids": [],
       "demo_project_ideas": [],
-      "notes": "Resume exists; form not submitted.",
-      "next_action": "None per instruction",
+      "notes": "Resume exists; form not submitted. REVIVED 2026-12-11: posting endpoint re-verified live (HTTP 200); value-first cover letter created. SUBMITTED 2026-12-11 (revived): Greenhouse confirmation page /confirmation.",
+      "next_action": "Await GitLab response",
       "verification": {
-        "checked_at": "2026-12-05",
-        "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002"
+        "checked_at": "2026-12-11",
+        "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002/confirmation"
       }
     },
     {
@@ -263,24 +298,24 @@
       "location": "Remote — India",
       "compensation_raw": "Not published",
       "visa_sponsorship": "not_stated",
-      "status": "skipped_by_instruction",
+      "status": "applied",
       "research_status": null,
       "prepared_at": null,
-      "applied_at": null,
+      "applied_at": "2026-12-06",
       "approved_by_user": false,
-      "approval_note": "User instruction: skip companies with already-generated resumes (this batch)",
+      "approval_note": "Revived 2026-12-11 per user: 'revive every single one' + blanket approval 2026-12-10 ('apply to all companies') Discovery 2026-12-11: LinkedIn job page already shows 'Application submitted - 5 days ago' (approx 2026-12-06) before today's revive action; no new submission was made today and the approver of that earlier submission is not recorded in this tracker. Submitted-resume filename could not be confirmed (LinkedIn View-resume viewer did not render); planned resume recro-fullstack.docx remains recorded with unsupported GraphQL token removed 2026-12-11.",
       "resume_path": "applications/resumes/recro-fullstack.docx",
-      "cover_letter_path": null,
+      "cover_letter_path": "applications/cover-letters/recro.md",
       "form_answers": {},
       "value_proposition": "Next.js/TypeScript/Go/Postgres production experience",
       "open_roles": [],
       "leads": [],
       "shared_lead_ids": [],
       "demo_project_ideas": [],
-      "notes": "Resume exists; form not submitted.",
-      "next_action": "None per instruction",
+      "notes": "Resume exists; form not submitted. REVIVED 2026-12-11: posting endpoint re-verified live (HTTP 200); value-first cover letter created. Resume token fix 2026-12-11: removed unsupported 'GraphQL' (not in skills.yaml/repo evidence). ALREADY APPLIED per LinkedIn (see approval_note). Revive action 2026-12-11 found existing submission; duplicate application not attempted (LinkedIn shows no Easy Apply button for this job).",
+      "next_action": "Await Recro response",
       "verification": {
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-12-11",
         "source_url": "https://www.linkedin.com/jobs/view/4490645746"
       }
     },
@@ -402,10 +437,10 @@
       "leads": [],
       "shared_lead_ids": [],
       "demo_project_ideas": [],
-      "notes": "EXPIRED: live posting checked 2026-12-10 shows 'This job has expired' / disabled 'Sorry, this job has expired' button. Form refill not attempted. Resume/cover letter retained on file. No submission possible.",
+      "notes": "EXPIRED: live posting checked 2026-12-10 shows 'This job has expired' / disabled 'Sorry, this job has expired' button. Form refill not attempted. Resume/cover letter retained on file. No submission possible. Rechecked 2026-12-11: posting still expired (SmartRecruiters page shows job has expired); stays expired, no submission possible.",
       "next_action": "None unless Revalize reposts; watch leads research",
       "verification": {
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-11",
         "source_url": "https://jobs.smartrecruiters.com/Revalize/744000160204504-ai-enablement-engineer"
       }
     },
@@ -581,11 +616,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "CEO named in official JD",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Eric, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I would welcome a brief conversation about whether my background could help with Technology – Software Engineer (Part-Time), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Eric, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Triple A and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Eric,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTriple-A's posting asks for TypeScript, PostgreSQL and Docker for stablecoin payment infrastructure. I have shipped production services on that stack at Medicoed, and I built the ElevIQ AI agent from a blank repository at Cognitive Sprints.\n\nI would welcome a brief conversation about whether my background could help with Technology - Software Engineer (Part-Time), and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Eric,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTriple-A's posting asks for TypeScript, PostgreSQL and Docker for stablecoin payment infrastructure. I have shipped production services on that stack at Medicoed, and I built the ElevIQ AI agent from a blank repository at Cognitive Sprints.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Triple A and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "triple-a-sherwin-daganato",
@@ -596,11 +632,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "Named with title on official careers page",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Sherwin, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I would welcome a brief conversation about whether my background could help with Technology – Software Engineer (Part-Time), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Sherwin, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Triple A and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Sherwin,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTriple-A's posting asks for TypeScript, PostgreSQL and Docker for stablecoin payment infrastructure. I have shipped production services on that stack at Medicoed, and I built the ElevIQ AI agent from a blank repository at Cognitive Sprints.\n\nI would welcome a brief conversation about whether my background could help with Technology - Software Engineer (Part-Time), and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Sherwin,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTriple-A's posting asks for TypeScript, PostgreSQL and Docker for stablecoin payment infrastructure. I have shipped production services on that stack at Medicoed, and I built the ElevIQ AI agent from a blank repository at Cognitive Sprints.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Triple A and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -636,10 +673,10 @@
       "location": "Slovakia, remote",
       "compensation_raw": "27,600–31,200 EUR as written on JD",
       "visa_sponsorship": "not_stated",
-      "status": "in_preparation",
+      "status": "applied",
       "research_status": "found",
       "prepared_at": "2026-12-10",
-      "applied_at": null,
+      "applied_at": "2026-12-11",
       "approved_by_user": true,
       "approval_note": "Blanket approval 2026-12-10 ('apply to all companies'); resume built from base.docx clone (36 paras, 12 hyperlinks, sectPr preserved) + value-first cover letter same day.",
       "resume_path": "applications/resumes/iron-mountain-software-engineer.docx",
@@ -647,11 +684,17 @@
       "form_answers": {
         "workday_account": "Created via 'Sign in with Google' (sparshj2003@gmail.com) 2026-12-10 under blanket approval — no password invented/stored",
         "resume_autofilled": "applications/resumes/iron-mountain-software-engineer.docx uploaded, parsed name/country India/phone correctly",
-        "how_did_you_hear": "Ironmountain.jobs (selection did not persist on Save — Workday error still lists it required)",
+        "how_did_you_hear": "Ironmountain.jobs (1 item selected, verified on Review)",
         "worked_with_us_before": "No",
-        "city": "New Delhi",
+        "city": "Delhi",
         "phone_device_type": "Mobile",
-        "BLOCKER": "Address Line 1 and Postal Code required by Workday and NOT in repo — not invented. Save and Continue errors: How Did You Hear About Us?, Address Line 1, Postal Code."
+        "BLOCKER": "Address Line 1 and Postal Code required by Workday and NOT in repo — not invented. Save and Continue errors: How Did You Hear About Us?, Address Line 1, Postal Code.",
+        "address_line1": "X/1431 2nd Floor, Street No. 4 Rajgarh Colony (identity.yaml line1+line2 combined; Workday India form has no Line 2 field)",
+        "postal_code": "110031",
+        "country": "India",
+        "phone": "9717791297 (country code +91 separate; autofill duplicate +91 fixed)",
+        "experience_fixes": "Exp2 title/company split fixed (Full Stack Engineer / Medicoed); Degree=Bachelor; Role Descriptions replaced with clean text (autofill contained illegal [] characters)",
+        "questions": "18 or older=Yes; legally authorized to work in this country (Slovakia)=No; current Iron Mountain employee=No (not an employee); driver's license/licenses left blank (optional, not in repo)"
       },
       "value_proposition": "Document-intelligence: Medicoed RAG over 100+ page clinical PDFs with semantic scoring maps to Iron Mountain information-management core.",
       "open_roles": [
@@ -676,11 +719,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "LinkedIn snippet, Talent Acquisition Manager India",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Suman, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I would welcome a brief conversation about whether my background could help with Software Engineer (J0108828), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Suman, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Iron Mountain and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Suman,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nIron Mountain works in information management at scale. At Medicoed I shipped RAG over 100+ page clinical PDFs with semantic scoring, which is document-intelligence work closely analogous to Iron Mountain's core business.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer (J0108828), and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Suman,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nIron Mountain works in information management at scale. At Medicoed I shipped RAG over 100+ page clinical PDFs with semantic scoring, which is document-intelligence work closely analogous to Iron Mountain's core business.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Iron Mountain and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "iron-mountain-josh-langley",
@@ -691,11 +735,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "LinkedIn snippet: SVP & Global CIO, Enterprise IT 60+ countries",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Josh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I would welcome a brief conversation about whether my background could help with Software Engineer (J0108828), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Josh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Iron Mountain and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Josh,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nIron Mountain works in information management at scale. At Medicoed I shipped RAG over 100+ page clinical PDFs with semantic scoring, which is document-intelligence work closely analogous to Iron Mountain's core business.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer (J0108828), and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Josh,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nIron Mountain works in information management at scale. At Medicoed I shipped RAG over 100+ page clinical PDFs with semantic scoring, which is document-intelligence work closely analogous to Iron Mountain's core business.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Iron Mountain and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -710,10 +755,10 @@
           "repo_url": null
         }
       ],
-      "notes": "BLOCKED (not submitted): Workday step 2 'My Information' cannot pass without user's street address + postal code, which are nowhere in the repo (only city New Delhi, India is recorded). Draft exists in candidate Workday account. Supply exact Address Line 1 + Postal Code to complete steps 3-5 and submit.",
-      "next_action": "Address now in profile/identity.yaml (address.line1/line2/city/pincode); then finish Workday steps and submit under blanket approval (R10 approval recorded in approval_note)",
+      "notes": "BLOCKED (not submitted): Workday step 2 'My Information' cannot pass without user's street address + postal code, which are nowhere in the repo (only city New Delhi, India is recorded). Draft exists in candidate Workday account. Supply exact Address Line 1 + Postal Code to complete steps 3-5 and submit. SUBMITTED 2026-12-11: Workday completion page jobTasks/completed/application (Candidate Home, Welcome Sparsh Jain) after Review step verified resume iron-mountain-software-engineer.docx attached and all answers above.",
+      "next_action": "Await Iron Mountain response",
       "verification": {
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-11",
         "source_url": "https://ironmountain.wd5.myworkdayjobs.com/en-GB/iron-mountain-jobs/job/svk--bratislava--na-pntoch-18/software-engineer_j0108828"
       }
     },
@@ -733,10 +778,10 @@
       "location": "Remote-US",
       "compensation_raw": "$119,200–$159,800 (Glendale) / $124,900–$167,400 (Seattle/NY)",
       "visa_sponsorship": "not_stated",
-      "status": "in_preparation",
+      "status": "applied",
       "research_status": "found_stretch_only",
       "prepared_at": "2026-12-10",
-      "applied_at": null,
+      "applied_at": "2026-12-11",
       "approved_by_user": true,
       "approval_note": "Blanket approval 2026-12-10 ('apply to all companies'); resume built from base.docx clone (36 paras, 12 hyperlinks, sectPr preserved) + value-first cover letter same day.",
       "resume_path": "applications/resumes/hulu-disney-software-engineer-ii.docx",
@@ -746,14 +791,21 @@
         "country_region": "India",
         "given_name": "Sparsh",
         "family_name": "Jain",
-        "city": "New Delhi",
+        "city": "Delhi",
         "email": "sparshj2003@gmail.com",
         "country_code": "+91",
-        "phone": "9717791297",
+        "phone": "9717791297 (country code +91 auto after India selected)",
         "how_did_you_hear": "Search Engine / Internet",
         "ever_employed_by_disney": "I am NOT a current or former employee",
         "consent_checkbox": "checked (required application consent); SMS/WhatsApp opt-ins left unchecked",
-        "BLOCKER": "Validation on Next: 'Address Line 1 - This field is required', 'Postal Code - This field is required'. Neither is in the repo; not invented. State is optional for India."
+        "address_line1": "X/1431 2nd Floor",
+        "address_line2": "Street No. 4 Rajgarh Colony",
+        "state": "Delhi",
+        "postal_code": "110031",
+        "consent_radios": "sharing-for-future-opps=No; email-updates=No (both required selections); SMS/WhatsApp opt-ins unchecked",
+        "additional_questions": "legally authorized to work in US=No; future visa sponsorship required=Yes; reasons=Company reputation + Opportunity for career advancement",
+        "voluntary_disclosure": "gender=Prefer not to respond; race=I do not wish to answer; Hispanic/Latino=left blank (optional); veteran=I do not wish to self-identify; Terms checkbox checked",
+        "experience": "Phenom autofill parsed both roles correctly (Cognitive Sprints 05/2026, Medicoed 02/2026, currently-work-here checked); Locations set Remote, US; Skills replaced with clean supported list; Website/Demo Reel=portfolio URL; empty Language entry removed (dropdown offered no options)"
       },
       "value_proposition": "JD core stack Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — shipped stack at Medicoed/Cognitive Sprints.",
       "open_roles": [
@@ -787,11 +839,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "LinkedIn headline: hires for Disney Streaming/Hulu Engineering",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Joe, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I would welcome a brief conversation about whether my background could help with Software Engineer II, Content Platforms & Operations, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Joe, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Hulu and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Joe,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour Software Engineer II posting centers on Node.js and Express, PostgreSQL and REST APIs, with React and Next.js preferred. That is the core stack I have shipped in production at Medicoed and Cognitive Sprints.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer II, Content Platforms & Operations, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Joe,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour Software Engineer II posting centers on Node.js and Express, PostgreSQL and REST APIs, with React and Next.js preferred. That is the core stack I have shipped in production at Medicoed and Cognitive Sprints.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Hulu and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "hulu-kathleen-kiss",
@@ -802,11 +855,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "LinkedIn headline",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Kathleen, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I would welcome a brief conversation about whether my background could help with Software Engineer II, Content Platforms & Operations, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Kathleen, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Hulu and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Kathleen,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour Software Engineer II posting centers on Node.js and Express, PostgreSQL and REST APIs, with React and Next.js preferred. That is the core stack I have shipped in production at Medicoed and Cognitive Sprints.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer II, Content Platforms & Operations, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Kathleen,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour Software Engineer II posting centers on Node.js and Express, PostgreSQL and REST APIs, with React and Next.js preferred. That is the core stack I have shipped in production at Medicoed and Cognitive Sprints.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Hulu and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Blocked 2026-12-11: profile More menu has no Connect item (Send profile/Save/Report/Block only, checked live); Message compose is Premium-gated. No invitation or message sent. Full no-demo draft remains queued if a free channel opens."
         }
       ],
       "shared_lead_ids": [],
@@ -821,10 +875,10 @@
           "repo_url": null
         }
       ],
-      "notes": "BLOCKED (not submitted): Disney Phenom form step 'My Information' filled truthfully (country India etc.) and Next attempted 2026-12-10; only Address Line 1 + Postal Code missing. Supply exact street address + postal code to continue (experience/questions/review steps remain).",
-      "next_action": "Address now in profile/identity.yaml (address.line1/line2/city/pincode); then finish and submit under blanket approval (R10 approval recorded in approval_note)",
+      "notes": "BLOCKED (not submitted): Disney Phenom form step 'My Information' filled truthfully (country India etc.) and Next attempted 2026-12-10; only Address Line 1 + Postal Code missing. Supply exact street address + postal code to continue (experience/questions/review steps remain). SUBMITTED 2026-12-11: Disney Phenom confirmation 'Thanks Sparsh! We have all of the information we need. We will be in touch with you soon!' after Terms agreement and final Submit click.",
+      "next_action": "Await Disney response",
       "verification": {
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-11",
         "source_url": "https://join.disneycareers.com/global/en/apply?jobSeqNo=TWNTWDUS10164767EXTERNALENGLOBAL"
       }
     },
@@ -844,10 +898,10 @@
       "location": "Fully Remote, United States (live in country specified)",
       "compensation_raw": "Not published on official JD as scraped",
       "visa_sponsorship": "not_stated",
-      "status": "in_preparation",
+      "status": "applied",
       "research_status": "found_stretch_only",
       "prepared_at": "2026-12-10",
-      "applied_at": null,
+      "applied_at": "2026-12-11",
       "approved_by_user": true,
       "approval_note": "Blanket approval 2026-12-10 ('apply to all companies'); resume built from base.docx clone (36 paras, 12 hyperlinks, sectPr preserved) + value-first cover letter same day.",
       "resume_path": "applications/resumes/allstate-applied-ml-engineer.docx",
@@ -855,7 +909,17 @@
       "form_answers": {
         "findings": "Allstate Workday tenant: Apply -> Autofill with Resume -> Step 1 Create Account/Sign In with Email Address + Password + Verify (password rules listed). NO Google/LinkedIn SSO option on this tenant (unlike Iron Mountain). Cookies declined.",
         "BLOCKER_ACCOUNT": "Creating a password account for the user would require inventing/sharing a password in tool calls and would lock the user out — not done.",
-        "BLOCKER_DATA": "Downstream Workday 'My Information' step would also require Address Line 1 + Postal Code (same blocker as Iron Mountain/Disney), not in repo."
+        "BLOCKER_DATA": "Downstream Workday 'My Information' step would also require Address Line 1 + Postal Code (same blocker as Iron Mountain/Disney), not in repo.",
+        "address_available": "profile/identity.yaml address (X/1431 2nd Floor; Street No. 4 Rajgarh Colony; Delhi 110031; India) — ready to enter once account exists",
+        "status_2026-12-11": "Browser tab left open at Workday Create Account step (Autofill with Resume). Waiting for user to create account with own password in Playwright session. Agent has not created any password/account.",
+        "workday_account": "Created by user personally (own password, in Playwright session, 2026-12-11); agent never handled the password. Agent continued after user said 'done and signed in continue the application'",
+        "resume_autofilled": "applications/resumes/allstate-applied-ml-engineer.docx uploaded to Workday autofill",
+        "how_did_you_hear": "Corporate Website (Workday 'Website' option row-click; verified 1 item selected on Review)",
+        "address": "X/1431 2nd Floor / Street No. 4 Rajgarh Colony / Delhi 110031 / Delhi / India (identity.yaml; Line2 required on this tenant)",
+        "phone": "9717791297 with India (+91) code separate (autofill +91 duplication fixed); Phone Device Type Mobile (autofilled)",
+        "experience_fixes": "Exp2 title/company split (Full Stack Engineer/Medicoed); Degree=Bachelors Degree (this tenant's option label); Role Descriptions replaced with clean text (autofill mixed/illegal chars)",
+        "questions": "legally authorized US=No; future sponsorship=Yes; Allstate agency current/previous=No; Annual Compensation Expectations=left blank (optional, No Response on Review); contact preference=Email",
+        "voluntary_disclosures": "Terms of Use checkbox checked (required to proceed); no EEO self-ID dropdowns were presented on this step"
       },
       "value_proposition": "Deploying GenAI/ML to production in Python — shipped production GenAI/RAG at Medicoed, AI tool-calling agent at Cognitive Sprints.",
       "open_roles": [
@@ -889,11 +953,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Official leadership page (no LinkedIn URL verified)",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Zulfi, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I would welcome a brief conversation about whether my background could help with Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis (R37524), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Zulfi, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Allstate and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Zulfi,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAllstate's posting asks for deploying GenAI and machine learning systems to production in Python. I have shipped production GenAI and RAG systems at Medicoed, plus an AI tool-calling agent at Cognitive Sprints (ElevIQ).\n\nI would welcome a brief conversation about whether my background could help with Applied Machine Learning Engineer Consultant II - Software Engineering Emphasis (R37524), and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Zulfi,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAllstate's posting asks for deploying GenAI and machine learning systems to production in Python. I have shipped production GenAI and RAG systems at Medicoed, plus an AI tool-calling agent at Cognitive Sprints (ElevIQ).\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Allstate and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Blocked 2026-12-11: no LinkedIn person profile found in LinkedIn people search (only the Allstate leadership page already recorded as source). No invitation or message sent."
         },
         {
           "id": "allstate-chris-franzen",
@@ -904,11 +969,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "LinkedIn snippet",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I would welcome a brief conversation about whether my background could help with Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis (R37524), and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Allstate and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Chris,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAllstate's posting asks for deploying GenAI and machine learning systems to production in Python. I have shipped production GenAI and RAG systems at Medicoed, plus an AI tool-calling agent at Cognitive Sprints (ElevIQ).\n\nI would welcome a brief conversation about whether my background could help with Applied Machine Learning Engineer Consultant II - Software Engineering Emphasis (R37524), and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Chris,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAllstate's posting asks for deploying GenAI and machine learning systems to production in Python. I have shipped production GenAI and RAG systems at Medicoed, plus an AI tool-calling agent at Cognitive Sprints (ElevIQ).\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Allstate and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -923,10 +989,10 @@
           "repo_url": null
         }
       ],
-      "notes": "BLOCKED (not submitted): Allstate Workday requires creating an email/password candidate account (no SSO). Agent will not invent/store a user password. User can create the Allstate Workday account themselves (page left open at Create Account, tab 9), supply/confirm address+postal, then agent can continue steps 2-7 under blanket approval — or user completes it directly.",
-      "next_action": "User: create Allstate Workday account with own password; address is in profile/identity.yaml (address.line1/line2/city/pincode); agent then resumes application",
+      "notes": "BLOCKED (not submitted): Allstate Workday requires creating an email/password candidate account (no SSO). Agent will not invent/store a user password. User can create the Allstate Workday account themselves (page left open at Create Account, tab 9), supply/confirm address+postal, then agent can continue steps 2-7 under blanket approval — or user completes it directly. Update 2026-12-11: address blocker resolved via identity.yaml; remaining blocker is only the user-created Workday password account. SUBMITTED 2026-12-11: Workday completion page jobTasks/completed/application (Candidate Home) after Review verified (No/Yes/No/Email/Terms Yes).",
+      "next_action": "Await Allstate response",
       "verification": {
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-11",
         "source_url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---GA-Remote/Applied-Machine-Learning-Engineer-Consultant-II---Software-Engineering-Emphasis_R37524-1/apply"
       }
     },
@@ -976,26 +1042,28 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "LinkedIn headline 10 Dec 2026",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Courtney, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I would welcome a brief conversation about whether my background could help with Seon, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Courtney, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Seon and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Courtney,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I built semantic scoring and RAG over 100+ page PDFs. That experience is relevant to the measurable fuzzy-match and screening-quality work described in SEON's AML Search Quality posting. I know that role is senior, so I am reaching out to the talent community rather than applying directly.\n\nI would welcome a brief conversation about whether my background could help with Seon, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Courtney,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I built semantic scoring and RAG over 100+ page PDFs. That experience is relevant to the measurable fuzzy-match and screening-quality work described in SEON's AML Search Quality posting. I know that role is senior, so I am reaching out to the talent community rather than applying directly.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Seon and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "seon-tamas-kadar",
           "name": "Tamás Kádár",
           "title": "Co-founder & CEO, SEON",
-          "profile_url": "https://seon.io/about-us/",
+          "profile_url": "https://www.linkedin.com/in/tomkadar",
           "source_url": "https://seon.io/about-us/",
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Official About page names co-founders, Kádár CEO",
-          "outreach_status": "not_sent",
+          "outreach_status": "sent",
           "outreach_drafts": {
-            "without_demo_project": "Hi Tamás, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I would welcome a brief conversation about whether my background could help with Seon, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Tamás, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Seon and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Tamás,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I built semantic scoring and RAG over 100+ page PDFs. That experience is relevant to the measurable fuzzy-match and screening-quality work described in SEON's AML Search Quality posting. I know that role is senior, so I am reaching out to the talent community rather than applying directly.\n\nI would welcome a brief conversation about whether my background could help with Seon, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Tamás,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I built semantic scoring and RAG over 100+ page PDFs. That experience is relevant to the measurable fuzzy-match and screening-quality work described in SEON's AML Search Quality posting. I know that role is senior, so I am reaching out to the talent community rather than applying directly.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Seon and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted. UPDATE 2026-12-11: invitation accepted same day (profile 3rd->1st; pending count 32->31). Full no-demo draft sent verbatim via LinkedIn Message; delivery verified in Messaging conversation preview ('You: Hi Tamás, I'm Sparsh Jain... fuzzy-match...'). First send attempt from profile overlay did not land (composer retained draft); re-sent via profile Message compose with Ctrl+Enter and verified in inbox thread."
         }
       ],
       "shared_lead_ids": [],
@@ -1055,11 +1123,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "LinkedIn headline",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Britt, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I would welcome a brief conversation about whether my background could help with AirMethod, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Britt, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to AirMethod and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Britt,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nI am reaching out to join Air Methods' talent community. At Medicoed I shipped production RAG and semantic scoring over 100+ page clinical documents, the same kind of RAG and semantic-layer work your AI data posting describes, in a clinical context adjacent to healthcare.\n\nI would welcome a brief conversation about whether my background could help with AirMethod, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Britt,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nI am reaching out to join Air Methods' talent community. At Medicoed I shipped production RAG and semantic scoring over 100+ page clinical documents, the same kind of RAG and semantic-layer work your AI data posting describes, in a clinical context adjacent to healthcare.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to AirMethod and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "airmethod-desiree-clark",
@@ -1070,11 +1139,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "LinkedIn profile statement",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Desiree, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I would welcome a brief conversation about whether my background could help with AirMethod, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Desiree, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to AirMethod and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Desiree,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nI am reaching out to join Air Methods' talent community. At Medicoed I shipped production RAG and semantic scoring over 100+ page clinical documents, the same kind of RAG and semantic-layer work your AI data posting describes, in a clinical context adjacent to healthcare.\n\nI would welcome a brief conversation about whether my background could help with AirMethod, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Desiree,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nI am reaching out to join Air Methods' talent community. At Medicoed I shipped production RAG and semantic scoring over 100+ page clinical documents, the same kind of RAG and semantic-layer work your AI data posting describes, in a clinical context adjacent to healthcare.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to AirMethod and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1184,11 +1254,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "LinkedIn profile timeline Feb 2025-present; headline 'Talent Acquisition Lead' refers to prior role",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Molly, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with Lario, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Molly, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Lario and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Molly,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I architected the ElevIQ AI tool-calling agent from a blank repository. That matches Liatrio's forward-deployed work embedding full-stack and RAG or agentic workflows inside enterprise client teams. I know the current openings are senior, so I wanted to introduce myself early.\n\nI would welcome a brief conversation about whether my background could help with Lario, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Molly,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I architected the ElevIQ AI tool-calling agent from a blank repository. That matches Liatrio's forward-deployed work embedding full-stack and RAG or agentic workflows inside enterprise client teams. I know the current openings are senior, so I wanted to introduce myself early.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Lario and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "lario-tim-short",
@@ -1199,11 +1270,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "LinkedIn headline",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Tim, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with Lario, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Tim, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Lario and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Tim,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I architected the ElevIQ AI tool-calling agent from a blank repository. That matches Liatrio's forward-deployed work embedding full-stack and RAG or agentic workflows inside enterprise client teams. I know the current openings are senior, so I wanted to introduce myself early.\n\nI would welcome a brief conversation about whether my background could help with Lario, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Tim,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I architected the ElevIQ AI tool-calling agent from a blank repository. That matches Liatrio's forward-deployed work embedding full-stack and RAG or agentic workflows inside enterprise client teams. I know the current openings are senior, so I wanted to introduce myself early.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Lario and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1274,11 +1346,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Official press page founder bio + LinkedIn",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Bryan, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I would welcome a brief conversation about whether my background could help with Onalyt, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Bryan, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Onalyt and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Bryan,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I built the ElevIQ AI tool-calling agent, and at Medicoed I built RAG over 100+ page documents. That is the same AI integration work the Oneleet posting describes, including AI endpoints, context gathering and a React interface for AI insights. I know the role asks for 5+ years, so this is an introduction rather than a direct application.\n\nI would welcome a brief conversation about whether my background could help with Onalyt, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Bryan,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I built the ElevIQ AI tool-calling agent, and at Medicoed I built RAG over 100+ page documents. That is the same AI integration work the Oneleet posting describes, including AI endpoints, context gathering and a React interface for AI insights. I know the role asks for 5+ years, so this is an introduction rather than a direct application.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Onalyt and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Blocked 2026-12-11: profile More menu has no Connect item (checked live); Message compose is Premium-gated. No invitation or message sent. Full no-demo draft remains queued if a free channel opens."
         },
         {
           "id": "onalyt-erik-vogelzang",
@@ -1289,11 +1362,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Same official press page",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Erik, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I would welcome a brief conversation about whether my background could help with Onalyt, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Erik, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Onalyt and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Erik,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I built the ElevIQ AI tool-calling agent, and at Medicoed I built RAG over 100+ page documents. That is the same AI integration work the Oneleet posting describes, including AI endpoints, context gathering and a React interface for AI insights. I know the role asks for 5+ years, so this is an introduction rather than a direct application.\n\nI would welcome a brief conversation about whether my background could help with Onalyt, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Erik,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Cognitive Sprints I built the ElevIQ AI tool-calling agent, and at Medicoed I built RAG over 100+ page documents. That is the same AI integration work the Oneleet posting describes, including AI endpoints, context gathering and a React interface for AI insights. I know the role asks for 5+ years, so this is an introduction rather than a direct application.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Onalyt and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1366,16 +1440,17 @@
           "id": "a-place-for-mom-jason-conley",
           "name": "Jason Conley",
           "title": "Chief Technology Officer, A Place for Mom",
-          "profile_url": "https://www.aplaceformom.com/about/leadership",
+          "profile_url": "https://www.linkedin.com/in/jason-conley-2b4994",
           "source_url": "https://www.aplaceformom.com/about/leadership",
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Official Executive Leadership page (no LinkedIn URL verified)",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Jason, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with A Place for Mom, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Jason, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to A Place for Mom and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Jason,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation. That aligns with A Place for Mom's Next.js and Node stack and the LLM-backed retrieval focus in its engineering postings, even though the current openings are senior.\n\nI would welcome a brief conversation about whether my background could help with A Place for Mom, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Jason,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation. That aligns with A Place for Mom's Next.js and Node stack and the LLM-backed retrieval focus in its engineering postings, even though the current openings are senior.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to A Place for Mom and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "a-place-for-mom-emee-kovesdi",
@@ -1386,11 +1461,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "LinkedIn headline + own post announcing Head of TA role",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Emee, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I would welcome a brief conversation about whether my background could help with A Place for Mom, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Emee, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to A Place for Mom and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Emee,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation. That aligns with A Place for Mom's Next.js and Node stack and the LLM-backed retrieval focus in its engineering postings, even though the current openings are senior.\n\nI would welcome a brief conversation about whether my background could help with A Place for Mom, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Emee,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAt Medicoed I shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation. That aligns with A Place for Mom's Next.js and Node stack and the LLM-backed retrieval focus in its engineering postings, even though the current openings are senior.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to A Place for Mom and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1458,11 +1534,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "CEO appointment news + LinkedIn",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Neil, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I would welcome a brief conversation about whether my background could help with Woolpert, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Neil, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Woolpert and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Neil,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nWoolpert's CSIS posting calls for hands-on Python and Node AI and ML delivery to clients. My Medicoed RAG and semantic-scoring work and the ElevIQ tool-calling agent follow the same delivery pattern, at an earlier-career level.\n\nI would welcome a brief conversation about whether my background could help with Woolpert, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Neil,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nWoolpert's CSIS posting calls for hands-on Python and Node AI and ML delivery to clients. My Medicoed RAG and semantic-scoring work and the ElevIQ tool-calling agent follow the same delivery pattern, at an earlier-career level.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Woolpert and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "woolpert-chris-stoffran",
@@ -1473,11 +1550,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "LinkedIn snippet",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I would welcome a brief conversation about whether my background could help with Woolpert, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Chris, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Woolpert and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Chris,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nWoolpert's CSIS posting calls for hands-on Python and Node AI and ML delivery to clients. My Medicoed RAG and semantic-scoring work and the ElevIQ tool-calling agent follow the same delivery pattern, at an earlier-career level.\n\nI would welcome a brief conversation about whether my background could help with Woolpert, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Chris,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nWoolpert's CSIS posting calls for hands-on Python and Node AI and ML delivery to clients. My Medicoed RAG and semantic-scoring work and the ElevIQ tool-calling agent follow the same delivery pattern, at an earlier-career level.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Woolpert and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1569,11 +1647,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "India TA leader snippet",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Priyanka, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I would welcome a brief conversation about whether my background could help with 3M, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Priyanka, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to 3M and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Priyanka,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\n3M's Bengaluru postings list RAG architectures, embeddings and vector search, document parsing and AI agents. My Medicoed RAG work over 100+ page PDFs and the ElevIQ tool-calling agent map directly to that stack. I know those roles are on-site and senior, so I am introducing myself rather than applying.\n\nI would welcome a brief conversation about whether my background could help with 3M, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Priyanka,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\n3M's Bengaluru postings list RAG architectures, embeddings and vector search, document parsing and AI agents. My Medicoed RAG work over 100+ page PDFs and the ElevIQ tool-calling agent map directly to that stack. I know those roles are on-site and senior, so I am introducing myself rather than applying.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to 3M and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "3m-john-banovetz",
@@ -1584,11 +1663,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "Tech leadership; title currency uncertain - verify before outreach",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi John, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I would welcome a brief conversation about whether my background could help with 3M, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi John, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. 3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior). I have not built a demo for this yet, but I could build a small proof-of-concept tailored to 3M and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi John,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\n3M's Bengaluru postings list RAG architectures, embeddings and vector search, document parsing and AI agents. My Medicoed RAG work over 100+ page PDFs and the ElevIQ tool-calling agent map directly to that stack. I know those roles are on-site and senior, so I am introducing myself rather than applying.\n\nI would welcome a brief conversation about whether my background could help with 3M, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi John,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\n3M's Bengaluru postings list RAG architectures, embeddings and vector search, document parsing and AI agents. My Medicoed RAG work over 100+ page PDFs and the ElevIQ tool-calling agent map directly to that stack. I know those roles are on-site and senior, so I am introducing myself rather than applying.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to 3M and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1658,26 +1738,28 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "LinkedIn + acquisition article titles",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Vishal, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I would welcome a brief conversation about whether my background could help with Infracloud, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Vishal, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Infracloud and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Vishal,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nImproving sells agent creation and deployment plus machine learning on proprietary client data. My ElevIQ tool-calling agent, built from a blank repository, and my Medicoed RAG work over 100+ page PDFs map directly to that client-delivery work.\n\nI would welcome a brief conversation about whether my background could help with Infracloud, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Vishal,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nImproving sells agent creation and deployment plus machine learning on proprietary client data. My ElevIQ tool-calling agent, built from a blank repository, and my Medicoed RAG work over 100+ page PDFs map directly to that client-delivery work.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Infracloud and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "infracloud-girish-shilamkar",
           "name": "Girish Shilamkar",
           "title": "President, Improving Pune / Founder & CEO, InfraCloud",
-          "profile_url": "https://www.improving.com/profile/girish-shilamkar/",
+          "profile_url": "https://www.linkedin.com/in/girishshilamkar",
           "source_url": "https://www.improving.com/careers/india/",
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Improving careers India page + acquisition article",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Girish, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I would welcome a brief conversation about whether my background could help with Infracloud, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Girish, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Infracloud and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Girish,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nImproving sells agent creation and deployment plus machine learning on proprietary client data. My ElevIQ tool-calling agent, built from a blank repository, and my Medicoed RAG work over 100+ page PDFs map directly to that client-delivery work.\n\nI would welcome a brief conversation about whether my background could help with Infracloud, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Girish,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nImproving sells agent creation and deployment plus machine learning on proprietary client data. My ElevIQ tool-calling agent, built from a blank repository, and my Medicoed RAG work over 100+ page PDFs map directly to that client-delivery work.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Infracloud and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1736,11 +1818,12 @@
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Co-founder/CTO public profile",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Dharmesh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I would welcome a brief conversation about whether my background could help with HubSpot, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Dharmesh, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to HubSpot and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Dharmesh,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nHubSpot's Breeze posting centers on agent orchestration, tool execution, memory and context, and RAG. That is functionally the same work as my ElevIQ agent and Medicoed semantic scoring, even though the open Principal title is well above my current level. I would value being considered for your talent community or future early-career openings.\n\nI would welcome a brief conversation about whether my background could help with HubSpot, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Dharmesh,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nHubSpot's Breeze posting centers on agent orchestration, tool execution, memory and context, and RAG. That is functionally the same work as my ElevIQ agent and Medicoed semantic scoring, even though the open Principal title is well above my current level. I would value being considered for your talent community or future early-career openings.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to HubSpot and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         },
         {
           "id": "hubspot-angie-d-alli",
@@ -1751,11 +1834,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "Early-talent remit but US/Canada scope",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Angie, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I would welcome a brief conversation about whether my background could help with HubSpot, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Angie, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to HubSpot and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Angie,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nHubSpot's Breeze posting centers on agent orchestration, tool execution, memory and context, and RAG. That is functionally the same work as my ElevIQ agent and Medicoed semantic scoring, even though the open Principal title is well above my current level. I would value being considered for your talent community or future early-career openings.\n\nI would welcome a brief conversation about whether my background could help with HubSpot, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Angie,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nHubSpot's Breeze posting centers on agent orchestration, tool execution, memory and context, and RAG. That is functionally the same work as my ElevIQ agent and Medicoed semantic scoring, even though the open Principal title is well above my current level. I would value being considered for your talent community or future early-career openings.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to HubSpot and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1814,26 +1898,28 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": ".rs entity; headline emphasises Abstract Machines - verify currency before outreach",
-          "outreach_status": "not_sent",
+          "outreach_status": "sent",
           "outreach_drafts": {
-            "without_demo_project": "Hi Drasko, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I would welcome a brief conversation about whether my background could help with Ultraviolet, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Drasko, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Ultraviolet and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Drasko,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nUltraviolet works on confidential computing and sovereign AI, which means running AI over sensitive data safely. At Medicoed I shipped RAG and semantic scoring over clinical PDFs, the same problem of AI over sensitive documents. I am contacting the .rs team specifically, since the senior security roles at the similarly named US firm are not a fit for my profile.\n\nI would welcome a brief conversation about whether my background could help with Ultraviolet, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Drasko,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nUltraviolet works on confidential computing and sovereign AI, which means running AI over sensitive data safely. At Medicoed I shipped RAG and semantic scoring over clinical PDFs, the same problem of AI over sensitive documents. I am contacting the .rs team specifically, since the senior security roles at the similarly named US firm are not a fit for my profile.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Ultraviolet and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted. UPDATE 2026-12-11: invitation accepted (profile now 1st degree; pending count 26->25). Full no-demo draft sent verbatim via LinkedIn Message same day; delivery verified in Messaging conversation preview ('You: Hi Drasko, I'm Sparsh Jain... Ultraviolet works on confidential computing...')."
         },
         {
           "id": "ultraviolet-ira-goldstein",
           "name": "Ira Goldstein",
           "title": "CEO, UltraViolet Cyber",
-          "profile_url": "https://www.uvcyber.com/about/leadership/ira-goldstein",
+          "profile_url": "https://www.linkedin.com/in/goldsteinira",
           "source_url": "https://www.uvcyber.com/about/leadership/ira-goldstein",
           "verified_at": "2026-12-10",
           "confidence": "high",
           "relevance": "Cyber entity only; roles senior security/sales US-scoped, poor SWE fit",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Ira, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I would welcome a brief conversation about whether my background could help with Ultraviolet, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Ira, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. .rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to Ultraviolet and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Ira,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nUltraviolet works on confidential computing and sovereign AI, which means running AI over sensitive data safely. At Medicoed I shipped RAG and semantic scoring over clinical PDFs, the same problem of AI over sensitive documents. I am contacting the .rs team specifically, since the senior security roles at the similarly named US firm are not a fit for my profile.\n\nI would welcome a brief conversation about whether my background could help with Ultraviolet, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Ira,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nUltraviolet works on confidential computing and sovereign AI, which means running AI over sensitive data safely. At Medicoed I shipped RAG and semantic scoring over clinical PDFs, the same problem of AI over sensitive documents. I am contacting the .rs team specifically, since the senior security roles at the similarly named US firm are not a fit for my profile.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Ultraviolet and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1892,11 +1978,12 @@
           "verified_at": "2026-12-10",
           "confidence": "medium",
           "relevance": "India entity only; site is placeholder, profile-based credibility",
-          "outreach_status": "not_sent",
+          "outreach_status": "approved_to_send",
           "outreach_drafts": {
-            "without_demo_project": "Hi Anchit, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo. I would welcome a brief conversation about whether my background could help with HumanLabs, and I can share my tailored resume and verified work samples. — Sparsh Jain (https://github.com/SplinterSword)",
-            "with_demo_project": "Hi Anchit, I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience. Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo. I have not built a demo for this yet, but I could build a small proof-of-concept tailored to HumanLabs and walk you through it live if that would be useful. — Sparsh Jain (https://github.com/SplinterSword)"
-          }
+            "without_demo_project": "Hi Anchit,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour profile describes building reliable AI systems that solve real operational problems, not AI demos. That is aligned with how I built and shipped ElevIQ from a blank repository at Cognitive Sprints. I would welcome a conversation about whether that approach could be useful to Human Labs.\n\nI would welcome a brief conversation about whether my background could help with HumanLabs, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Anchit,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour profile describes building reliable AI systems that solve real operational problems, not AI demos. That is aligned with how I built and shipped ElevIQ from a blank repository at Cognitive Sprints. I would welcome a conversation about whether that approach could be useful to Human Labs.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to HumanLabs and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Connection request sent 2026-12-11 via LinkedIn (bare connect, no note added; verified in Invitation Manager Sent list, 26 total that day). Full no-demo outreach draft has NOT been delivered yet (cold-message compose is Premium-gated on free LinkedIn); send the drafted message verbatim once the invitation is accepted."
         }
       ],
       "shared_lead_ids": [],
@@ -1953,6 +2040,461 @@
       "verification": {
         "checked_at": "2026-12-10",
         "source_url": null
+      }
+    },
+    {
+      "id": "outmarket-ai-software-engineer",
+      "company": "Outmarket AI",
+      "company_aliases": [],
+      "company_website": "https://outmarket.ai/",
+      "company_summary": "Outmarket AI (AI company hiring remote US/India software engineers; see live Ashby posting).",
+      "role_title": "Software Engineer",
+      "role_summary": "1-3 years software engineering; Python and/or TypeScript + SQL; RAG/embeddings/vector search/tool-using agents required; React, Postgres, pgvector bonus.",
+      "job_url": "https://jobs.ashbyhq.com/outmarket/10a2487a-1594-4400-8404-9ad2e96eb253",
+      "source_board": "Ashby",
+      "location": "Remote US; Remote India",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "value_proposition": "Direct hit: Medicoed RAG over 100+ page PDFs plus semantic scoring, and ElevIQ tool-calling agent, match the required RAG/eval/agents work almost verbatim.",
+      "resume_path": "applications/resumes/outmarket-ai-software-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/outmarket.md",
+      "leads": [
+        {
+          "id": "outmarket-ai-vishal-sankhla",
+          "name": "Vishal Sankhla",
+          "title": "Co-Founder & CEO",
+          "profile_url": "https://www.linkedin.com/in/vishalsankhla",
+          "source_url": "https://outmarket.ai/careers/full-stack-ai-engineer",
+          "verified_at": "2026-12-11",
+          "confidence": "high",
+          "relevance": "Named Founder & CEO on Outmarket careers page",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Vishal,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nOutmarket needs engineers who can build RAG, embeddings and tool-using agents in production. At Medicoed I shipped a RAG engine over 100+ page PDFs with semantic chunking and pgvector retrieval, and at Cognitive Sprints I built an AI agent with tool-calling over live organization data.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer at Outmarket AI, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Vishal,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nOutmarket needs engineers who can build RAG, embeddings and tool-using agents in production. At Medicoed I shipped a RAG engine over 100+ page PDFs with semantic chunking and pgvector retrieval, and at Cognitive Sprints I built an AI agent with tool-calling over live organization data.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Outmarket AI and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": " Connection request sent 2026-12-11 via LinkedIn (bare connect, no note; identity contents/company verified on profile before connecting). Full no-demo draft queued to send verbatim on acceptance."
+        },
+        {
+          "id": "outmarket-ai-anshu-jain",
+          "name": "Anshu Jain",
+          "title": "Co-Founder & CTO (per company careers page)",
+          "profile_url": "https://www.linkedin.com/in/anshujain",
+          "source_url": "https://outmarket.ai/careers/full-stack-ai-engineer",
+          "verified_at": "2026-12-11",
+          "confidence": "medium",
+          "relevance": "Named Co-Founder & CTO on careers page; LinkedIn snippet itself does not state the Outmarket title",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Anshu,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nOutmarket needs engineers who can build RAG, embeddings and tool-using agents in production. At Medicoed I shipped a RAG engine over 100+ page PDFs with semantic chunking and pgvector retrieval, and at Cognitive Sprints I built an AI agent with tool-calling over live organization data.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer at Outmarket AI, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Anshu,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nOutmarket needs engineers who can build RAG, embeddings and tool-using agents in production. At Medicoed I shipped a RAG engine over 100+ page PDFs with semantic chunking and pgvector retrieval, and at Cognitive Sprints I built an AI agent with tool-calling over live organization data.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Outmarket AI and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": " Connection request sent 2026-12-11 via LinkedIn (bare connect, no note; identity contents/company verified on profile before connecting). Full no-demo draft queued to send verbatim on acceptance."
+        }
+      ],
+      "entry_type": "role",
+      "research_status": null,
+      "status": "applied",
+      "prepared_at": "2026-12-11",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Batch approval 2026-12-11: user selected 'Recommended 7' from presented shortlist (Outmarket, Commure, Silstone, CSC Generation, M3 USA, Optimizely, Tripleblue) after Dec 10 blanket apply instruction.",
+      "form_answers": {
+        "name": "Sparsh Jain",
+        "email": "sparshj2003@gmail.com",
+        "resume_attached": "applications/resumes/outmarket-ai-software-engineer.docx",
+        "what_interests_you_about_outmarket": "Custom Ashby answer citing Medicoed RAG (100+ page PDFs, pgvector, semantic scoring + LLM evaluation) and ElevIQ tool-calling agent; Remote India fit noted."
+      },
+      "open_roles": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11: Ashby Success page 'Your application was successfully submitted. We'll contact you if there are next steps.'",
+      "next_action": "Await Outmarket response; connection requests to leads to follow in batch",
+      "verification": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://jobs.ashbyhq.com/outmarket/10a2487a-1594-4400-8404-9ad2e96eb253/application"
+      }
+    },
+    {
+      "id": "commure-software-engineer",
+      "company": "Commure",
+      "company_aliases": [],
+      "company_website": "https://www.commure.com/",
+      "company_summary": "Commure builds healthcare AI agents and ambient AI platform (per live posting and company site).",
+      "role_title": "Software Engineer (India)",
+      "role_summary": "1+ years professional experience; Bengaluru listed, Remote location type, US-aligned hours; Python, JavaScript, React, SQL; healthcare AI agents.",
+      "job_url": "https://jobs.ashbyhq.com/commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
+      "source_board": "Ashby",
+      "location": "Bengaluru, India (Remote)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "value_proposition": "Medicoed healthcare AI overlap is unusually specific: clinical simulation, RAG over clinical PDFs, semantic scoring, LiveKit conferencing.",
+      "resume_path": "applications/resumes/commure-software-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/commure.md",
+      "leads": [
+        {
+          "id": "commure-tanay-tandon",
+          "name": "Tanay Tandon",
+          "title": "CEO",
+          "profile_url": "https://www.linkedin.com/in/tanaytandon",
+          "source_url": "https://www.commure.com/blog/commure-nexus-the-intersection-of-ai-innovation-and-healthcare-transformation",
+          "verified_at": "2026-12-11",
+          "confidence": "high",
+          "relevance": "CEO named on company blog",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Tanay,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nCommure builds healthcare AI agents for clinical workflows. At Medicoed I shipped a 35+ screen clinical simulation, a RAG engine over 100+ page clinical PDFs, and LiveKit conferencing for 10+ participants, so I know this domain from building inside it.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer (India) at Commure, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Tanay,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nCommure builds healthcare AI agents for clinical workflows. At Medicoed I shipped a 35+ screen clinical simulation, a RAG engine over 100+ page clinical PDFs, and LiveKit conferencing for 10+ participants, so I know this domain from building inside it.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Commure and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Blocked 2026-12-11: profile More menu has no Connect item (checked live); no invitation or message sent."
+        },
+        {
+          "id": "commure-dhruv-parthasarathy",
+          "name": "Dhruv Parthasarathy",
+          "title": "CTO",
+          "profile_url": "https://www.linkedin.com/in/dhruv-parthasarathy-0b29b658",
+          "source_url": "https://www.commure.com/blog/every-healthcare-organization-will-be-a-technology-company-in-the-future",
+          "verified_at": "2026-12-11",
+          "confidence": "medium",
+          "relevance": "CTO named on company blog (blog spells surname Parthasarthy; LinkedIn uses Parthasarathy)",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Dhruv,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nCommure builds healthcare AI agents for clinical workflows. At Medicoed I shipped a 35+ screen clinical simulation, a RAG engine over 100+ page clinical PDFs, and LiveKit conferencing for 10+ participants, so I know this domain from building inside it.\n\nI would welcome a brief conversation about whether my background could help with Software Engineer (India) at Commure, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Dhruv,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nCommure builds healthcare AI agents for clinical workflows. At Medicoed I shipped a 35+ screen clinical simulation, a RAG engine over 100+ page clinical PDFs, and LiveKit conferencing for 10+ participants, so I know this domain from building inside it.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Commure and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": " Connection request sent 2026-12-11 via LinkedIn (bare connect, no note; identity contents/company verified on profile before connecting). Full no-demo draft queued to send verbatim on acceptance."
+        }
+      ],
+      "entry_type": "role",
+      "research_status": null,
+      "status": "applied",
+      "prepared_at": "2026-12-11",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Batch approval 2026-12-11: user selected 'Recommended 7' from presented shortlist (Outmarket, Commure, Silstone, CSC Generation, M3 USA, Optimizely, Tripleblue) after Dec 10 blanket apply instruction.",
+      "form_answers": {
+        "name": "Sparsh Jain",
+        "email": "sparshj2003@gmail.com",
+        "linkedin": "https://linkedin.com/in/sparsh-jain2003",
+        "resume_attached": "applications/resumes/commure-software-engineer.docx",
+        "sponsorship_to_work_in_us": "Yes (as worded); conditional detail filled: no sponsorship needed for this India role (authorized in India), would require sponsorship for any future US-based work, no deadlines",
+        "how_did_you_hear": "Company Website",
+        "eeo": "left blank (explicitly voluntary)"
+      },
+      "open_roles": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11: Ashby Success page 'Hi! Thanks for your interest in Commure. Your application has been received...'. First submit bounced on conditional sponsorship-specify field, which was filled truthfully and resubmitted successfully.",
+      "next_action": "Await Commure response; connection requests to leads in batch",
+      "verification": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://jobs.ashbyhq.com/commure/b7f99d0b-e511-41ba-a585-ce636f454e99/application"
+      }
+    },
+    {
+      "id": "silstone-health-junior-ai-engineer",
+      "company": "Silstone Health",
+      "company_aliases": [],
+      "company_website": "https://www.silstonehealth.com/",
+      "company_summary": "Silstone Health hiring Junior AI Engineer (Wellfound posting, remote; exact hires-in geo inconsistent on posting).",
+      "role_title": "Junior AI Engineer",
+      "role_summary": "1-2 years AI/ML; Python, GenAI, RAG, agentic AI, vector DBs; public GitHub AI/RAG projects mandatory per posting.",
+      "job_url": "https://wellfound.com/jobs/4562447-junior-ai-engineer",
+      "source_board": "Wellfound",
+      "location": "Remote (posting geo inconsistent, flagged)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "value_proposition": "ElevIQ tool-calling agent plus Medicoed RAG and semantic scoring match the exact skill list; healthcare domain overlap.",
+      "resume_path": "applications/resumes/silstone-health-junior-ai-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/silstone-health.md",
+      "leads": [
+        {
+          "id": "silstone-health-nk-sharma",
+          "name": "NK Sharma",
+          "title": "Country Head India at Silstone Health & Doctus tech",
+          "profile_url": "https://in.linkedin.com/in/nk-sharma-08b67a179",
+          "source_url": "https://in.linkedin.com/in/nk-sharma-08b67a179",
+          "verified_at": "2026-12-11",
+          "confidence": "medium",
+          "relevance": "Title as shown on LinkedIn profile in search results",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi NK,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nSilstone Health is hiring a junior AI engineer with hands-on Python, GenAI and RAG experience. At Medicoed I shipped RAG over 100+ page clinical PDFs with semantic scoring, and at Cognitive Sprints I built a tool-calling AI agent over live organization data.\n\nI would welcome a brief conversation about whether my background could help with Junior AI Engineer at Silstone Health, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi NK,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nSilstone Health is hiring a junior AI engineer with hands-on Python, GenAI and RAG experience. At Medicoed I shipped RAG over 100+ page clinical PDFs with semantic scoring, and at Cognitive Sprints I built a tool-calling AI agent over live organization data.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Silstone Health and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": " Connection request sent 2026-12-11 via LinkedIn (bare connect, no note; identity contents/company verified on profile before connecting). Full no-demo draft queued to send verbatim on acceptance."
+        }
+      ],
+      "entry_type": "role",
+      "research_status": null,
+      "status": "applied",
+      "prepared_at": "2026-12-11",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Batch approval 2026-12-11: user selected 'Recommended 7' from presented shortlist (Outmarket, Commure, Silstone, CSC Generation, M3 USA, Optimizely, Tripleblue) after Dec 10 blanket apply instruction.",
+      "form_answers": {
+        "wellfound_profile_updates_2026-12-11": "Years of experience <1 Year -> 2 Years (react-select; Overview last-updated refreshed to Dec 11, 2026); Preferences: US sponsorship No->Yes, US authorized Yes->No, desired salary currency USD $40,000 -> Indian Rupees 2,000,000 (user-confirmed figure, saved); locations +India chip; Culture 'Looking for' rewrite attempted twice but Wellfound did not persist it (Save click + reload reverted to student-era text — left as-is, recorded honestly); Resume tab: replaced Sparsh_Jain_Resume_Octogen.pdf with silstone-health-junior-ai-engineer.docx ('Your resume has been updated!')",
+        "application_channel": "Wellfound logged-in Apply dialog (autoOpen): profile-supplied resume/location; interest textbox filled with Silstone cover-letter core text",
+        "confirmation": "Submit clicked; toast 'Your application to Silstone Health will be sent in a few minutes. Undo 4:48'; verified in /jobs/applications Ongoing list: Silstone Health / Junior AI Engineer / Scheduled / Undo countdown"
+      },
+      "open_roles": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. BLOCKED 2026-12-11 at Wellfound apply dialog (password account creation, no SSO). User to create/log into Wellfound account personally in Playwright session; then agent completes dialog (location Delhi, years experience, desired salary - user to confirm figure, US auth No / sponsorship Yes, interest text, resume upload) and submits under batch approval. SUBMITTED 2026-12-11 via Wellfound (user-created account, logged in by user; agent never handled password). See form_answers.wellfound_profile_updates_2026-12-11 for profile changes made before applying, per user instruction to update profile first.",
+      "next_action": "Await Silstone response (NK Sharma connection already sent 2026-12-11 in leads batch)",
+      "verification": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://wellfound.com/jobs/applications"
+      }
+    },
+    {
+      "id": "csc-generation-junior-software-engineer",
+      "company": "CSC Generation",
+      "company_aliases": [
+        "CSC Generation (One Kings Lane IT)"
+      ],
+      "company_website": "https://www.cscgeneration.com/careers",
+      "company_summary": "CSC Generation hiring Junior Software Engineer (Lever posting, remote US or Canada).",
+      "role_title": "Junior Software Engineer",
+      "role_summary": "0-3 years or coursework/projects; JavaScript/TypeScript, React frontend, Node backend, REST APIs; Express/Next.js preferred.",
+      "job_url": "https://jobs.lever.co/cscgeneration-2/61ba3ce6-b92b-45b4-932d-0c66e5e19185",
+      "source_board": "Lever",
+      "location": "Remote (US or Canada)",
+      "compensation_raw": "Not published in posting excerpt retrieved",
+      "visa_sponsorship": "not_stated",
+      "value_proposition": "Textbook level and stack match: React/TypeScript frontend, Node backend, REST APIs, end-to-end shipping solo at Cognitive Sprints and Medicoed.",
+      "resume_path": "applications/resumes/csc-generation-junior-software-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/csc-generation.md",
+      "leads": [
+        {
+          "id": "csc-generation-andrew-templeton",
+          "name": "Andrew Templeton",
+          "title": "Group CTO",
+          "profile_url": "https://www.linkedin.com/in/the-andrew-templeton",
+          "source_url": "https://www.linkedin.com/in/the-andrew-templeton",
+          "verified_at": "2026-12-11",
+          "confidence": "high",
+          "relevance": "Group CTO title on LinkedIn profile in search results",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Andrew,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour junior posting asks for TypeScript, React frontend and Node backend work. At Cognitive Sprints I shipped a full React and Node platform solo, and at Medicoed I built a 35+ screen React application with PostgreSQL-backed services.\n\nI would welcome a brief conversation about whether my background could help with Junior Software Engineer at CSC Generation, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Andrew,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour junior posting asks for TypeScript, React frontend and Node backend work. At Cognitive Sprints I shipped a full React and Node platform solo, and at Medicoed I built a 35+ screen React application with PostgreSQL-backed services.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to CSC Generation and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": " Connection request sent 2026-12-11 via LinkedIn (bare connect, no note; identity contents/company verified on profile before connecting). Full no-demo draft queued to send verbatim on acceptance."
+        },
+        {
+          "id": "csc-generation-rafael-galbe",
+          "name": "Rafael Galbe",
+          "title": "Engineering Manager",
+          "profile_url": "https://ca.linkedin.com/in/rafael-galbe",
+          "source_url": "https://ca.linkedin.com/in/rafael-galbe",
+          "verified_at": "2026-12-11",
+          "confidence": "medium",
+          "relevance": "Engineering Manager title on LinkedIn profile in search results",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Rafael,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour junior posting asks for TypeScript, React frontend and Node backend work. At Cognitive Sprints I shipped a full React and Node platform solo, and at Medicoed I built a 35+ screen React application with PostgreSQL-backed services.\n\nI would welcome a brief conversation about whether my background could help with Junior Software Engineer at CSC Generation, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Rafael,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour junior posting asks for TypeScript, React frontend and Node backend work. At Cognitive Sprints I shipped a full React and Node platform solo, and at Medicoed I built a 35+ screen React application with PostgreSQL-backed services.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to CSC Generation and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": " Connection request sent 2026-12-11 via LinkedIn (bare connect, no note; identity contents/company verified on profile before connecting). Full no-demo draft queued to send verbatim on acceptance."
+        }
+      ],
+      "entry_type": "role",
+      "research_status": null,
+      "status": "expired",
+      "prepared_at": "2026-12-11",
+      "applied_at": null,
+      "approved_by_user": true,
+      "approval_note": "Batch approval 2026-12-11: user selected 'Recommended 7' from presented shortlist (Outmarket, Commure, Silstone, CSC Generation, M3 USA, Optimizely, Tripleblue) after Dec 10 blanket apply instruction.",
+      "form_answers": {
+        "attempt_2026-12-11": "Lever posting URL returned 404 Not found; company board jobs.lever.co/cscgeneration-2 checked live - Junior Software Engineer listing absent (only Senior Software Engineer AI-Enabled Development hybrid Toronto/remote-US-Canada remains). Posting closed/removed between research check and application attempt."
+      },
+      "open_roles": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. EXPIRED 2026-12-11: Lever URL 404 and Junior SWE absent from live board; no application submitted (no form exists).",
+      "next_action": "None unless CSC reposts a junior remote role",
+      "verification": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://jobs.lever.co/cscgeneration-2/61ba3ce6-b92b-45b4-932d-0c66e5e19185"
+      }
+    },
+    {
+      "id": "m3-usa-software-engineer",
+      "company": "M3 USA (PracticeMatch)",
+      "company_aliases": [
+        "M3 Inc. (PracticeMatch)"
+      ],
+      "company_website": "https://careers.usa.m3.com/our-companies/practicematch",
+      "company_summary": "M3 USA / PracticeMatch (M3 Inc. healthcare group), distinct from 3M Company: hiring Software Engineer (Remote, US, Creve Coeur MO listed).",
+      "role_title": "Software Engineer (Remote)",
+      "role_summary": "2+ years professional software development; Python and TypeScript code review; React and Git preferred; ColdFusion and SQL Server preferred (not required per posting text).",
+      "job_url": "https://careers.usa.m3.com/search/jobdetails/software-engineer-remote/b9621325-99a4-49f8-9fca-a2d14c7c7f34",
+      "source_board": "M3 Careers",
+      "location": "Remote, United States (Creve Coeur, MO)",
+      "compensation_raw": "Not in description retrieved",
+      "visa_sponsorship": "not_stated",
+      "value_proposition": "2+ yrs Python/TypeScript/React plus AI-assisted shipping fits; ColdFusion/SQL Server is preferred-not-required and learnable.",
+      "resume_path": "applications/resumes/m3-usa-software-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/m3-usa.md",
+      "leads": [],
+      "entry_type": "role",
+      "research_status": null,
+      "status": "in_preparation",
+      "prepared_at": "2026-12-11",
+      "applied_at": null,
+      "approved_by_user": true,
+      "approval_note": "Batch approval 2026-12-11: user selected 'Recommended 7' from presented shortlist (Outmarket, Commure, Silstone, CSC Generation, M3 USA, Optimizely, Tripleblue) after Dec 10 blanket apply instruction.",
+      "form_answers": {
+        "personal_info": "Filled (Sparsh Jain, email, City=New Delhi India suggestion, phone +91 9717791297, LinkedIn, Website portfolio)",
+        "resume_attached": "applications/resumes/m3-usa-software-engineer.docx (Resume* section; Next advanced to screening)",
+        "message_to_hiring_team": "m3-usa cover letter text entered",
+        "screening_filled": "certify=Yes; US eligible=No; without-sponsorship eligible=No; essential functions=Yes; suggested=N/A; ever worked M3=No",
+        "BLOCKER": "Required question 'Please indicate which state you are currently residing in' offers US states only (typeahead verified: Outside/Other/International/Non-US/India all return no options; list ends at Wyoming). Candidate resides in Delhi, India. Selecting any US state would falsify the certify-truthful declaration, so the form was left unsubmitted at this field. Remaining questions (salary range USD, GitHub/demo link, agentic experience, education, privacy checkbox) were not reached."
+      },
+      "open_roles": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. BLOCKED 2026-12-11 on SmartRecruiters screening state question (US-states-only list, no truthful option for India resident). Not submitted.",
+      "next_action": "None unless M3 adds a non-US residence option or a direct email application path is published; do not falsify state",
+      "verification": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://jobs.smartrecruiters.com/M3USA/744000158548119-software-engineer-remote-?oga=true"
+      }
+    },
+    {
+      "id": "optimizely-junior-web-developer",
+      "company": "Optimizely",
+      "company_aliases": [],
+      "company_website": null,
+      "company_summary": "Optimizely hiring Junior Web Developer (SmartRecruiters posting; NY hybrid listed, remote if outside listed metro states per posting text).",
+      "role_title": "Junior Web Developer",
+      "role_summary": "2-4 years web development; JavaScript/React, Next.js familiarity, Tailwind, headless CMS, Azure App Services/Functions + SQL, Git.",
+      "job_url": "https://jobs.smartrecruiters.com/Optimizely/744000165685199-junior-web-developer",
+      "source_board": "SmartRecruiters",
+      "location": "New York, NY hybrid listed; remote scope ambiguous in posting",
+      "compensation_raw": "USD 74,000-137,000 yearly",
+      "visa_sponsorship": "not_stated",
+      "value_proposition": "React/Next/TypeScript plus Azure and SQL evidence fits the web-dev core; role is marketing/CMS focused.",
+      "resume_path": "applications/resumes/optimizely-junior-web-developer.docx",
+      "cover_letter_path": "applications/cover-letters/optimizely.md",
+      "leads": [
+        {
+          "id": "optimizely-debasis-roy",
+          "name": "Debasis Roy",
+          "title": "Senior Engineering Manager",
+          "profile_url": "https://uk.linkedin.com/in/roydebasis",
+          "source_url": "https://uk.linkedin.com/in/roydebasis",
+          "verified_at": "2026-12-11",
+          "confidence": "medium",
+          "relevance": "Senior Engineering Manager title on LinkedIn profile in search results",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Debasis,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour junior web developer posting asks for React, Next.js, TypeScript, Azure and SQL. I ship on that stack in production: a React and Next.js clinical simulation at Medicoed and a full ElevIQ platform at Cognitive Sprints, deployed with Docker and cloud CI/CD.\n\nI would welcome a brief conversation about whether my background could help with Junior Web Developer at Optimizely, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Debasis,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nYour junior web developer posting asks for React, Next.js, TypeScript, Azure and SQL. I ship on that stack in production: a React and Next.js clinical simulation at Medicoed and a full ElevIQ platform at Cognitive Sprints, deployed with Docker and cloud CI/CD.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Optimizely and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": " Connection request sent 2026-12-11 via LinkedIn (bare connect, no note; identity contents/company verified on profile before connecting). Full no-demo draft queued to send verbatim on acceptance."
+        }
+      ],
+      "entry_type": "role",
+      "research_status": null,
+      "status": "applied",
+      "prepared_at": "2026-12-11",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Batch approval 2026-12-11: user selected 'Recommended 7' from presented shortlist (Outmarket, Commure, Silstone, CSC Generation, M3 USA, Optimizely, Tripleblue) after Dec 10 blanket apply instruction.",
+      "form_answers": {
+        "personal_info": "Sparsh Jain, sparshj2003@gmail.com, City=New Delhi India, Phone +91 9717791297 (chatbot widget removed to unblock country dropdown), LinkedIn + Website portfolio",
+        "experience_entries": "Cognitive Sprints Full Stack Engineer 05/2026-present (currently checked); Medicoed Full Stack Engineer 02/2026-present (currently checked); descriptions cleaned of autofill illegal chars",
+        "education_entry": "Jaypee Institute of Information Technology, Major Electronics and Communication, Degree B.Tech, To 2026-12-01; From left blank (optional, start year not in repo)",
+        "resume_attached": "applications/resumes/optimizely-junior-web-developer.docx",
+        "message_to_hiring_team": "optimizely cover letter text entered",
+        "screening": "how-hear=Job Posting; willingness to travel=Yes; legally authorized in job country (US)=No; sponsorship employment visa=Yes; sponsorship in country applying=Yes; visa status=Other (no current US status); EEO gender=Prefer Not to Disclose, pronouns=He/Him, veteran=Not Applicable, disability=I Don't Wish to Answer, ethnicity=Asian; references upon request=Yes; privacy checkbox checked"
+      },
+      "open_roles": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11: SmartRecruiters success page 'Application submitted! Your application for Junior Web Developer at Optimizely has been submitted successfully. You'll receive a confirmation email shortly.'",
+      "next_action": "Await Optimizely response; connection request to Debasis Roy in batch",
+      "verification": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://jobs.smartrecruiters.com/Optimizely/744000165685199-junior-web-developer"
+      }
+    },
+    {
+      "id": "tripleblue-medior-ai-engineer",
+      "company": "Tripleblue",
+      "company_aliases": [
+        "triple.blue (distinct from Triple-A / triple-a.io)"
+      ],
+      "company_website": "https://www.triple.blue/about/hiring/medior-ai-engineer",
+      "company_summary": "Tripleblue (triple.blue, Aareon-acquired proptech scale-up, distinct from Triple-A) hiring Medior AI Engineer, fully remote, apply by email per posting page.",
+      "role_title": "Medior AI Engineer (Scale-up)",
+      "role_summary": "Conflicting minimums on posting page (AI development 1-3 years and Python development 3-5 years); Python LLM apps, RAG, MLOps, Azure CI/CD, SQL, TypeScript preferred; German listed.",
+      "job_url": "https://www.triple.blue/about/hiring/medior-ai-engineer",
+      "source_board": "Company site (email apply: apply@triple.blue)",
+      "location": "Fully remote (no country scope stated)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "value_proposition": "RAG plus agent plus Python/FastAPI plus Azure delivery evidence fits the AI minimums; Python-years minimum and German are stretch points, disclosed in application.",
+      "resume_path": "applications/resumes/tripleblue-medior-ai-engineer.docx",
+      "cover_letter_path": "applications/cover-letters/tripleblue.md",
+      "leads": [
+        {
+          "id": "tripleblue-freek-boelders",
+          "name": "Freek Boelders",
+          "title": "Co-Founder & CTO",
+          "profile_url": "https://nl.linkedin.com/in/freekboelders",
+          "source_url": "https://nl.linkedin.com/in/freekboelders",
+          "verified_at": "2026-12-11",
+          "confidence": "high",
+          "relevance": "Co-Founder & CTO title on LinkedIn profile in search results",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Freek,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTripleblue is hiring an AI engineer to build Python LLM applications with RAG and cloud CI/CD. At Medicoed I shipped exactly that pattern: semantic chunking over 100+ page PDFs with source-cited retrieval, deployed with Docker and CI/CD.\n\nI would welcome a brief conversation about whether my background could help with Medior AI Engineer at Tripleblue, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Freek,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTripleblue is hiring an AI engineer to build Python LLM applications with RAG and cloud CI/CD. At Medicoed I shipped exactly that pattern: semantic chunking over 100+ page PDFs with source-cited retrieval, deployed with Docker and CI/CD.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Tripleblue and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Blocked 2026-12-11: profile More menu has no Connect item (checked live); no invitation or message sent."
+        },
+        {
+          "id": "tripleblue-bram-van-de-meerendonk",
+          "name": "Bram van de Meerendonk",
+          "title": "Founder / CCO / CFO",
+          "profile_url": null,
+          "source_url": "https://www.triple.blue/about",
+          "verified_at": "2026-12-11",
+          "confidence": "high",
+          "relevance": "Founder/CCO/CFO title on company About page; no LinkedIn URL returned in research",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Bram,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTripleblue is hiring an AI engineer to build Python LLM applications with RAG and cloud CI/CD. At Medicoed I shipped exactly that pattern: semantic chunking over 100+ page PDFs with source-cited retrieval, deployed with Docker and CI/CD.\n\nI would welcome a brief conversation about whether my background could help with Medior AI Engineer at Tripleblue, and I can share my tailored resume and verified work samples.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Bram,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nTripleblue is hiring an AI engineer to build Python LLM applications with RAG and cloud CI/CD. At Medicoed I shipped exactly that pattern: semantic chunking over 100+ page PDFs with source-cited retrieval, deployed with Docker and CI/CD.\n\nI have not built a demo for this yet, but I could build a small proof-of-concept tailored to Tripleblue and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Blocked 2026-12-11: no LinkedIn profile URL in research (company About page only); no invitation or message sent."
+        }
+      ],
+      "entry_type": "role",
+      "research_status": null,
+      "status": "applied",
+      "prepared_at": "2026-12-11",
+      "applied_at": "2026-12-11",
+      "approved_by_user": true,
+      "approval_note": "Batch approval 2026-12-11: user selected 'Recommended 7' from presented shortlist (Outmarket, Commure, Silstone, CSC Generation, M3 USA, Optimizely, Tripleblue) after Dec 10 blanket apply instruction.",
+      "form_answers": {
+        "channel": "Email application to apply@triple.blue from sparshj2003@gmail.com (Gmail compose verified before send: To, subject, body, attachment)",
+        "subject": "Application: Medior AI Engineer (Scale-up) - Sparsh Jain",
+        "body": "tripleblue cover letter text plus contact/portfolio/GitHub/LinkedIn footer",
+        "resume_attached": "applications/resumes/tripleblue-medior-ai-engineer.docx",
+        "gmail_verification": "Sent search shows 1 conversation to apply@triple.blue with subject and docx attachment, timestamped 5:00 PM on 2026-12-11"
+      },
+      "open_roles": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11 by email to apply@triple.blue (posting page instructs Apply via apply@triple.blue; verified there same day). Gmail Sent search verified delivery.",
+      "next_action": "Await Tripleblue response; connection requests to leads in batch",
+      "verification": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://www.triple.blue/about/hiring/medior-ai-engineer"
       }
     }
   ]

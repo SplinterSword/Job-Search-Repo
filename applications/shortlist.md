@@ -111,3 +111,35 @@ User instruction 2026-12-10: "move forward without my confirmation and apply to 
 - **Allstate — Applied ML Consultant II:** **BLOCKED, not submitted.** Workday tenant requires email/password account creation (no SSO); agent will not invent/store a user password. Downstream address/postal would also be required.
 - **Remaining 14 researched companies — no application submitted because no live, truthfully-applicable remote role exists** (evidence in `applications.json`): Seon (Hungary + 3yr), Air Methods (no remote SWE), A Place for Mom (senior-only), Woolpert (8yr), 3M (on-site senior), InfraCloud→Improving (Pune hybrid 6yr), HubSpot (Principal-only), Ultraviolet (no named opening), HumanLabs (no roles/entities ambiguous), Lario→Liatrio presumed (senior US-auth), Onalyt→Oneleet presumed (5yr), Ecolocal Logistics + Clinics from Cloud (entities not found).
 - **To unblock Iron Mountain/Hulu/Allstate:** user provides exact Address Line 1 + Postal Code (and creates the Allstate Workday password account personally); agent then finishes and submits under the blanket approval already given.
+
+## Update 2026-12-11 — stopped applications continued (address from identity.yaml)
+
+- **Tracker:** already migrated to R18 schema in repo (30 entries, nested leads, no separate leads file); validated clean (status vocab, lead evidence + both drafts, resume paths resolve).
+- **Iron Mountain:** **APPLIED 2026-12-11** (Workday, Google SSO account, address X/1431 2nd Floor, Street No. 4 Rajgarh Colony, Delhi 110031 from profile/identity.yaml).
+- **Hulu (Disney):** **APPLIED 2026-12-11** (Phenom; authorized-in-US=No, future sponsorship=Yes, EEO voluntary declines).
+- **Allstate:** still **blocked only on user-created Workday password account** (no SSO on this tenant); address now available. User to create account personally, then agent finishes under blanket+revive approval.
+- **Revived & applied 2026-12-11:** Affirm Fullstack (Repayment UX, Greenhouse confirmation), GitLab Enterprise AI (Greenhouse confirmation), Diagrid (Ashby Success). Unsupported resume tokens removed first (Diagrid 'Kubernetes familiarity', Recro 'GraphQL' — neither in skills.yaml/evidence).
+- **Recro:** discovered already submitted on LinkedIn ("5 days ago" on 2026-12-11, approx 2026-12-06) before today's revive; no duplicate attempt. Recorded truthfully with approver not recorded.
+- **Boundary rechecks 2026-12-11:** Revalize still expired; Infisical still Americas-only with rejection warning — both remain closed/dropped truthfully, not revivable.
+
+## Update 2026-12-11 (part 2) — Allstate submitted
+
+- **Allstate — Applied ML Engineer Consultant II:** **APPLIED 2026-12-11.** User created the Workday account personally (own password; agent never handled it), then agent completed Autofill (resume), My Information (identity.yaml Delhi address, Corporate Website source), My Experience (autofill fixes), Application Questions (authorized US=No, sponsorship=Yes, agency=No, contact=Email, compensation left blank-optional), Terms checkbox, Review, and Submit. Workday completion page: `jobTasks/completed/application`.
+
+## Update 2026-12-11 (part 3) — outreach to leads (connect requests)
+
+- User instruction: send the drafted no-demo-project messages to all leads. Execution reality on free LinkedIn: cold Message compose is Premium-gated (upsell), so verbatim full drafts could not be delivered cold. Instead, **26 bare LinkedIn connection requests sent 2026-12-11** (verified: Invitation Manager Sent = People 26), with each lead's full no-demo draft queued to send verbatim on acceptance (recorded per-lead in applications.json; outreach_status remains approved_to_send, not sent).
+- **Blocked (3):** Kathleen Kiss and Bryan Onel have no Connect item in their profile More menus (checked live); Zulfi Jeevanjee has no LinkedIn person profile found (company leadership page only).
+- LinkedIn profiles found+verified for Tamás Kádár (tomkadar), Jason Conley, Girish Shilamkar, Ira Goldstein and recorded on their leads.
+
+## Update 2026-12-11 (part 4) — batch of 7 new applications + acceptance watch
+
+- **Acceptance watch:** pending invitations 26 -> 25 (Drasko Draskovic accepted; full no-demo draft sent + verified). Later 32 -> 31 (Tamás Kádár accepted; full draft sent + verified in Messaging). All other pending leads remain connect-queued; drafts send verbatim on acceptance.
+- **Outmarket AI:** APPLIED (Ashby Success).
+- **Commure:** APPLIED (Ashby Success after conditional sponsorship-detail field).
+- **Silstone Health:** BLOCKED on Wellfound password-account creation (no SSO shown; agent will not invent/handle user password). User to create/log into Wellfound personally, then agent finishes (Delhi address ready; desired-salary figure needed from user).
+- **CSC Generation:** EXPIRED (Lever URL 404; Junior SWE absent from live board).
+- **M3 USA:** BLOCKED on SmartRecruiters screening 'state you are currently residing in' (US-states-only list, no truthful option for Delhi, India; verified typeahead Outside/Other/International/India all empty). Not falsified.
+- **Optimizely:** APPLIED (SmartRecruiters success page).
+- **Tripleblue:** APPLIED by email to apply@triple.blue (Gmail Sent verified with docx attachment).
+- **New leads:** 7 connection requests sent (Vishal Sankhla, Anshu Jain, Dhruv Parthasarathy, NK Sharma, Andrew Templeton, Rafael Galbe, Debasis Roy); Tanay Tandon + Freek Boelders have no Connect option; Bram van de Meerendonk has no LinkedIn profile URL (company page only).
