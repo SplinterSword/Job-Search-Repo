@@ -644,10 +644,10 @@
       "demo_project_ideas": [
         {
           "id": "triple-a-software-engineer-demo-1",
-          "gap": "Junior or Mid-Senior sought; TS/JS or Go/Java, PostgreSQL/MySQL, Docker, AWS. PART-TIME - employment-type mismatch for a full-time seeker; flag for user decision.",
+          "gap": "live payment-status tracking for merchants",
           "evidence_url": "https://www.triple-a.io/open-position/technology-software-engineer",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Triple-A's JD asks for TypeScript, PostgreSQL, Docker and AWS for stablecoin payment infrastructure — Sparsh shipped exactly that stack in production (Medicoed platform; ElevIQ AI agent built from a blank repo).",
+          "idea": "Build a merchant dashboard demo: seeded stablecoin payout events flow through webhooks into a TypeScript/Postgres API, and merchants see a live status timeline (initiated, processing, settled, failed) for payouts across currencies. Includes simulated webhook retries and a failure view an engineer would actually debug.",
+          "why_it_helps": "Triple-A sells licensed stablecoin payment infrastructure for global businesses across 140+ countries, and its posting asks for TypeScript, PostgreSQL, Docker and AWS. I shipped that exact stack in production at Medicoed, including payment migration from Stripe to PayU with checkout, verification and end-to-end payment flow.",
           "status": "idea",
           "repo_url": null
         }
@@ -747,10 +747,10 @@
       "demo_project_ideas": [
         {
           "id": "iron-mountain-software-engineer-slovakia-demo-1",
-          "gap": "Closest level match (bachelor's or 2 yrs experience in lieu); scope is Slovakia-based remote - residency eligibility for India-based candidate to verify before pursuing.",
+          "gap": "semantic search and Q&A over digitized archives",
           "evidence_url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/svk--bratislava--na-pntoch-18/software-engineer_j0108828",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Iron Mountain sells information management at scale; Sparsh shipped RAG over 100+ page clinical PDFs with semantic scoring at Medicoed — document-intelligence work analogous to IM's core problem.",
+          "idea": "Build a demo archive browser: import a small set of sample digitized records, chunk and embed them, then let a user ask questions and get cited answers with source highlighting. Show the same question returning consistent, sourced answers across differently worded phrasings.",
+          "why_it_helps": "Iron Mountain helps 240,000+ customers digitize and unlock value from records and documents. At Cognitive Sprints I built a fuzzy-matching pipeline over official datasets, and at Medicoed I shipped RAG over 100+ page clinical PDFs with semantic chunking and source-cited retrieval.",
           "status": "idea",
           "repo_url": null
         }
@@ -867,10 +867,10 @@
       "demo_project_ideas": [
         {
           "id": "hulu-disney-software-engineer-ii-demo-1",
-          "gap": "STRETCH: bachelor's + Node/Express/REST/GraphQL/Postgres/Kafka; minimum 3 years cloud AWS. US-remote scope excludes India-based candidate. Hulu is a brand served by org, not Hulu product team.",
+          "gap": "personalised recommendations and live Q&A for viewers",
           "evidence_url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179958352",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "SWE II JD core stack — Node.js/Express, PostgreSQL, REST/GraphQL, React/Next.js preferred — is the stack shipped at Medicoed and Cognitive Sprints.",
+          "idea": "Build a streaming companion demo: a Node/Postgres/GraphQL API over a sample catalogue serves personalised recommendations per viewer profile, and a live Q&A panel answers catalogue questions (\"comedies like Abbott Elementary, under 30 minutes\") with cited titles. Include the same APIs a content-platforms team would consume.",
+          "why_it_helps": "Hulu sits inside Disney bundles with live TV and on-demand streaming, and the SWE II posting centers on Node.js/Express, PostgreSQL and REST APIs with React/Next.js preferred. That is the stack I shipped in production at Medicoed and Cognitive Sprints.",
           "status": "idea",
           "repo_url": null
         }
@@ -981,10 +981,10 @@
       "demo_project_ideas": [
         {
           "id": "allstate-applied-ml-engineer-consultant-ii-demo-1",
-          "gap": "STRETCH: 3+ years, Java 17+/Spring Boot + Python GenAI production. Early Career Professional. Not a clean 1.5-yr fit.",
+          "gap": "an AI assistant that answers policy and claims questions from internal documents",
           "evidence_url": "https://www.allstate.jobs/job/24303277/applied-machine-learning-engineer-consultant-ii-software-engineering-emphasis/",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Allstate Consultant II JD asks for deploying GenAI/ML systems to production in Python — Sparsh shipped production GenAI/RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints (ElevIQ).",
+          "idea": "Build an internal-assistant demo: sample policy and claims documents are indexed, and staff ask questions in plain language and get cited answers. Show confidence/fallback behaviour when a document does not contain the answer, plus an audit log of questions asked.",
+          "why_it_helps": "Allstate's technology teams build systems behind home and auto insurance at national scale, and the posting asks for deploying GenAI/ML to production in Python. I shipped production GenAI and RAG at Medicoed and an AI tool-calling agent at Cognitive Sprints.",
           "status": "idea",
           "repo_url": null
         }
@@ -1070,10 +1070,10 @@
       "demo_project_ideas": [
         {
           "id": "seon-research-demo-1",
-          "gap": "Fails remote-scope + level: Hungary position, at least 3 years required. Live board 13 positions https://jobs.ashbyhq.com/seon — Remote engineering roles are Senior AI/ML AML (5+ yrs) and Senior Security (UK-Remote).",
+          "gap": "real-time fuzzy-match screening with explanations for analysts",
           "evidence_url": "https://jobs.ashbyhq.com/seon/d269d5d6-621e-4ed6-b794-a8968fc8772b",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Built semantic scoring and RAG over 100+ page PDFs at Medicoed — relevant to measurable fuzzy-match/screening-quality work in SEON's AML Search Quality JD (Senior role, talent-community angle only).",
+          "idea": "Build a screening demo: sample applicants are scored from multiple signals, near-duplicate identities are caught with fuzzy matching, and every score shows the analyst which signals drove it. Include a manual-review queue view like the one fraud teams work from.",
+          "why_it_helps": "SEON scores users with 1,100+ first-party signals across onboarding and payments for fintech and gaming customers. At Cognitive Sprints I replaced scraping with official datasets, fuzzy matching and the O*NET API, and at Medicoed I replaced keyword heuristics with semantic scoring.",
           "status": "idea",
           "repo_url": null
         }
@@ -1151,10 +1151,10 @@
       "demo_project_ideas": [
         {
           "id": "airmethod-research-demo-1",
-          "gap": "Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote).",
+          "gap": "a RAG Q&A assistant over clinical protocols and operational documents",
           "evidence_url": "https://www.airmethods.com",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Talent-community only: shipped production RAG/semantic scoring over 100+ page clinical documents at Medicoed — same RAG/semantic-layer skills Air Methods AI Data JD lists, HIPAA-adjacent clinical context (live req senior/non-remote).",
+          "idea": "Build an operations-assistant demo over sample clinical protocols: crews query a protocol in plain language mid-workflow and get a cited answer, or an honest \"not in the protocol\" fallback. Include the audit trail such a tool needs in a clinical setting.",
+          "why_it_helps": "Air Methods' crews deliver emergency air-medical care with hospitals and EMS, and the AI data work needs RAG over sensitive operational material. At Medicoed I shipped production RAG and semantic scoring over 100+ page clinical documents in a healthcare setting.",
           "status": "idea",
           "repo_url": null
         }
@@ -1282,10 +1282,10 @@
       "demo_project_ideas": [
         {
           "id": "lario-research-demo-1",
-          "gap": "5+ years required. Careers page lists 5 openings all senior-plus: Lead/Principal FDE, Principal Architect, Senior FDE, Principal Delivery Consultant https://www.liatrio.ai/careers",
+          "gap": "a production AI workflow built inside a client's own environment",
           "evidence_url": "https://jobs.lever.co/liatrio/dabbe592-d22e-49ef-91a9-b775a3296fdd",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Architected ElevIQ AI tool-calling agent from blank repo at Cognitive Sprints — matching Liatrio FDE work embedding full-stack + RAG/agentic workflows in enterprise teams (seniority gap acknowledged).",
+          "idea": "Build a forward-deployed POC kit demo: the ElevIQ-style tool-calling agent pattern connected to a sample client dataset inside a client-like workspace, with the setup steps a forward-deployed engineer would run on day one. Show the agent answering from the client data, not demo data.",
+          "why_it_helps": "Liatrio embeds engineers inside client teams across Enablement, Strategy and Build engagements, leaving clients owning the systems. At Cognitive Sprints I architected ElevIQ from a blank repository and demoed it live to clients, and at Medicoed I shipped RAG over 100+ page PDFs.",
           "status": "idea",
           "repo_url": null
         }
@@ -1374,10 +1374,10 @@
       "demo_project_ideas": [
         {
           "id": "onalyt-research-demo-1",
-          "gap": "5+ years full-stack Go/JavaScript required — excludes 1.5yr candidate regardless of global-hiring language. Board: https://jobs.ashbyhq.com/oneleet (10 positions)",
+          "gap": "AI-assisted answers over security evidence and control documentation",
           "evidence_url": "https://jobs.ashbyhq.com/oneleet/e178bb4b-b402-4630-aaba-89a3c2841518",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Built AI tool-calling agent (ElevIQ) and RAG over 100+ page documents — same AI-integration work Oneleet JD describes (AI endpoints, context gathering, React UI) - 5yr gap acknowledged.",
+          "idea": "Build a compliance-evidence demo: sample policies and control evidence are indexed, and a user asks \"show me evidence for SOC 2 CC7.2\" and gets cited documents mapped across SOC 2, ISO 27001, GDPR, HIPAA and PCI DSS.",
+          "why_it_helps": "Oneleet combines penetration testing, code scanning, device management and a vCISO in one flat-fee platform across SOC 2, ISO 27001, GDPR, HIPAA and PCI DSS. I built Passwuts with client-side AES-GCM encryption and hardened RBAC with 72-hour expiry and owner-only controls at Cognitive Sprints.",
           "status": "idea",
           "repo_url": null
         }
@@ -1473,10 +1473,10 @@
       "demo_project_ideas": [
         {
           "id": "a-place-for-mom-research-demo-1",
-          "gap": "Requires 6+ years full-stack TypeScript - over-level.",
+          "gap": "personalised Q&A that matches families to senior-living options from their needs",
           "evidence_url": "https://jobs.ashbyhq.com/a-place-for-mom/ee4c0ce4-ceb6-4d38-a1d5-0dda8a737d2a",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Shipped RAG with semantic scoring over 100+ page clinical PDFs and a 35+ screen clinical simulation at Medicoed — aligned with APFM Next.js/Node stack and LLM-backed retrieval/evaluation JD focus (seniority gap acknowledged).",
+          "idea": "Build a family-intake demo: a family describes needs (mobility, memory care, budget, location) in free text, and the app returns matched senior-living options with cited reasons and a Q&A panel for follow-up questions.",
+          "why_it_helps": "A Place for Mom helps families find assisted living, memory care and senior apartments with personalized recommendations, on a Next.js/Node stack with LLM-backed retrieval. At Medicoed I shipped RAG with semantic scoring and a 35+ screen clinical simulation, and at Cognitive Sprints a 10+ screen portal in a day.",
           "status": "idea",
           "repo_url": null
         }
@@ -1562,10 +1562,10 @@
       "demo_project_ideas": [
         {
           "id": "woolpert-research-demo-1",
-          "gap": "NOT a level fit: 8+ years customer-facing consulting + Gemini/GCP Vertex AI required. Recorded for leads/outreach only, not application-ready.",
+          "gap": "spatial-data Q&A over project and geospatial documents",
           "evidence_url": "https://job-boards.greenhouse.io/woolpert/jobs/4433596009",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Woolpert CSIS JD calls for hands-on Python/Node AI/ML delivery to clients — Sparsh's Medicoed RAG/semantic-scoring and ElevIQ tool-calling agent are the same pattern at earlier-career level (gap acknowledged).",
+          "idea": "Build a client-delivery demo: sample project documents and spatial metadata are indexed, and an engineer asks questions (\"which parcels flood under this scenario?\") and gets cited answers tied to the underlying documents and data layers.",
+          "why_it_helps": "Woolpert delivers geospatial intelligence, infrastructure engineering and analytics for clients from data-center builders to flood-management agencies. At Cognitive Sprints I built and demoed ElevIQ live to clients, and at Medicoed I shipped RAG and semantic scoring over 100+ page PDFs.",
           "status": "idea",
           "repo_url": null
         }
@@ -1675,10 +1675,10 @@
       "demo_project_ideas": [
         {
           "id": "3m-research-demo-1",
-          "gap": "3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior).",
+          "gap": "RAG answers over technical documentation with verifiable citations",
           "evidence_url": "https://www.3m.com/",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "3M Bengaluru JD lists RAG architectures, embeddings/vector search, document parsing and AI agents/MCP — Sparsh's Medicoed RAG (100+ page PDFs) and ElevIQ tool-calling agent map directly (role itself on-site/senior).",
+          "idea": "Build a technical-assistant demo in the spirit of Ask 3M: sample datasheets and application notes are indexed, and an engineer asks a specification question and gets a cited answer they can verify against the source document.",
+          "why_it_helps": "3M's Bengaluru postings list RAG architectures, embeddings/vector search, document parsing and AI agents, and 3M already ships Ask 3M for technical expertise. My Medicoed RAG over 100+ page PDFs and the ElevIQ tool-calling agent map directly to that stack.",
           "status": "idea",
           "repo_url": null
         }
@@ -1766,10 +1766,10 @@
       "demo_project_ideas": [
         {
           "id": "infracloud-research-demo-1",
-          "gap": "Fails remote + level: 6+ years + Go required. Senior Golang K8s Pune/Bangalore Hybrid, AI Senior Houston, Senior/Staff Vancouver also non-fitting. Live board: https://www.improving.com/careers/open-positions/",
+          "gap": "a tool-calling agent deployed over a client's proprietary data",
           "evidence_url": "https://www.improving.com/careers/open-positions/details/?id=817fa4df-dde3-f111-84e8-6045bda7a05d",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Improving sells agent creation/deployment and ML on proprietary client data; Sparsh's ElevIQ tool-calling agent built from a blank repo plus Medicoed RAG over 100+ page PDFs maps directly to that client-delivery work.",
+          "idea": "Build a client-delivery demo: a tool-calling agent connected to a sample proprietary client corpus (documents plus a small internal API), answering and acting through tools, with the deployment steps Improving would run for a client.",
+          "why_it_helps": "Improving delivers AI, data, application and platform services for enterprise clients and builds agents and ML on proprietary client data. My ElevIQ agent, built from a blank repository and demoed live to clients, plus Medicoed RAG over 100+ page PDFs, map directly to that work.",
           "status": "idea",
           "repo_url": null
         }
@@ -1846,10 +1846,10 @@
       "demo_project_ideas": [
         {
           "id": "hubspot-research-demo-1",
-          "gap": "Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level.",
+          "gap": "personalised, memory-aware AI responses across their tools",
           "evidence_url": "https://www.hubspot.com/",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Breeze JD centres on agent orchestration, tool execution, memory/context and RAG — same work as ElevIQ agent + Medicoed semantic scoring, though open title (Principal SWE Breeze, $266,200-$425,900) is far above level.",
+          "idea": "Build a CRM-agent demo: an agent with memory reads sample contacts, tickets and companies through tools, drafts personalised replies in context, and remembers prior answers in the same conversation. Show the tool calls it makes, not just the text.",
+          "why_it_helps": "HubSpot's Breeze agents center on orchestration, tool execution, memory/context and RAG across its customer platform. That is functionally the same work as my ElevIQ tool-calling agent at Cognitive Sprints, backed by Medicoed semantic scoring.",
           "status": "idea",
           "repo_url": null
         }
@@ -1926,10 +1926,10 @@
       "demo_project_ideas": [
         {
           "id": "ultraviolet-research-demo-1",
-          "gap": ".rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles.",
+          "gap": "private document Q&A with audit trails over sensitive data",
           "evidence_url": "https://www.ultraviolet.rs/",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": ".rs only: private/confidential AI on sensitive data — Medicoed RAG + semantic scoring over clinical PDFs is the same 'AI over sensitive documents' problem. No angle for Cyber senior security roles.",
+          "idea": "Build a local-only demo: documents are indexed and queried entirely on-device in the demo (no external calls), answers carry citations, and every question and retrieved passage is written to an audit log a governance reviewer can inspect.",
+          "why_it_helps": "Ultraviolet's Cube AI promises private LLM deployment, governance and auditing on the client's own hardware for government, defense, healthcare and finance under GDPR/HIPAA. At Cognitive Sprints I hardened access with 72-hour expiry and owner-only controls, and at Medicoed I shipped RAG over sensitive clinical PDFs.",
           "status": "idea",
           "repo_url": null
         }
@@ -1990,10 +1990,10 @@
       "demo_project_ideas": [
         {
           "id": "humanlabs-research-demo-1",
-          "gap": "Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo.",
+          "gap": "reliable AI automation for everyday operational problems",
           "evidence_url": "https://humanlabs.in/",
-          "idea": "Build a small, focused proof-of-concept demonstrating the work described in this entry's outreach angle for this company/role, using only experience verified in this repository. Proposal only - not built. The user builds demo projects on their own unless they explicitly authorize the agent to build one (R18).",
-          "why_it_helps": "Conditional (India entity): profile states goal of reliable AI systems solving operational problems, not AI demos — aligned with ElevIQ shipped from blank repo.",
+          "idea": "Build an operations-automation demo: messy incoming documents/requests are classified, routed and answered with cited sources, and low-confidence cases are escalated instead of guessed. Show the eval set proving the routing works.",
+          "why_it_helps": "The India Human Labs founder profile emphasizes reliable AI systems solving operational problems over demos. That matches how I built ElevIQ at Cognitive Sprints (study the workflow, ship from a blank repo) and the RAG I shipped at Medicoed.",
           "status": "idea",
           "repo_url": null
         }
@@ -2107,7 +2107,17 @@
       },
       "open_roles": [],
       "shared_lead_ids": [],
-      "demo_project_ideas": [],
+      "demo_project_ideas": [
+        {
+          "id": "outmarket-ai-software-engineer-demo-1",
+          "gap": "live Q&A with personalised responses for users",
+          "evidence_url": "https://outmarket.ai/",
+          "idea": "Build an agency-assistant demo over sample insurance documents: staff ask policy and proposal questions in plain language and get cited, personalised answers, plus an automated policy-check summary. Mirror the AMS360/Applied Epic workflow shape agencies already use.",
+          "why_it_helps": "Outmarket helps 300+ insurance agencies automate proposal creation and policy checks, is SOC 2 Type II and HIPAA compliant, and never trains on client data. At Medicoed I shipped RAG with semantic chunking and pgvector over 100+ page PDFs, and at Cognitive Sprints a tool-calling agent over live organization data.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
       "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11: Ashby Success page 'Your application was successfully submitted. We'll contact you if there are next steps.'\nStudied 2026-12-12 (R20): https://outmarket.ai/",
       "next_action": "Await Outmarket response; connection requests to leads to follow in batch",
       "verification": {
@@ -2183,7 +2193,17 @@
       },
       "open_roles": [],
       "shared_lead_ids": [],
-      "demo_project_ideas": [],
+      "demo_project_ideas": [
+        {
+          "id": "commure-software-engineer-demo-1",
+          "gap": "an AI assistant that answers clinical workflow questions from internal guidance",
+          "evidence_url": "https://www.commure.com/",
+          "idea": "Build a provider-workflow demo: inside a mock charting flow, a clinician asks about documentation, coding or claims guidance and gets a cited answer from internal guidance documents, with an explicit fallback when guidance is silent.",
+          "why_it_helps": "Commure's Ambient AI works inside 60+ EHRs for documentation, coding, claims and navigation, ranked #1 for provider satisfaction by KLAS. At Medicoed I shipped a 35+ screen clinical simulation, RAG over 100+ page clinical PDFs and LiveKit for 10+ participants; at Cognitive Sprints I built workflow portals solo in a day.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
       "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11: Ashby Success page 'Hi! Thanks for your interest in Commure. Your application has been received...'. First submit bounced on conditional sponsorship-specify field, which was filled truthfully and resubmitted successfully.\nStudied 2026-12-12 (R20): https://www.commure.com/",
       "next_action": "Await Commure response; connection requests to leads in batch",
       "verification": {
@@ -2239,7 +2259,17 @@
       },
       "open_roles": [],
       "shared_lead_ids": [],
-      "demo_project_ideas": [],
+      "demo_project_ideas": [
+        {
+          "id": "silstone-health-junior-ai-engineer-demo-1",
+          "gap": "a compliance-ready RAG feature built documentation-first",
+          "evidence_url": "https://www.silstonehealth.com/",
+          "idea": "Build the demo as a compliance-first feature delivery: a RAG assistant over sample clinical documents that ships with its audit log, access controls, evaluation results and deployment documentation — the artefacts a HIPAA/FDA review asks for, shown alongside the feature.",
+          "why_it_helps": "Silstone builds HIPAA/FDA healthcare software compliance-first (100+ projects, 100% first-audit pass). At Medicoed I shipped clinical RAG and encrypted systems with audit-friendly admin panels, and at Cognitive Sprints hardened roles with 72-hour expiry and owner-only controls.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
       "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. BLOCKED 2026-12-11 at Wellfound apply dialog (password account creation, no SSO). User to create/log into Wellfound account personally in Playwright session; then agent completes dialog (location Delhi, years experience, desired salary - user to confirm figure, US auth No / sponsorship Yes, interest text, resume upload) and submits under batch approval. SUBMITTED 2026-12-11 via Wellfound (user-created account, logged in by user; agent never handled password). See form_answers.wellfound_profile_updates_2026-12-11 for profile changes made before applying, per user instruction to update profile first.\nStudied 2026-12-12 (R20): https://www.silstonehealth.com/",
       "next_action": "Await Silstone response (NK Sharma connection already sent 2026-12-11 in leads batch)",
       "verification": {
@@ -2311,7 +2341,17 @@
       },
       "open_roles": [],
       "shared_lead_ids": [],
-      "demo_project_ideas": [],
+      "demo_project_ideas": [
+        {
+          "id": "csc-generation-junior-software-engineer-demo-1",
+          "gap": "an AI assistant over Genesis inventory and pricing data",
+          "evidence_url": "https://www.cscgeneration.com/careers",
+          "idea": "Build a Genesis-operations demo: sample brand inventory and pricing data is queryable in plain language (\"which SKUs are overstocked in discounted brands?\") with cited rows behind every answer, across multiple brand workspaces.",
+          "why_it_helps": "CSC Generation revitalizes retail brands ($1B+ combined revenue) around its Genesis platform for inventory, pricing and customer workflows. I shipped full-stack internal platforms at Cognitive Sprints and Medicoed on React/Node/Postgres.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
       "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. EXPIRED 2026-12-11: Lever URL 404 and Junior SWE absent from live board; no application submitted (no form exists).\nStudied 2026-12-12 (R20): https://www.cscgeneration.com/careers",
       "next_action": "None unless CSC reposts a junior remote role",
       "verification": {
@@ -2413,7 +2453,17 @@
       },
       "open_roles": [],
       "shared_lead_ids": [],
-      "demo_project_ideas": [],
+      "demo_project_ideas": [
+        {
+          "id": "optimizely-junior-web-developer-demo-1",
+          "gap": "AI summaries of experiment results for product teams",
+          "evidence_url": "https://www.optimizely.com",
+          "idea": "Build an experimentation-insights demo: paste or load sample A/B test results and get a cited summary (what moved, significance, segment caveats) plus a recommendation the team can defend in a readout.",
+          "why_it_helps": "Optimizely's platform helps brands experiment and personalize, and its growth pages highlight AI agents for marketing teams. I ship on its stack (React, Next.js, TypeScript) in production at Medicoed and Cognitive Sprints, deployed with Docker and cloud CI/CD.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
       "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11: SmartRecruiters success page 'Application submitted! Your application for Junior Web Developer at Optimizely has been submitted successfully. You'll receive a confirmation email shortly.'\nStudied 2026-12-12 (R20): https://www.optimizely.com",
       "next_action": "Await Optimizely response; connection request to Debasis Roy in batch",
       "verification": {
@@ -2489,7 +2539,17 @@
       },
       "open_roles": [],
       "shared_lead_ids": [],
-      "demo_project_ideas": [],
+      "demo_project_ideas": [
+        {
+          "id": "tripleblue-medior-ai-engineer-demo-1",
+          "gap": "AI document Q&A over property-management documents inside Aareon and TwinQ workflows",
+          "evidence_url": "https://www.triple.blue/about/hiring/medior-ai-engineer",
+          "idea": "Build a property-management demo: meeting minutes, emails and documents are indexed, and a manager asks questions (\"what did we decide on the roof repair?\") and gets cited answers, with the same retrieval feeding an AI Minutes-style summary.",
+          "why_it_helps": "Tripleblue's AI Minutes, AI Documents and AI Emails already serve 150+ property-management companies inside Aareon and TwinQ workflows. At Medicoed I shipped source-cited RAG document pipelines, and at Cognitive Sprints a tool-calling agent over live organization data.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
       "notes": "Created 2026-12-11 from live-verified research (Firecrawl employer boards checked 2026-12-11). Resume built from validated template clone (36 paras, 12 hyperlinks, sectPr preserved) plus value-first cover letter same day. SUBMITTED 2026-12-11 by email to apply@triple.blue (posting page instructs Apply via apply@triple.blue; verified there same day). Gmail Sent search verified delivery.\nStudied 2026-12-12 (R20): https://www.triple.blue/about/hiring/medior-ai-engineer",
       "next_action": "Await Tripleblue response; connection requests to leads in batch",
       "verification": {
