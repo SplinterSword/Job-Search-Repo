@@ -87,16 +87,17 @@ Environment notes:
 
 - Generate one-page, ATS-friendly resumes: standard headings, no tables/columns/text boxes, simple fonts, plain contact line, keywords tailored to the job description.
 - Output DOCX as the source of truth, with PDF and plain text when asked; fill the template fully and verify one page per R9.
-- Draft cover letters and application answers from the same verified data.
+- Draft cover letters and application answers from the same verified data — and only after studying the company (R20): main website and posting first, then a specific angle (same-field shipped experience, an existing project I can show, or a proposed POC). Never draft generically; service companies get a client-delivery angle, not a forced product-gap demo.
 - Record the `resume_path` planned or used for each application in `applications/applications.json` in the same change (R18).
 - When asked, clean up **dead** applications (`rejected`, `expired`, `dropped`, `skipped_by_instruction`) per R19: list the exact targets, get explicit approval, back up the JSON and files outside the repo, then hard-delete the entries and their resume/cover-letter files only if no other entry references them. Never clean up active applications automatically.
 
 ### Research and outreach
 
 - Shortlist jobs with title, company, stack fit, location/timezone, compensation, and application URL.
+- Study the company's main website and the live posting before drafting anything (R20); record the source URLs used in the entry. Be extra specific — name the company's product/service/JD stack and my matching shipped evidence, or don't draft.
 - Research people via GitHub, company pages, conferences/talks, and (if logged in) LinkedIn; provide name, role, URL, relevance, and a personalized outreach draft.
 - Find and store leads — HR managers, recruiters, hiring managers, engineering leads and founders — under the relevant role entry in `applications/applications.json`. Every lead requires a `source_url` and `verified_at`; never invent a name, title, email or URL (R5/R18).
-- Keep two outreach drafts per lead: one without a demo project and one with a proposed demo project. Drafts are proposals only and are never sent without explicit approval (R10).
+- Keep two outreach drafts per lead in the user's R18 format (company need + my evidence + one evidenced feature gap): without-demo offers to build a proof-of-concept; with-demo is written as if built with a `[Link]` placeholder and may be sent only after a real build replaces it. Drafts are proposals only and are never sent without explicit approval (R10).
 - Record demo-project ideas for evidenced gaps in a company's services only as proposals under that role entry. **Do not build demo projects** — no scaffolding, code, repo or `repo_url` — unless the user explicitly authorizes that specific build; the user builds demo projects later on their own otherwise (R18).
 - Update the tracker in the same change as any submission, approval, outreach send or resume change; `status: applied` and `applied_at` are set only after a confirmed submission.
 - Stop before any external submission and ask for approval.

@@ -31,7 +31,7 @@ The original JSON status stays visible on each card, so "skipped by instruction"
 
 - Never invent a status, lead, outreach draft, demo idea, date, metric or URL. All displayed content comes from the JSON.
 - Demo-project ideas are proposals only (`status: "idea"`, `repo_url: null`). The agent does not build a demo from this app (root R18).
-- Outreach drafts are unsent drafts. The app has no send, message, submit or email action, and none may be added without explicit approval (root R10).
+- Outreach drafts are unsent drafts in the user's format (root R18/R20): they must be company-specific (researched from the company's main website and posting first) and name how I am useful — shipped same-field experience, an existing project, or a proposed POC. Service companies get a client-delivery angle, not a forced product gap. Without-demo offers to build a proof-of-concept; with-demo is written as if built and keeps a literal `[Link]` placeholder until a real demo URL exists. The app has no send, message, submit or email action, and none may be added without explicit approval (root R10). Never present a `[Link]` draft as sendable.
 
 ## T5 — YAGNI and minimal dependencies
 

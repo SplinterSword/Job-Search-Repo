@@ -440,7 +440,7 @@ Role-centric: everything for a job role — company/role summaries, status, resu
       "relevance": "...", "outreach_status": "not_sent",
       "outreach_drafts": {
         "without_demo_project": "<draft text>",
-        "with_demo_project": "<draft text proposing a demo, never claiming one exists>"
+        "with_demo_project": "<draft text written as if the demo exists, with a literal [Link] placeholder; sendable only after a real build>"
       }
     }],
     "shared_lead_ids": ["<lead ids stored on a sibling entry for the same company>"],
@@ -516,18 +516,19 @@ Rules of thumb: a lead is stored in full on one entry only (prefer the submitted
 ### 7.6 Job-search workflow
 
 1. Search with Firecrawl/Playwright/direct APIs; shortlist with title, company, stack fit, location, salary, URL.
-2. Generate a tailored resume and cover-letter draft per shortlisted role.
-3. Research contacts (HR managers, recruiters, hiring managers, engineering leads, founders) with verified source URLs; output name, role, URL, relevance, outreach drafts.
-4. Fill forms with Playwright if asked; stop before final Submit and request approval (`rules.md` R10).
-5. Record everything in `applications/applications.json` per §7.7 in the same change — status, `resume_path`, leads, drafts and demo ideas first; never a separate leads file.
+2. **Study the company first (R20):** scrape/read the main website (home, about, products/services, clients/case studies, careers) and the live posting; record the source URLs in the entry. Extract specifics (what they sell, customers, stack, the problem behind the opening) and pick my usefulness angle in this order — same-field shipped experience → an existing project I can show → a proposed POC (user-built later). Product company: specific feature gap. Service/consultancy: client-delivery value (stack/domain/past comparable delivery; POC as a sample client scenario), not a forced own-product gap. No honest specific angle → record that, don't draft generically.
+3. Generate a tailored resume and cover-letter draft per shortlisted role, applying the specificity gate (R20): at least one company-specific detail + one named piece of my evidence with its metric where one exists.
+4. Research contacts (HR managers, recruiters, hiring managers, engineering leads, founders) with verified source URLs; output name, role, URL, relevance, outreach drafts.
+5. Fill forms with Playwright if asked; stop before final Submit and request approval (`rules.md` R10).
+6. Record everything in `applications/applications.json` per §7.7 in the same change — status, `resume_path`, leads, study sources, drafts and demo ideas first; never a separate leads file.
 
 ### 7.7 Recording status, leads and outreach drafts (R18)
 
 1. **Every role/company gets one entry** in `applications[]`. Real postings are `entry_type: "role"`; researched companies with no fitting role are `entry_type: "research_only"` (`role_title: null`, `status: "not_applied"`).
 2. **Status first.** Create entries as `not_applied` (or `shortlisted`/`prepared` as work progresses). On a confirmed submission — and only then — set `status: "applied"`, `applied_at`, approval fields. Accidental submissions are `applied_accidental`, recorded truthfully.
 3. **Leads under the role.** Store each verified lead once, on the most relevant entry (prefer submitted/active); siblings use `shared_lead_ids`. Every lead needs `source_url`, `verified_at`, `confidence`, `relevance` — no invented contacts (R5).
-4. **Two drafts per lead.** Write `outreach_drafts.without_demo_project` and `.with_demo_project` from verified evidence only. Drafts stay `outreach_status: "not_sent"` until the user approves an actual send (R10); update the tracker the same day a message is sent.
-5. **Demo ideas are proposals — do not build them.** Record evidenced gaps as `demo_project_ideas[]` with `gap` + `evidence_url` + `status: "idea"`. The agent does not scaffold, code, or create a repo/`repo_url` for a demo unless the user explicitly authorizes that build; the user builds demo projects later on their own. The with-demo draft proposes the build ("I could build…"), never implies it exists.
+4. **Two drafts per lead, in the user's format (R18).** Both follow: greeting → "I'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience." → company-need + my-evidence paragraph → gap paragraph → "Thank you for your time." + sign-off with the GitHub URL. The gap is one concrete feature derived only from stored evidence produced by the R20 study step (`demo_project_ideas[]`, else `value_proposition`/`company_summary`); for service/consultancy companies use a client-delivery angle instead of an own-product gap. Apply the R20 specificity gate before storing either draft. Without demo: "A feature like {feature} would do wonders for your platform, and I could build a small proof-of-concept for it and walk you through it live if that would be useful." With demo: "I found one feature gap in your products. It lacks {feature}. I think this feature will make your product better. I have built a small demo to show this and I would be happy to walk you through it live if that would be useful." + a standalone `[Link]` paragraph. The with-demo draft is a gated template — sendable only after a real build replaces `[Link]` with the live URL and records `repo_url`. Drafts stay `outreach_status: "not_sent"` until the user approves an actual send (R10); update the tracker the same day a message is sent.
+5. **Demo ideas are proposals — do not build them.** Record evidenced gaps as `demo_project_ideas[]` with `gap` + `evidence_url` + `status: "idea"`. The agent does not scaffold, code, or create a repo/`repo_url` for a demo unless the user explicitly authorizes that build; the user builds demo projects later on their own. The with-demo draft is written as if built, with `[Link]` as a placeholder — it becomes sendable only once the user has built the demo and the live URL replaces `[Link]`.
 6. **Resume path.** Set `resume_path` to the planned/used `base.docx`-derived resume and update it whenever the resume changes; the path must exist (R13).
 
 ### 7.8 Cleaning up dead applications (R19)
