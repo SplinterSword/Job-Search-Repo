@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "entry_types": [
       "role",
       "research_only"
@@ -2556,6 +2556,371 @@
         "checked_at": "2026-12-11",
         "source_url": "https://www.triple.blue/about/hiring/medior-ai-engineer"
       }
+    },
+    {
+      "entry_type": "role",
+      "company_aliases": [
+        "Autostep (YC)"
+      ],
+      "company_website": "https://autostep.ai/",
+      "company_summary": "YC-backed company offering Operational Intelligence: it discovers repetitive company tasks, prices them in real dollars, then builds agents or process changes through Auto-Fix and maintains a queryable Context Mining record. Product details read from https://autostep.ai/ and the YC profile.",
+      "role_summary": "Remote international contract role. Build automations, MCP integrations, dashboards and Mac/Windows desktop app features from customer request through deployment; Python/TypeScript, APIs and webhooks; LLM tool calling and RAG/embeddings a plus. New grads ok; US citizenship/visa not required.",
+      "job_url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "source_board": "Dover / YC Work at a Startup",
+      "location": "Remote - International (worldwide)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_required_per_posting",
+      "status": "applied",
+      "research_status": null,
+      "prepared_at": "2026-12-12",
+      "applied_at": "2026-12-12",
+      "approved_by_user": true,
+      "approval_note": "User instruction 2026-12-12: \"you can submit without approval this time\" (batch pre-authorisation for worldwide-remote applications).",
+      "resume_path": "applications/resumes/autostep-swe-ai-fde.docx",
+      "cover_letter_path": "applications/cover-letters/autostep-swe-ai-fde.md",
+      "form_answers": {
+        "first_name": "Sparsh",
+        "last_name": "Jain",
+        "email": "sparshj2003@gmail.com",
+        "linkedin": "https://linkedin.com/in/sparsh-jain2003",
+        "walkthrough": "https://youtu.be/i9nKra_EvrE (Octogen demo; described what I personally built)"
+      },
+      "value_proposition": "Autostep builds agents that act on a company's real operational data; my ElevIQ AI chat agent used tool calling over live organization data, and my Medicoed revision engine used RAG over 100+ page PDFs. Both shipped in TypeScript/Python.",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "autostep-aidan-pratt",
+          "name": "Aidan Pratt",
+          "title": "Founder/CEO",
+          "profile_url": "https://www.linkedin.com/in/aidan-pratt",
+          "source_url": "https://www.ycombinator.com/companies/autostep",
+          "verified_at": "2026-12-12",
+          "confidence": "high",
+          "relevance": "Founder and hiring manager for the SWE/AI Engineer/FDE Contractor role; verified on the YC company profile.",
+          "outreach_status": "sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Aidan,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAutostep maps how work happens across a company, ranks repetitive tasks by cost and impact, and then fixes them with agents or process changes. Your contractor role asks for someone who can take a customer request through deployment with Python or TypeScript, API and webhook integrations, and LLM agents that call tools. At Cognitive Sprints I built an AI chat agent with tool-calling access to live organization data and a knowledge base, and I replaced a proposed web-scraping approach with official CIP CSV datasets, fuzzy matching and the O*NET API, which delivered automatic role and capability assignment with only minor fixes. At Medicoed I built source-cited retrieval over 100+ page medical PDFs using semantic chunking.\n\nA feature like a replayable decision trace for each recommended fix, showing the observed task steps, the estimated cost and the measured change after deployment would do wonders for your platform, and I could build a small proof-of-concept for it and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Aidan,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nAutostep maps how work happens across a company, ranks repetitive tasks by cost and impact, and then fixes them with agents or process changes. Your contractor role asks for someone who can take a customer request through deployment with Python or TypeScript, API and webhook integrations, and LLM agents that call tools. At Cognitive Sprints I built an AI chat agent with tool-calling access to live organization data and a knowledge base, and I replaced a proposed web-scraping approach with official CIP CSV datasets, fuzzy matching and the O*NET API, which delivered automatic role and capability assignment with only minor fixes. At Medicoed I built source-cited retrieval over 100+ page medical PDFs using semantic chunking.\n\nI found one feature gap in your products. It lacks a replayable decision trace for each recommended fix, showing the observed task steps, the estimated cost and the measured change after deployment. I think this feature will make your product better. I have built a small demo to show this and I would be happy to walk you through it live if that would be useful.\n\n[Link]\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Full no-demo draft sent via LinkedIn free message 2026-12-12; thread https://www.linkedin.com/messaging/thread/2-MzE4MzI2YWYtMGFmMC00ODljLWIzZjUtYzY1MjAyMDdjYThhXzIwMA==/ . User instruction 2026-12-12: draft, send connection request and send message if possible for the applied-role batch."
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "autostep-decision-trace",
+          "gap": "A replayable decision trace for each recommended fix is not described on the product pages, which show cost ranking and context mining but no step-by-step record of what was observed and what changed after the fix.",
+          "evidence_url": "https://www.ycombinator.com/companies/autostep",
+          "idea": "Build a small proof-of-concept that replays a captured repetitive task, shows the ranked cost, the suggested agent or process change, and the measured delta after deployment.",
+          "why_it_helps": "Closes the loop between Operational Intelligence and Auto-Fix so customers can audit why a fix was recommended and whether it paid off.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Worldwide-remote batch. Company studied 2026-12-12: autostep.ai home + YC job page + Dover application form. Application requires a Loom/YouTube walkthrough of work I personally built; repo project demo videos are available. Cloudflare Turnstile on the Dover form. SUBMITTED 2026-12-12 via Dover; confirmation page: \"Thanks for applying!\". Resume PDF attached. Outreach prepared 2026-12-12 for Aidan Pratt (Founder/CEO, YC-verified) with both drafts and one evidenced demo idea. Not sent at the time of writing.",
+      "next_action": "Await response",
+      "verification": {
+        "checked_at": "2026-12-12",
+        "source_url": "https://autostep.ai/",
+        "posting_url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor"
+      },
+      "id": "autostep-swe-ai-fde",
+      "company": "Autostep",
+      "role_title": "SWE/AI Engineer/FDE Contractor"
+    },
+    {
+      "entry_type": "role",
+      "company_aliases": [],
+      "company_website": "https://canonical.com/",
+      "company_summary": "Company behind Ubuntu, delivering open-source software and operating systems to enterprise and cloud customers. 1,200+ colleagues in 75+ countries, very few office-based roles; Ubuntu engineering spans Foundations, Server, Desktop and Debcrafters using Rust, Go, Flutter and Python. Read from canonical.com/careers and the job pages.",
+      "role_summary": "Globally distributed junior role working across Ubuntu engineering: design, build, package, integrate, test and ship open-source software; development in Rust, Go, Flutter and Python, packaging with Debian/Snap, automation and distro engineering.",
+      "job_url": "https://canonical.com/careers/6707669",
+      "source_board": "Canonical careers",
+      "location": "Home based - Worldwide",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "in_preparation",
+      "research_status": null,
+      "prepared_at": "2026-12-12",
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": "applications/resumes/canonical-junior-ubuntu.docx",
+      "cover_letter_path": "applications/cover-letters/canonical-junior-ubuntu.md",
+      "form_answers": {},
+      "value_proposition": "Canonical hires junior engineers who can both design and ship open-source systems; I build in Python/Go, wrote 24MB Dockerfiles and least-privilege GCP CI/CD pipelines at Medicoed, and contributed four merged PRs to Layer5's Sistent design system.",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Worldwide-remote batch. Company studied 2026-12-12: canonical.com/careers/6707669 + job description; form includes country dropdown (India available), academic-recognition questions and privacy consent. No academic ranking claimed; answer truthfully. BLOCKED, not submitted 2026-12-12: the application form requires attestation \"I agree to use only my own words. I understand that plagiarism, the use of AI or other generated content will disqualify my application.\" Materials were AI-assisted, so answering Yes would be false. Resume and cover letter are prepared on disk. Browser prep 2026-12-12: factual fields prefilled in tab 2 (name, email, phone, degree result CGPA 7.74/10, website, LinkedIn, 4 companies, country India, nationality Indian, canonical-junior-ubuntu.pdf attached). Written answers, project preference, travel/privacy consent and the own-words attestation left for the user. Cover letter canonical-junior-ubuntu.txt attached to the open browser form 2026-12-12 (prepared draft; user must rewrite in own words before ticking the no-AI-content attestation). Cover letter rewritten 2026-12-12 using the user's own wording about daily TypeScript/JavaScript/Python and Go side projects such as GitMarks (Neovim plugin like Harpoon with a Go + MongoDB cloud-sync backend). The Canonical resume third project was swapped from EyeNet to GitMarks and the regenerated one-page PDF plus rewritten .txt were re-uploaded to the open browser form.",
+      "next_action": "User reviews and rewrites the application answers in their own words, then submits personally at canonical.com/careers/6707669/application",
+      "verification": {
+        "checked_at": "2026-12-12",
+        "source_url": "https://canonical.com/careers/6707669"
+      },
+      "id": "canonical-junior-ubuntu",
+      "company": "Canonical",
+      "role_title": "Junior Ubuntu Software Engineer"
+    },
+    {
+      "entry_type": "role",
+      "company_aliases": [],
+      "company_website": "https://canonical.com/",
+      "company_summary": "Company behind Ubuntu and a globally distributed open-source engineering org. Its Web and UI team maintains the shared React component toolkit canonical/react-components and the Vanilla Framework presentation layer, building data-rich enterprise frontends with JS, CSS, React and Flutter over REST APIs. Read from canonical.com/careers and the job description.",
+      "role_summary": "Globally remote role to design and implement well-tested, documented web/Flutter frontends, participate in code and architectural reviews, contribute to technical specifications and documentation, deploy and operate services. Salary $48K-$70K per year on the hiring feed.",
+      "job_url": "https://job-boards.greenhouse.io/canonical/jobs/5150422",
+      "source_board": "Greenhouse / Canonical careers",
+      "location": "Home based - Worldwide",
+      "compensation_raw": "$48K - $70K per year (as listed on Himalayas)",
+      "visa_sponsorship": "not_stated",
+      "status": "in_preparation",
+      "research_status": null,
+      "prepared_at": "2026-12-12",
+      "applied_at": null,
+      "approved_by_user": false,
+      "approval_note": null,
+      "resume_path": "applications/resumes/canonical-web-frontend.docx",
+      "cover_letter_path": "applications/cover-letters/canonical-web-frontend.md",
+      "form_answers": {},
+      "value_proposition": "Canonical's central team builds a shared React component toolkit and Vanilla Framework; I shipped ElevIQ's 10+ screen portal by reusing components, demoed it to investors and clients, and contributed four merged PRs to Layer5's Sistent design system.",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [],
+      "notes": "Worldwide-remote batch. Company studied 2026-12-12: canonical.com/careers and the Greenhouse job posting; Greenhouse form expects resume, contact details and work authorization questions. BLOCKED, not submitted 2026-12-12: the application form requires attestation \"I agree to use only my own words. I understand that plagiarism, the use of AI or other generated content will disqualify my application.\" Materials were AI-assisted, so answering Yes would be false. Resume and cover letter are prepared on disk.",
+      "next_action": "User reviews and rewrites the application answers in their own words, then submits personally at job-boards.greenhouse.io/canonical/jobs/5150422",
+      "verification": {
+        "checked_at": "2026-12-12",
+        "source_url": "https://job-boards.greenhouse.io/canonical/jobs/5150422"
+      },
+      "id": "canonical-web-frontend",
+      "company": "Canonical",
+      "role_title": "Web Frontend Engineer - JS, CSS, React, Flutter"
+    },
+    {
+      "entry_type": "role",
+      "company_aliases": [
+        "Spotter Labs",
+        "Spotter AI"
+      ],
+      "company_website": "https://spotter.ai/",
+      "company_summary": "Fast-growing US-based trucking and e-commerce supply-chain startup using AI to detect and manage delivery disruptions. Hiring a distributed team worldwide for React frontends, Django backends and algorithmic scoring/ranking systems. Read from the Teamtailor careers site and the job description.",
+      "role_summary": "Fully remote role owning features end to end across React/MUI and Python/Django, including data models, REST APIs, UI, and algorithmic/AI scoring logic; GCP, Redis and Docker/Kubernetes listed as bonus. Locations include Bangalore, IN plus Buenos Aires, Medellin, Guadalajara, Lahore, Manila and Dhaka.",
+      "job_url": "https://careers.spotter.ai/jobs/716929-remote-fullstack-engineer-react-django-ai-systems",
+      "source_board": "Teamtailor / Spotter careers",
+      "location": "Fully remote (Bangalore, IN and other countries listed)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "applied",
+      "research_status": null,
+      "prepared_at": "2026-12-12",
+      "applied_at": "2026-12-12",
+      "approved_by_user": true,
+      "approval_note": "User instruction 2026-12-12: \"you can submit without approval this time\" (batch pre-authorisation for worldwide-remote applications).",
+      "resume_path": "applications/resumes/spotter-fullstack-react-django.docx",
+      "cover_letter_path": "applications/cover-letters/spotter-fullstack-react-django.md",
+      "form_answers": {
+        "live_in_usa": "No",
+        "willing_assessment": "Yes",
+        "location": "India",
+        "first_name": "Sparsh",
+        "last_name": "Jain",
+        "email": "sparshj2003@gmail.com",
+        "privacy_consent": true
+      },
+      "value_proposition": "Spotter surfaces algorithmic scoring/ranking in a React UI; I replaced keyword heuristics with semantic similarity and LLM evaluation on a 35+ screen clinical simulation and shipped a React/TypeScript portal from a blank repo.",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "spotter-peidi-wu",
+          "name": "Peidi Wu",
+          "title": "Co-Founder & CEO",
+          "profile_url": "https://www.linkedin.com/in/peidiwu",
+          "source_url": "https://www.crunchbase.com/person/peidi-wu",
+          "verified_at": "2026-12-12",
+          "confidence": "high",
+          "relevance": "Co-founder and CEO of Spotter, final decision maker on the two remote engineering roles; verified via LinkedIn and Crunchbase.",
+          "outreach_status": "approved_to_send",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Peidi,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nSpotter.ai is an AI operating system for trucking that automates dispatch, dynamic routing, safety, maintenance and billing, and your open full-stack and backend roles ask for engineers who can implement scoring, ranking and decision rules. At Medicoed I replaced keyword heuristics with semantic similarity and LLM evaluation on a 35+ screen clinical simulation, resulting in fair assessment when final diagnoses used different wording. I also built source-cited retrieval over 100+ page medical PDFs and deployed both products with optimized 24MB Dockerfiles and least-privilege GCP CI/CD pipelines.\n\nA feature like a routing exception decision log that shows which rule fired, why a load was replanned and the before and after cost impact would do wonders for your platform, and I could build a small proof-of-concept for it and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Peidi,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nSpotter.ai is an AI operating system for trucking that automates dispatch, dynamic routing, safety, maintenance and billing, and your open full-stack and backend roles ask for engineers who can implement scoring, ranking and decision rules. At Medicoed I replaced keyword heuristics with semantic similarity and LLM evaluation on a 35+ screen clinical simulation, resulting in fair assessment when final diagnoses used different wording. I also built source-cited retrieval over 100+ page medical PDFs and deployed both products with optimized 24MB Dockerfiles and least-privilege GCP CI/CD pipelines.\n\nI found one feature gap in your products. It lacks a routing exception decision log that shows which rule fired, why a load was replanned and the before and after cost impact. I think this feature will make your product better. I have built a small demo to show this and I would be happy to walk you through it live if that would be useful.\n\n[Link]\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Cold LinkedIn message was Premium-gated. Connection request with a 149-character note sent 2026-12-12 (\"Invitation sent to Peidi.\"). Full no-demo draft queued to send on acceptance; not delivered yet. User instruction 2026-12-12: draft, send connection request and send message if possible for the applied-role batch."
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "spotter-exception-decision-log",
+          "gap": "The about page describes dynamic routing AI and automated exception handling but does not describe a decision log showing which rule caused a reroute and its cost impact.",
+          "evidence_url": "https://spotter.ai/about",
+          "idea": "Build a small proof-of-concept exception decision log that records the triggering rule, the reroute decision and the before and after cost for a load.",
+          "why_it_helps": "Makes automated dispatch decisions auditable for dispatchers and gives the product a concrete proof of the value of its routing logic.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Worldwide-remote batch. Company studied 2026-12-12: spotter.ai careers site and job description. Django and MUI not in repo experience; framed as transferable from FastAPI/Flask and React, never claimed as used. SUBMITTED 2026-12-12 via Teamtailor; confirmation page \"Thanks for applying\", application id 0d87dd46-9407-4cd2-9dbc-068182b72a29. Outreach prepared 2026-12-12 for Peidi Wu (Co-Founder & CEO), lead stored here and shared with the backend role. Not sent at time of writing.",
+      "next_action": "Await coding-assessment invitation",
+      "verification": {
+        "checked_at": "2026-12-12",
+        "source_url": "https://careers.spotter.ai/jobs/716929-remote-fullstack-engineer-react-django-ai-systems"
+      },
+      "id": "spotter-fullstack-react-django",
+      "company": "Spotter",
+      "role_title": "Remote FullStack Engineer - React + Django, AI Systems"
+    },
+    {
+      "entry_type": "role",
+      "company_aliases": [
+        "Spotter Labs",
+        "Spotter AI"
+      ],
+      "company_website": "https://spotter.ai/",
+      "company_summary": "Fast-growing US-based trucking and e-commerce supply-chain startup using AI to detect and manage delivery disruptions, hiring worldwide for algorithmic and backend systems. Read from the Teamtailor careers site and the job description.",
+      "role_summary": "Fully remote Python/Django backend role building scoring, ranking and decision-rule systems for supply-chain disruptions; locations include Bangalore, IN plus Buenos Aires, Medellin, Guadalajara, Lahore, Manila and Dhaka.",
+      "job_url": "https://careers.spotter.ai/jobs/707632-remote-backend-django-engineer-ai-algorithmic-systems",
+      "source_board": "Teamtailor / Spotter careers",
+      "location": "Fully remote (Bangalore, IN and other countries listed)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "in_preparation",
+      "research_status": null,
+      "prepared_at": "2026-12-12",
+      "applied_at": null,
+      "approved_by_user": true,
+      "approval_note": "User instruction 2026-12-12: \"you can submit without approval this time\" (batch pre-authorisation for worldwide-remote applications).",
+      "resume_path": "applications/resumes/spotter-backend-django.docx",
+      "cover_letter_path": "applications/cover-letters/spotter-backend-django.md",
+      "form_answers": {
+        "live_in_usa": "No",
+        "willing_assessment": "Yes",
+        "location": "India",
+        "first_name": "Sparsh",
+        "last_name": "Jain",
+        "email": "sparshj2003@gmail.com",
+        "privacy_consent": true
+      },
+      "value_proposition": "Spotter's backend scores and ranks disruptions; I built semantic scoring and LLM evaluation for a 35+ screen simulation and source-cited retrieval over 100+ page PDFs, deployed with 24MB Dockerfiles and GCP CI/CD.",
+      "open_roles": [],
+      "leads": [],
+      "shared_lead_ids": [
+        "spotter-peidi-wu"
+      ],
+      "demo_project_ideas": [
+        {
+          "id": "spotter-exception-decision-log",
+          "gap": "The about page describes dynamic routing AI and automated exception handling but does not describe a decision log showing which rule caused a reroute and its cost impact.",
+          "evidence_url": "https://spotter.ai/about",
+          "idea": "Build a small proof-of-concept exception decision log that records the triggering rule, the reroute decision and the before and after cost for a load.",
+          "why_it_helps": "Makes automated dispatch decisions auditable for dispatchers and gives the product a concrete proof of the value of its routing logic.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Worldwide-remote batch. Company studied 2026-12-12: spotter.ai careers site and job description. Django not claimed as prior experience; FastAPI/Flask and REST APIs are the evidence. Form submitted 2026-12-12 via Teamtailor but landing page was \"Verify your email\": \"We’ve sent you an email. Please click the verification link in the email to complete your application.\" Not counted as applied until verification is confirmed. No resend link or contact control exists on the verification page (checked live 2026-12-12); the page only says to check spam or contact the employer. Uses shared lead spotter-peidi-wu stored on spotter-fullstack-react-django; same evidenced demo idea.",
+      "next_action": "User checks sparshj2003@gmail.com and clicks the Spotter verification link to complete the application",
+      "verification": {
+        "checked_at": "2026-12-12",
+        "source_url": "https://careers.spotter.ai/jobs/707632-remote-backend-django-engineer-ai-algorithmic-systems"
+      },
+      "id": "spotter-backend-django",
+      "company": "Spotter",
+      "role_title": "Remote Backend Django Engineer - AI & Algorithmic Systems"
+    },
+    {
+      "entry_type": "role",
+      "company_aliases": [],
+      "company_website": "https://www.getclera.com/",
+      "company_summary": "Recruiting marketplace that introduces candidates to startups and sends applications on their behalf; its product uses LLM-powered agents, retrieval and ranking to connect candidates and employers. Read from getclera.com and the Ashby job page.",
+      "role_summary": "Remote full-time role building and operating production AI features: LLM-powered agents, retrieval and ranking, RAG pipelines grounded in reliable data, model evaluation and production monitoring. Posting location field says remote; the body text has an unresolved on-site note.",
+      "job_url": "https://jobs.ashbyhq.com/Clera/03286169-2a35-41db-b096-0044c13cfe44",
+      "source_board": "Ashby",
+      "location": "Remote (posting body has unresolved on-site note)",
+      "compensation_raw": "Not published",
+      "visa_sponsorship": "not_stated",
+      "status": "applied",
+      "research_status": null,
+      "prepared_at": "2026-12-12",
+      "applied_at": "2026-12-12",
+      "approved_by_user": true,
+      "approval_note": "User instruction 2026-12-12: \"you can submit without approval this time\" (batch pre-authorisation for worldwide-remote applications).",
+      "resume_path": "applications/resumes/clera-ai-engineer-core-product.docx",
+      "cover_letter_path": "applications/cover-letters/clera-ai-engineer-core-product.md",
+      "form_answers": {
+        "name": "Sparsh Jain",
+        "email": "sparshj2003@gmail.com",
+        "linkedin": "https://linkedin.com/in/sparsh-jain2003",
+        "work_authorization": "No"
+      },
+      "value_proposition": "Clera builds LLM agents and RAG for candidate-employer matching; my ElevIQ agent called tools over live organization data and I replaced a scraping plan with official CIP CSV datasets, fuzzy matching and the O*NET API for automatic capability assignment.",
+      "open_roles": [],
+      "leads": [
+        {
+          "id": "clera-sebastian-scott",
+          "name": "Sebastian Scott",
+          "title": "Co-Founder",
+          "profile_url": "https://www.linkedin.com/in/jsebastianscott",
+          "source_url": "https://www.linkedin.com/in/jsebastianscott/en",
+          "verified_at": "2026-12-12",
+          "confidence": "high",
+          "relevance": "Co-founder of Clera and recruiter-side decision maker for the AI Engineer, Core Product role; verified on the public LinkedIn profile.",
+          "outreach_status": "sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Sebastian,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nClera replaces job applications with introductions and pitches candidates directly to matching startups, and the Core Product role builds LLM agents, retrieval and ranking, RAG pipelines and evaluation systems for those matches. At Cognitive Sprints I built an AI chat agent with tool-calling access to live organization data and a knowledge base. I also delivered automatic capability assignment from official CIP CSV datasets, fuzzy matching and the O*NET API, with only minor fixes after launch.\n\nA feature like an evidence-linked intro brief that attaches each candidate's shipped work and metrics to the pitch sent to a founder would do wonders for your platform, and I could build a small proof-of-concept for it and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Sebastian,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nClera replaces job applications with introductions and pitches candidates directly to matching startups, and the Core Product role builds LLM agents, retrieval and ranking, RAG pipelines and evaluation systems for those matches. At Cognitive Sprints I built an AI chat agent with tool-calling access to live organization data and a knowledge base. I also delivered automatic capability assignment from official CIP CSV datasets, fuzzy matching and the O*NET API, with only minor fixes after launch.\n\nI found one feature gap in your products. It lacks an evidence-linked intro brief that attaches each candidate's shipped work and metrics to the pitch sent to a founder. I think this feature will make your product better. I have built a small demo to show this and I would be happy to walk you through it live if that would be useful.\n\n[Link]\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Full no-demo draft sent via LinkedIn free message 2026-12-12; thread https://www.linkedin.com/messaging/thread/2-MGYxNDdjNjktOTQyYS00YWQ3LTk4MzYtMmI1NDM3ODZmODc3XzIwMA==/ . User instruction 2026-12-12: draft, send connection request and send message if possible for the applied-role batch."
+        },
+        {
+          "id": "clera-alexander-farr",
+          "name": "Alexander Farr",
+          "title": "Co-Founder",
+          "profile_url": "https://www.linkedin.com/in/alex-farr",
+          "source_url": "https://www.linkedin.com/in/alex-farr",
+          "verified_at": "2026-12-12",
+          "confidence": "high",
+          "relevance": "Co-founder of Clera with a product and candidate-network remit, relevant to the AI Engineer, Core Product role; verified on the public LinkedIn profile.",
+          "outreach_status": "sent",
+          "outreach_drafts": {
+            "without_demo_project": "Hi Alexander,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nClera is the career agent that learns what people want and pitches them to matching startups, and your AI Engineer role is responsible for retrieval, ranking, RAG and model evaluation behind those matches. At Medicoed I built source-cited retrieval over 100+ page medical PDFs with semantic chunking and typed metadata, and I evaluated a hybrid retrieval system using BM25, reciprocal-rank fusion and cross-encoder reranking with precision, recall and F1@k. At Cognitive Sprints I built an AI chat agent that called tools over live organization data.\n\nA feature like a match-quality feedback loop that records which introduction converts and feeds that signal back into retrieval ranking would do wonders for your platform, and I could build a small proof-of-concept for it and walk you through it live if that would be useful.\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword",
+            "with_demo_project": "Hi Alexander,\n\nI'm Sparsh Jain, a Full Stack Engineer with 1.5 years of experience.\n\nClera is the career agent that learns what people want and pitches them to matching startups, and your AI Engineer role is responsible for retrieval, ranking, RAG and model evaluation behind those matches. At Medicoed I built source-cited retrieval over 100+ page medical PDFs with semantic chunking and typed metadata, and I evaluated a hybrid retrieval system using BM25, reciprocal-rank fusion and cross-encoder reranking with precision, recall and F1@k. At Cognitive Sprints I built an AI chat agent that called tools over live organization data.\n\nI found one feature gap in your products. It lacks a match-quality feedback loop that records which introduction converts and feeds that signal back into retrieval ranking. I think this feature will make your product better. I have built a small demo to show this and I would be happy to walk you through it live if that would be useful.\n\n[Link]\n\nThank you for your time.\n\nSparsh Jain\nhttps://github.com/SplinterSword"
+          },
+          "notes": "Full no-demo draft sent via LinkedIn free message 2026-12-12; thread https://www.linkedin.com/messaging/thread/2-ZWIwNDcxOTAtZWU3NS00ZTZmLWI2YjAtNjI3NjQ2MTBhYzc3XzIwMA==/ . User instruction 2026-12-12: draft, send connection request and send message if possible for the applied-role batch."
+        }
+      ],
+      "shared_lead_ids": [],
+      "demo_project_ideas": [
+        {
+          "id": "clera-evidence-linked-intro",
+          "gap": "The product pitches candidates directly to startups but the public product page does not describe attaching verifiable shipped work and metrics to each introduction.",
+          "evidence_url": "https://www.getclera.com/",
+          "idea": "Build a small proof-of-concept intro brief that pairs a candidate pitch with named shipped projects, metrics and links to public demos.",
+          "why_it_helps": "Gives founders concrete evidence for a match and helps candidates show what they can do rather than claim it.",
+          "status": "idea",
+          "repo_url": null
+        },
+        {
+          "id": "clera-match-feedback-loop",
+          "gap": "The recruiting product describes introductions and coaching but no public signal that conversion feedback is fed back into retrieval ranking.",
+          "evidence_url": "https://jobs.ashbyhq.com/Clera/03286169-2a35-41db-b096-0044c13cfe44",
+          "idea": "Build a small proof-of-concept that records which introductions convert and uses that signal to reorder retrieval results in a local index.",
+          "why_it_helps": "Improves match relevance over time using the same retrieval and ranking work this role owns.",
+          "status": "idea",
+          "repo_url": null
+        }
+      ],
+      "notes": "Worldwide-remote batch. Company studied 2026-12-12: getclera.com + Ashby posting. Location conflict recorded honestly (ATS field: remote; body: on-site, primary location not provided). Verify in application form before claiming remote eligibility. SUBMITTED 2026-12-12 via Ashby; confirmation: \"Your application was successfully submitted.\" Work-authorization answer was No because the posting names no country and existing authorization is inaccurate. Email verification not requested. Outreach prepared 2026-12-12 for Sebastian Scott and Alexander Farr, both co-founders verified on LinkedIn. Not sent at time of writing.",
+      "next_action": "Await response",
+      "verification": {
+        "checked_at": "2026-12-12",
+        "source_url": "https://www.getclera.com/",
+        "posting_url": "https://jobs.ashbyhq.com/Clera/03286169-2a35-41db-b096-0044c13cfe44"
+      },
+      "id": "clera-ai-engineer-core-product",
+      "company": "Clera",
+      "role_title": "AI Engineer, Core Product"
     }
   ]
 }

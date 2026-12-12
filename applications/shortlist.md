@@ -143,3 +143,33 @@ User instruction 2026-12-10: "move forward without my confirmation and apply to 
 - **Optimizely:** APPLIED (SmartRecruiters success page).
 - **Tripleblue:** APPLIED by email to apply@triple.blue (Gmail Sent verified with docx attachment).
 - **New leads:** 7 connection requests sent (Vishal Sankhla, Anshu Jain, Dhruv Parthasarathy, NK Sharma, Andrew Templeton, Rafael Galbe, Debasis Roy); Tanay Tandon + Freek Boelders have no Connect option; Bram van de Meerendonk has no LinkedIn profile URL (company page only).
+
+
+## Update 2026-12-12 — worldwide-remote batch (5-8 roles)
+
+User instruction: apply to new jobs with worldwide remote locations, not only India/US/Europe; pre-authorised to submit this batch without further approval. Scope agreed: global-remote, India-eligible postings; target 5-8 roles. All six postings below were checked open on 2026-12-12 via Firecrawl `jobs_search` and studied from their own sites before drafting. Tailored one-page DOCX resumes (with PDF copies), value-first cover letters and tracker entries were created for each.
+
+| Role | Company | Location / remote | Pay | Outcome |
+|---|---|---|---|---|
+| SWE/AI Engineer/FDE Contractor | Autostep (YC) | Remote - International; US visa not required | Not published | **APPLIED 2026-12-12** (Dover: "Thanks for applying!") |
+| Remote FullStack Engineer - React + Django, AI Systems | Spotter | Fully remote; Bangalore, IN + Argentina, Colombia, Mexico, Pakistan, Philippines, Bangladesh | Not published | **APPLIED 2026-12-12** (Teamtailor: "Thanks for applying") |
+| AI Engineer, Core Product | Clera | Remote (ATS field; posting body has unresolved on-site note) | Not published | **APPLIED 2026-12-12** (Ashby success page) |
+| Remote Backend Django Engineer - AI & Algorithmic Systems | Spotter | Fully remote; same country list as above | Not published | Form submitted 2026-12-12 but **email verification pending**; user must click the link to complete. Not counted as applied. |
+| Junior Ubuntu Software Engineer | Canonical | Home based - Worldwide | Not published | **BLOCKED, not submitted**: form requires attestation of no AI-generated content; answering Yes would be false. User to submit personally in own words. |
+| Web Frontend Engineer - JS, CSS, React, Flutter | Canonical | Home based - Worldwide | $48K-$70K/yr (Himalayas listing) | **BLOCKED, not submitted**: same AI-content attestation. User to submit personally in own words. |
+
+Materials: `applications/resumes/{autostep-swe-ai-fde, canonical-junior-ubuntu, canonical-web-frontend, spotter-fullstack-react-django, spotter-backend-django, clera-ai-engineer-core-product}.docx` and matching `.md`/`.txt` cover letters. Status, sources and form answers are in `applications/applications.json`. No leads or demo projects were created in this batch.
+
+
+## Update 2026-12-12 — outreach for applied roles
+
+User approved drafts, connection requests and sending where possible. Applied roles only: Autostep, Spotter (full-stack and backend), Clera. Company study reused from the application batch; leads verified from YC, LinkedIn and Crunchbase; all four have both R18 drafts and evidenced demo ideas recorded in `applications/applications.json`.
+
+| Lead | Company | Outcome |
+|---|---|---|
+| Aidan Pratt, Founder/CEO | Autostep | Full no-demo draft sent by LinkedIn message |
+| Peidi Wu, Co-Founder & CEO | Spotter | Cold message Premium-gated; connection request with short note sent, full draft queued on acceptance |
+| Sebastian Scott, Co-Founder | Clera | Full no-demo draft sent by LinkedIn message |
+| Alexander Farr, Co-Founder | Clera | Full no-demo draft sent by LinkedIn message |
+
+Demo ideas are proposals only (`status: idea`, no repo): Autostep replayable decision trace; Spotter routing exception decision log; Clera evidence-linked intro brief and match-feedback loop. No demo project was built. With-demo drafts remain gated by a real build and a live URL.
