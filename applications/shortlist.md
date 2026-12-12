@@ -173,3 +173,20 @@ User approved drafts, connection requests and sending where possible. Applied ro
 | Alexander Farr, Co-Founder | Clera | Full no-demo draft sent by LinkedIn message |
 
 Demo ideas are proposals only (`status: idea`, no repo): Autostep replayable decision trace; Spotter routing exception decision log; Clera evidence-linked intro brief and match-feedback loop. No demo project was built. With-demo drafts remain gated by a real build and a live URL.
+
+
+## Update 2026-12-12 — in-office batch (worldwide, visa sponsorship)
+
+User instruction: also try in-office jobs, worldwide with sponsorship; open to relocating with sponsorship; pre-authorised to submit this batch. `rules.md` was not changed (temporary scope only). Firecrawl credits ran out mid-batch ("Your Firecrawl credits ran out. Daily MCP credits refresh in 3h 16m. Add credits or upgrade to keep going: https://www.firecrawl.dev/billing/6hf1yqwpqp7s17pya41h2ww367f4hgkw"), so later screenings used direct HTTP, LinkedIn guest pages and employer ATS pages, each verified live in the browser before applying.
+
+| Role | Company | Location | Pay | Outcome |
+|---|---|---|---|---|
+| Software Engineer, Autonomous Lab | Periodic Labs | Menlo Park, CA (on-site) | $300K-$350K base + equity; visa sponsorship Yes | **APPLIED 2026-12-12** (Ashby success page) |
+| Full Stack Software Engineer - Agentic AI | NinjaTech AI | Sydney, NSW (on-site) | A$160K-A$190K + equity | **APPLIED 2026-12-12** (Ashby success page) |
+| Software Engineer 1 - Backend (Everyday Labs) | noon | Dubai, UAE | Not published | **APPLIED 2026-12-12** (joinnoon success page, Google SSO sign-in) |
+| Associate AI Engineer | Zurich Insurance Singapore | Singapore | Not published | **BLOCKED**: SuccessFactors requires creating a candidate account with a password (not created by agent); LinkedIn-apply option produced no flow. Agent can finish after user creates/logs into the account. |
+| Graduate AI Engineer | Superloop | Sydney (hybrid) | Not published | **BLOCKED**: Teamtailor screens on current Sydney base and AU/NZ citizenship/PR (both No truthfully) plus a required salary figure not in the repo. Not falsified. |
+
+Screened out with reasons: Galileo (Japan) hard-requires JLPT N3 Japanese for work/interviews; Alfa AI listing is an unnamed client via a recruiter (3+ yrs, Kafka/Elasticsearch gaps); Fireflies.ai asks 3+ years; MENA Alliances Amman form is a mismatched grant-writing template that cannot be answered truthfully; WGU Associate SWE Workday tenant returns an unavailable page; Anthropic Staff+ roles are level mismatches.
+
+Materials: `applications/resumes/{periodic-labs-software-engineer, ninjatech-full-stack-software-engineer, zurich-associate-ai-engineer, noon-sde1-backend, superloop-graduate-ai-engineer}.docx` (+ PDF copies) and matching cover letters. Status, sources and form answers are in `applications/applications.json`. No leads or demo projects were created in this batch.
