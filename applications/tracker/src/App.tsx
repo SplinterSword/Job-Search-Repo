@@ -191,10 +191,12 @@ function Detail({
   entry,
   onClose,
   onView,
+  onMove,
 }: {
   entry: ApplicationEntry
   onClose: () => void
   onView: (kind: ViewerKind) => void
+  onMove: (column: ColumnKey) => void
 }) {
   // Escape is handled in App so the nested viewer takes priority over this modal.
 
@@ -238,6 +240,22 @@ function Detail({
               <Field label="Approval note" value={entry.approval_note} />
               <Field label="Next action" value={entry.next_action} />
               <Field label="Notes" value={entry.notes} />
+            </div>
+            <div className="move-row">
+              <span className="field-label">Move to</span>
+              <div className="move-buttons">
+                {COLUMNS.map((column) => (
+                  <button
+                    key={column.key}
+                    type="button"
+                    className="move-button"
+                    disabled={entry.status === column.status}
+                    onClick={() => onMove(column.key)}
+                  >
+                    {column.label}
+                  </button>
+                ))}
+              </div>
             </div>
           </section>
 
@@ -349,6 +367,7 @@ export default function App() {
   const [notice, setNotice] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
   const [dragging, setDragging] = useState<string | null>(null)
+  const [overColumn, setOverColumn] = useState<ColumnKey | null>(null)
 
   useEffect(() => {
     const handler = (event: KeyboardEvent) => {
@@ -442,12 +461,22 @@ export default function App() {
             return (
               <section
                 key={column.key}
-                className={`column ${dragging ? 'drop-target' : ''}`}
+                className={`column ${overColumn === column.key ? 'drop-target' : ''}`}
                 onDragOver={(event) => event.preventDefault()}
+                onDragEnter={(event) => {
+                  event.preventDefault()
+                  if (dragging) setOverColumn(column.key)
+                }}
+                onDragLeave={(event) => {
+                  if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+                    setOverColumn((previous) => previous === column.key ? null : previous)
+                  }
+                }}
                 onDrop={(event) => {
                   event.preventDefault()
                   const id = event.dataTransfer.getData('text/plain')
                   setDragging(null)
+                  setOverColumn(null)
                   if (id) void move(id, column.key)
                 }}
               >
@@ -456,6 +485,9 @@ export default function App() {
                   <span className="count">{columnEntries.length}</span>
                 </div>
                 <p className="column-hint small">{column.hint}</p>
+                {overColumn === column.key && (
+                  <p className="drop-hint small">Release to move to {column.label}</p>
+                )}
                 <div className="cards">
                   {columnEntries.map((entry) => (
                     <article
@@ -467,7 +499,10 @@ export default function App() {
                         event.dataTransfer.effectAllowed = 'move'
                         setDragging(entry.id)
                       }}
-                      onDragEnd={() => setDragging(null)}
+                      onDragEnd={() => {
+                        setDragging(null)
+                        setOverColumn(null)
+                      }}
                       onClick={() => setSelected(entry)}
                     >
                       <div className="card-top">
@@ -494,6 +529,7 @@ export default function App() {
           entry={selected}
           onClose={() => setSelected(null)}
           onView={(kind) => setViewer({ entry: selected, kind })}
+          onMove={(column) => { void move(selected.id, column) }}
         />
       )}
       {viewer && (
