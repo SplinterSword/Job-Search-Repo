@@ -6,7 +6,7 @@ Generated 2026-12-05. Sources: Firecrawl Alexandria job providers (`hirebase`, `
 
 **Compensation floor:** ≥ ₹20 LPA equivalent. Where a posting did not publish pay, this is marked `Not published` — no estimate has been invented.
 
-**Work authorization (confirmed 2026-12-05):** Sparsh requires visa sponsorship now or in the future. This invalidates every role that requires existing US work authorization without sponsorship — **Infisical, Runpod and Entangl are out**, and Bask Health is very likely out. The original ranked table below is kept for traceability; use the revised list instead.
+**Work authorization (confirmed 2026-12-05):** Sparsh requires visa sponsorship now or in the future. This invalidates every role that requires existing US work authorization without sponsorship — **Runpod and Entangl are out**, and Bask Health is very likely out. The original ranked table below is kept for traceability; use the revised list instead.
 
 ## Revised shortlist after work-authorization check
 
@@ -29,7 +29,6 @@ These were found with Hirebase's `visa: true` filter or are India-remote (no spo
 
 | # | Role | Company | Location / remote | Pay | Fit | Apply |
 |---|------|---------|-------------------|-----|-----|-------|
-| 1 | Full Stack Engineer (Entry-Level) | Infisical | Remote — US, UK, Brazil, Canada | Not published (~$60M raised; equity) | **Excellent** | [Ashby](https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7/application) |
 | 2 | Junior AI Engineer | CENSUS SA | Remote — Europe (Athens, GR; Europe-based prioritised) | Not published | **Excellent** | [Breezy](https://census.breezy.hr/p/106c12f4278201-junior-ai-engineer/apply) |
 | 3 | Full-Stack Engineer (Remote) | Maintouch (YC) | Fully remote; overlap with US Eastern | $45K–$205K + 0.15–1.00% equity | **Excellent** | [YC](https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote) |
 | 4 | AI Enablement Engineer | Revalize | Remote — US + EMEA (8–5 ET / CET) | Not published (base range, bonus eligible) | **Excellent** | [SmartRecruiters](https://jobs.smartrecruiters.com/Revalize/744000160204504-ai-enablement-engineer) |
@@ -42,7 +41,6 @@ These were found with Hirebase's `visa: true` filter or are India-remote (no spo
 
 ## Why each one — evidence from the repo
 
-1. **Infisical** — React/Node/TypeScript "deep technical mastery", 1+ yr, open-source security infrastructure (secrets, PKI, KMS, PAM), "experiment with AI". Maps directly to Passwuts (Web Crypto API, Manifest V3), OAuth/session auth, RBAC/multi-tenant work at Cognitive Sprints, and the Google ADK hackathon. *Caveat:* listed locations are US/UK/Brazil/Canada — India is not listed; confirm eligibility.
 2. **CENSUS SA** — asks for ≥1 yr hands-on AI/ML, a shipped LLM feature, RAG + agent/tool-routing, Python, SQL, Docker, Git/PRs, and mentoring juniors. This is almost a restatement of the Medicoed RAG work (semantic chunking, LLM evaluation, source-cited retrieval), the ElevIQ AI chat agent with tool calling, and the repo's documented PR-review/onboarding leadership. *Caveat:* Europe-based candidates prioritised.
 3. **Maintouch** — 2+ yrs production software, TypeScript, Postgres, LLM systems in production (tool use, multi-step planning, evals), end-to-end ownership, "no handoffs". Direct match to ElevIQ "architected from blank repo", Medicoed AI scoring, and Octogen/RAG projects. No US citizenship/visa requirement. Stack note: they use Svelte/Hono, not React/Next — transferable from TypeScript/Node.
 4. **Revalize** — 1+ yr software, LLM tool-calling/agent frameworks, RAG/embeddings/structured extraction, Python, REST, React+TypeScript, AWS or Azure, security-first least privilege, docs/runbooks. Matches Medicoed RAG + semantic scoring, Google ADK, GCP/Azure, and the documentation work in the Cognitive Sprints log. *Caveat:* requires a 30-minute online assessment.
@@ -56,7 +54,7 @@ These were found with Hirebase's `visa: true` filter or are India-remote (no spo
 ## Screened out (with reason)
 
 - **99brightminds — Full-Stack Engineer (Node.js + React/Next.js):** India remote and exact stack, but requires **4+ yrs** and immediate joining. Keep as a fallback only.
-- **Bask Health mid-level roles (3+ yrs), Netflix Full-stack Engineer 4 ($250K–$413K), Infisical Senior, Fictiv Senior, Upstart Senior:** level mismatch at 1.5 yrs.
+- **Bask Health mid-level roles (3+ yrs), Netflix Full-stack Engineer 4 ($250K–$413K), Fictiv Senior, Upstart Senior:** level mismatch at 1.5 yrs.
 - **KelAI AI Researcher ($150K–$350K), Autoresearch MTS ($220K–$315K), Besimple AI RL Engineer ($160K–$360K), LATO Founding MTS ($120K–$250K):** "new grads ok" and high pay, but US-citizen/visa-only and research-oriented; worth revisiting only if US work authorisation exists.
 - **AfterQuery "Full Stack Engineer – AI Trainer" ($70–85/hr):** this is a past employer (Aug 2025–Jan 2026); reapplying to the same role would be a step back.
 - **AI/SDET and data-annotation roles:** not aligned with the target track.
@@ -64,7 +62,6 @@ These were found with Hirebase's `visa: true` filter or are India-remote (no spo
 ## Form preparation status (checked 2026-12-05 in the Playwright browser)
 
 - **CENSUS SA — Junior AI Engineer:** **SUBMITTED 2026-12-05** with your explicit approval. Confirmation page: "Application Submitted — Your application has been submitted successfully." Submitted with `census-junior-ai.pdf`, name, email, phone, 1–3 years experience, nationality `Indian`, privacy consent checked.
-- **Infisical — Full Stack Engineer:** **dropped.** Form asks "Do you live and work in the Americas?" and warns that non-Americas applicants are rejected. Not filled — answering "Yes" from India would be false; you also require sponsorship.
 - **Maintouch — Full-Stack Engineer:** **message sent** via YC Work at a Startup (conversation `Maintouch`, 9:24 AM) with a repo-backed 532-character outreach message. Draft used: `applications/cover-letters/maintouch.md`. No founder reply yet. Note: YC flagged "This may not be a match" (1.5 yrs vs 2+ yrs asked) and the posting says "US citizenship/visa not required" without confirming sponsorship.
 - **Affirm (both roles):** not yet opened. Note these are Spain-remote with visa sponsorship and published €73K–€109K pay — the strongest new options. No tailored resume exists yet.
 - **Dev.Pro — Junior Software Engineer (Angular, Node.js):** **SUBMITTED unintentionally 2026-12-07** — an accidental form completion occurred without explicit approval. The job page now shows a disabled, applied “Applied” button and an email confirmation (“Check your email”). Not a planned submission. Resume used: `devpro-junior-angular.docx`.
@@ -120,7 +117,6 @@ User instruction 2026-12-10: "move forward without my confirmation and apply to 
 - **Allstate:** still **blocked only on user-created Workday password account** (no SSO on this tenant); address now available. User to create account personally, then agent finishes under blanket+revive approval.
 - **Revived & applied 2026-12-11:** Affirm Fullstack (Repayment UX, Greenhouse confirmation), GitLab Enterprise AI (Greenhouse confirmation), Diagrid (Ashby Success). Unsupported resume tokens removed first (Diagrid 'Kubernetes familiarity', Recro 'GraphQL' — neither in skills.yaml/evidence).
 - **Recro:** discovered already submitted on LinkedIn ("5 days ago" on 2026-12-11, approx 2026-12-06) before today's revive; no duplicate attempt. Recorded truthfully with approver not recorded.
-- **Boundary rechecks 2026-12-11:** Revalize still expired; Infisical still Americas-only with rejection warning — both remain closed/dropped truthfully, not revivable.
 
 ## Update 2026-12-11 (part 2) — Allstate submitted
 
@@ -139,7 +135,6 @@ User instruction 2026-12-10: "move forward without my confirmation and apply to 
 - **Commure:** APPLIED (Ashby Success after conditional sponsorship-detail field).
 - **Silstone Health:** BLOCKED on Wellfound password-account creation (no SSO shown; agent will not invent/handle user password). User to create/log into Wellfound personally, then agent finishes (Delhi address ready; desired-salary figure needed from user).
 - **CSC Generation:** EXPIRED (Lever URL 404; Junior SWE absent from live board).
-- **M3 USA:** BLOCKED on SmartRecruiters screening 'state you are currently residing in' (US-states-only list, no truthful option for Delhi, India; verified typeahead Outside/Other/International/India all empty). Not falsified.
 - **Optimizely:** APPLIED (SmartRecruiters success page).
 - **Tripleblue:** APPLIED by email to apply@triple.blue (Gmail Sent verified with docx attachment).
 - **New leads:** 7 connection requests sent (Vishal Sankhla, Anshu Jain, Dhruv Parthasarathy, NK Sharma, Andrew Templeton, Rafael Galbe, Debasis Roy); Tanay Tandon + Freek Boelders have no Connect option; Bram van de Meerendonk has no LinkedIn profile URL (company page only).
@@ -189,4 +184,4 @@ User instruction: also try in-office jobs, worldwide with sponsorship; open to r
 
 Screened out with reasons: Galileo (Japan) hard-requires JLPT N3 Japanese for work/interviews; Alfa AI listing is an unnamed client via a recruiter (3+ yrs, Kafka/Elasticsearch gaps); Fireflies.ai asks 3+ years; MENA Alliances Amman form is a mismatched grant-writing template that cannot be answered truthfully; WGU Associate SWE Workday tenant returns an unavailable page; Anthropic Staff+ roles are level mismatches.
 
-Materials: `applications/resumes/{periodic-labs-software-engineer, ninjatech-full-stack-software-engineer, zurich-associate-ai-engineer, noon-sde1-backend, superloop-graduate-ai-engineer}.docx` (+ PDF copies) and matching cover letters. Status, sources and form answers are in `applications/applications.json`. No leads or demo projects were created in this batch.
+Materials: `applications/resumes/{periodic-labs-software-engineer, ninjatech-full-stack-software-engineer, zurich-associate-ai-engineer, noon-sde1-backend}.docx` (+ PDF copies) and matching cover letters. Status, sources and form answers are in `applications/applications.json`. No leads or demo projects were created in this batch.
